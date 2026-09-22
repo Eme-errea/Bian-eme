@@ -1,0 +1,657 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<title>Presupuesto Pulso</title>
+<style>
+  .pg{
+    color-scheme: light;
+    --bg:#f6f1e8; --surface:#fffdf8; --surface-2:#efe7d9;
+    --ink:#1d1712; --ink-2:#6d5f4f; --muted:#9c8d78;
+    --accent:#b3502c; --accent-ink:#fff9f4;
+    --line:rgba(29,23,18,0.12); --line-strong:rgba(29,23,18,0.22);
+    --good:#0ca30c; --warn:#b8790a; --critical:#c23b2c;
+    --good-bg:rgba(12,163,12,0.10); --warn-bg:rgba(184,121,10,0.12); --critical-bg:rgba(194,59,44,0.10);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]) .pg{
+      color-scheme: dark;
+      --bg:#16120e; --surface:#1f1912; --surface-2:#271f16;
+      --ink:#f4ecdf; --ink-2:#cdbca5; --muted:#8c7c68;
+      --accent:#e2895c; --accent-ink:#20140c;
+      --line:rgba(244,236,223,0.14); --line-strong:rgba(244,236,223,0.26);
+      --good:#3fc23f; --warn:#e2a63a; --critical:#e66a5a;
+      --good-bg:rgba(63,194,63,0.12); --warn-bg:rgba(226,166,58,0.14); --critical-bg:rgba(230,106,90,0.12);
+    }
+  }
+  :root[data-theme="dark"] .pg{
+    color-scheme: dark;
+    --bg:#16120e; --surface:#1f1912; --surface-2:#271f16;
+    --ink:#f4ecdf; --ink-2:#cdbca5; --muted:#8c7c68;
+    --accent:#e2895c; --accent-ink:#20140c;
+    --line:rgba(244,236,223,0.14); --line-strong:rgba(244,236,223,0.26);
+    --good:#3fc23f; --warn:#e2a63a; --critical:#e66a5a;
+    --good-bg:rgba(63,194,63,0.12); --warn-bg:rgba(226,166,58,0.14); --critical-bg:rgba(230,106,90,0.12);
+  }
+
+  * { box-sizing: border-box; }
+  body{ background:var(--bg); }
+  .pg{
+    background:var(--bg); color:var(--ink);
+    font-family:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+    padding: 28px 16px 64px; max-width:880px; margin:0 auto;
+  }
+  h1,h2,h3{ font-family:"Fraunces",Georgia,serif; font-weight:600; margin:0; text-wrap:balance; }
+  .eyebrow{ font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); font-weight:700; margin:0 0 10px; }
+  h1{ font-size:clamp(30px,7vw,46px); line-height:1.04; letter-spacing:-0.01em; }
+  h2{ font-size:20px; letter-spacing:-0.01em; }
+  .lede{ color:var(--ink-2); font-size:15.5px; line-height:1.55; max-width:56ch; margin:14px 0 0; }
+
+  .fx-bar{
+    margin-top:24px; background:var(--surface); border:1px solid var(--line); border-radius:14px;
+    padding:16px 18px; display:flex; flex-wrap:wrap; align-items:center; gap:10px 16px;
+  }
+  .fx-bar label{ font-size:13px; font-weight:600; color:var(--ink); }
+  .fx-bar input[type=number]{ width:110px; }
+  .fx-note{ font-size:12.5px; color:var(--muted); line-height:1.5; flex:1 1 260px; }
+
+  input[type=number], input[type=text]{
+    font-family:"Archivo",sans-serif; font-variant-numeric:tabular-nums;
+    background:var(--surface-2); color:var(--ink); border:1px solid var(--line-strong);
+    border-radius:8px; padding:8px 10px; font-size:14.5px; width:100%;
+  }
+  input[type=number]:focus, input[type=text]:focus{ outline:2px solid var(--accent); outline-offset:1px; }
+  input[type=checkbox]{ width:17px; height:17px; accent-color:var(--accent); }
+
+  .panel{
+    background:var(--surface); border:1px solid var(--line); border-radius:18px;
+    padding:22px 20px; margin-top:18px;
+  }
+  .panel-head p{ color:var(--ink-2); font-size:14px; line-height:1.55; margin:8px 0 0; max-width:60ch; }
+  .num{ font-family:"Fraunces",Georgia,serif; }
+
+  .badge{
+    display:inline-flex; align-items:center; gap:6px; font-size:12.5px; font-weight:700;
+    padding:5px 11px; border-radius:999px; white-space:nowrap;
+  }
+  .badge.good{ background:var(--good-bg); color:var(--good); }
+  .badge.warn{ background:var(--warn-bg); color:var(--warn); }
+  .badge.critical{ background:var(--critical-bg); color:var(--critical); }
+  .badge::before{ content:""; width:7px; height:7px; border-radius:50%; background:currentColor; }
+
+  .field-grid{ display:grid; grid-template-columns:1fr; gap:14px; margin-top:18px; }
+  .field-row{
+    display:grid; grid-template-columns: 1.4fr 0.9fr; gap:10px 14px; align-items:end;
+    padding-bottom:14px; border-bottom:1px solid var(--line);
+  }
+  .field-row:last-child{ border-bottom:none; padding-bottom:0; }
+  @media (max-width:520px){
+    .field-row{ grid-template-columns:1fr; align-items:stretch; }
+    .field-row .input-wrap{ margin-top:2px; }
+  }
+  .field-row .flabel{ font-size:13.5px; font-weight:600; }
+  .field-row .fnote{ font-size:12px; color:var(--muted); margin-top:3px; line-height:1.45; }
+  .field-row .input-wrap{ display:flex; align-items:center; gap:8px; }
+  .field-row .unit{ font-size:12px; color:var(--muted); white-space:nowrap; }
+
+  .envase-compare{
+    margin-top:18px; padding:16px 16px 4px; background:var(--surface-2); border-radius:14px;
+  }
+  .envase-title{ font-family:"Archivo",sans-serif; font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--ink-2); font-weight:700; margin-bottom:4px; }
+  .envase-compare .field-row{ border-bottom-color:var(--line-strong); }
+  .mode-row{ display:flex; flex-wrap:wrap; align-items:center; gap:8px 16px; padding:14px 0; border-bottom:1px solid var(--line-strong); font-size:13px; }
+  .mode-opt{ display:inline-flex; align-items:center; gap:6px; font-size:13px; color:var(--ink-2); cursor:pointer; }
+  .mode-opt input{ width:16px; height:16px; accent-color:var(--accent); }
+  .compare-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:10px; margin:14px 0 16px; }
+  @media (min-width:640px){ .compare-grid{ grid-template-columns:repeat(4,1fr); } }
+  .compare-cell{ background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:10px 12px; }
+  .compare-cell label{ font-size:10.5px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); font-weight:600; display:block; margin-bottom:5px; line-height:1.3; }
+  .compare-cell .static{ font-size:14.5px; font-weight:600; font-variant-numeric:tabular-nums; }
+
+  .unit-result{
+    margin-top:20px; display:grid; grid-template-columns:1fr; gap:18px;
+  }
+  @media (min-width:640px){ .unit-result{ grid-template-columns: 1.15fr 0.85fr; } }
+
+  .bars{ display:flex; flex-direction:column; gap:9px; }
+  .bar-row{ display:grid; grid-template-columns:150px 1fr 78px; align-items:center; gap:8px; font-size:12.5px; }
+  .bar-track{ height:11px; background:var(--surface-2); border-radius:999px; overflow:hidden; }
+  .bar-fill{ height:100%; background:var(--accent); border-radius:999px; min-width:2px; }
+  .bar-label{ color:var(--ink-2); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .bar-val{ text-align:right; font-variant-numeric:tabular-nums; color:var(--ink-2); }
+
+  .total-card{
+    background:var(--surface-2); border-radius:14px; padding:18px; display:flex; flex-direction:column; gap:10px; justify-content:center;
+  }
+  .total-card .ars{ font-size:30px; font-weight:600; line-height:1; }
+  .total-card .usd{ font-size:14px; color:var(--ink-2); font-variant-numeric:tabular-nums; }
+  .total-card .target{ font-size:12px; color:var(--muted); margin-top:2px; }
+
+  .qty-row{ display:flex; flex-wrap:wrap; align-items:center; gap:14px; margin-top:16px; }
+  .qty-row input{ width:100px; }
+  .qty-out{ font-size:13.5px; color:var(--ink-2); }
+  .qty-out b{ color:var(--ink); font-variant-numeric:tabular-nums; }
+
+  table.items{ width:100%; border-collapse:collapse; margin-top:16px; font-size:13.5px; }
+  table.items th{
+    text-align:left; font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted);
+    font-weight:600; padding:0 8px 8px; border-bottom:1px solid var(--line-strong);
+  }
+  table.items td{ padding:10px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  table.items tr:last-child td{ border-bottom:none; }
+  .item-label{ font-weight:600; }
+  .item-note{ font-size:11.5px; color:var(--muted); margin-top:3px; line-height:1.45; max-width:40ch; }
+  td.amount{ white-space:nowrap; }
+  td.amount input{ width:118px; display:inline-block; }
+  td.amount .conv{ display:block; font-size:11px; color:var(--muted); margin-top:4px; font-variant-numeric:tabular-nums; }
+  td.paid{ text-align:center; }
+  .tag{ font-size:10.5px; text-transform:uppercase; letter-spacing:.05em; padding:2px 7px; border-radius:5px; font-weight:700; }
+  .tag.confirmed{ background:var(--good-bg); color:var(--good); }
+  .tag.estimate{ background:var(--warn-bg); color:var(--warn); }
+
+  .table-wrap{ overflow-x:auto; }
+
+  .totals-grid{ display:grid; grid-template-columns:1fr; gap:14px; margin-top:6px; }
+  @media (min-width:640px){ .totals-grid{ grid-template-columns:1fr 1fr; } }
+  .total-block{ background:var(--surface-2); border-radius:14px; padding:18px; }
+  .total-block h3{ font-family:"Archivo",sans-serif; font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--ink-2); font-weight:700; }
+  .total-block .ars{ font-size:26px; font-weight:600; margin-top:8px; font-family:"Fraunces",serif; }
+  .total-block .usd{ font-size:13.5px; color:var(--ink-2); margin-top:2px; font-variant-numeric:tabular-nums; }
+  .total-block .badge{ margin-top:10px; }
+
+  .capital-panel{ border-color:var(--line-strong); }
+  .capital-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:14px; margin-top:16px; }
+  @media (min-width:520px){ .capital-grid{ grid-template-columns:repeat(4,1fr); } }
+  .capital-cell{ background:var(--surface-2); border-radius:12px; padding:12px 14px; }
+  .capital-cell label{ font-size:11px; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); font-weight:600; display:block; margin-bottom:6px; }
+  .capital-cell input{ background:transparent; border:none; padding:0; font-size:16px; font-weight:600; }
+  .capital-cell .static{ font-size:16px; font-weight:600; font-variant-numeric:tabular-nums; }
+  .gap-line{ margin-top:16px; padding:14px 16px; border-radius:12px; font-size:14px; line-height:1.55; }
+
+  ol.notes-list, ul.notes-list{ margin:14px 0 0; padding-left:20px; font-size:13.5px; line-height:1.65; color:var(--ink-2); }
+  ol.notes-list li, ul.notes-list li{ margin-bottom:8px; }
+  ol.notes-list b, ul.notes-list b{ color:var(--ink); }
+
+  .actions{ display:flex; gap:10px; margin-top:16px; flex-wrap:wrap; }
+  button{
+    font-family:"Archivo",sans-serif; font-size:13px; font-weight:700; cursor:pointer;
+    background:var(--surface-2); color:var(--ink); border:1px solid var(--line-strong);
+    border-radius:9px; padding:9px 14px;
+  }
+  button:hover{ border-color:var(--accent); color:var(--accent); }
+  button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
+  .save-note{ font-size:11.5px; color:var(--muted); align-self:center; }
+
+  footer.sources{ margin-top:28px; padding-top:18px; border-top:1px solid var(--line); font-size:12px; color:var(--muted); line-height:1.7; }
+  footer.sources a{ color:var(--ink-2); }
+  footer.sources h3{ font-family:"Archivo",sans-serif; font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-bottom:8px; }
+</style>
+
+<div class="pg">
+  <header>
+    <p class="eyebrow">Pulso &middot; Fragancia portátil</p>
+    <h1>Presupuesto de inversión</h1>
+    <p class="lede">Modelo editable para estimar la inversión inicial y el costo por unidad, en pesos argentinos y en dólares. Cambiá cualquier número: todo se recalcula solo, y tus cambios quedan guardados en este navegador.</p>
+    <div class="fx-bar">
+      <label for="fx">Tipo de cambio</label>
+      <input type="number" id="fx" value="1550" min="1" step="1">
+      <span class="unit">ARS por USD</span>
+      <span class="fx-note">Referencia viernes 19/09/2026: oficial ≈ $1.535 · blue ≈ $1.550 · MEP ≈ $1.537. Poné el valor que uses para cotizar hoy.</span>
+    </div>
+  </header>
+
+  <section class="panel capital-panel">
+    <div class="panel-head">
+      <h2>Capital disponible</h2>
+      <p>Según el Acuerdo de Socias, cada una aporta USD 700 (total USD 1.400) y se mantiene una reserva operativa mínima antes de invertir en el proyecto.</p>
+    </div>
+    <div class="capital-grid">
+      <div class="capital-cell">
+        <label for="capital">Capital comprometido</label>
+        <div class="input-wrap"><span>US$</span><input type="number" id="capital" value="1400" step="50"></div>
+      </div>
+      <div class="capital-cell">
+        <label for="reserve">Reserva a mantener</label>
+        <div class="input-wrap"><span>US$</span><input type="number" id="reserve" value="500" step="50"></div>
+      </div>
+      <div class="capital-cell">
+        <label>Disponible para invertir</label>
+        <div class="static" id="out_available">—</div>
+      </div>
+      <div class="capital-cell">
+        <label>Inversión pendiente hoy</label>
+        <div class="static" id="out_pendingMini">—</div>
+      </div>
+    </div>
+    <div class="gap-line" id="gapLine">—</div>
+  </section>
+
+  <section class="panel" id="cogsPanel">
+    <div class="panel-head">
+      <h2>A · Costo por unidad</h2>
+      <p>Lo que cuesta fabricar <b>una</b> unidad de Pulso, sumando envase, esencia, hardware y packaging. Objetivo: no pasar <b>ARS 15.000</b> por unidad para sostener el precio de venta de USD 20–30.</p>
+    </div>
+
+    <div class="envase-compare">
+      <h3 class="envase-title">Envase — dos escenarios</h3>
+      <p class="fnote" style="max-width:60ch;margin-bottom:14px;">Uzone (China) pide mínimo 3.000 unidades por componente para el molde propio — no es viable con un lote piloto de 100–200 unidades. Comparación real contra comprar un frasco genérico ya hecho en Argentina.</p>
+
+      <div class="field-row">
+        <div>
+          <div class="flabel">Envase custom — molde propio (industrial)</div>
+          <div class="fnote">Uzone EXW, con la forma "organic pebble" del diseño. Requiere MOQ 3.000–6.000/u + molde propio (USD 500–1.400) + importación. No alcanzable a este volumen.</div>
+        </div>
+        <div class="input-wrap">
+          <input type="number" id="envaseCustomUSD" step="0.1">
+          <span class="unit">USD / unidad</span>
+        </div>
+      </div>
+      <div class="field-row">
+        <div>
+          <div class="flabel">Envase genérico — comprado ya hecho (proxy local)</div>
+          <div class="fnote">Frasco de vidrio 30ml con válvula spray, forma estándar (no la forma custom), sin mínimo de compra relevante. Promedio de 3 proveedores argentinos a cantidades de 50–100 u.: ARS 2.500–3.100/u.</div>
+        </div>
+        <div class="input-wrap">
+          <input type="number" id="envaseGenericARS" step="50">
+          <span class="unit">ARS / unidad</span>
+        </div>
+      </div>
+
+      <div class="mode-row">
+        <span class="flabel" style="margin-right:4px;">Usar para el costo unitario:</span>
+        <label class="mode-opt"><input type="radio" name="envaseMode" id="envaseModeGeneric" value="generic"> Genérico local (realista para el lote piloto)</label>
+        <label class="mode-opt"><input type="radio" name="envaseMode" id="envaseModeCustom" value="custom"> Custom industrial (referencia, no viable aún)</label>
+      </div>
+
+      <div class="compare-grid">
+        <div class="compare-cell">
+          <label>Escenario genérico — costo unitario total</label>
+          <div class="static" id="cmpGenericUnit">—</div>
+        </div>
+        <div class="compare-cell">
+          <label>Escenario genérico — lote completo</label>
+          <div class="static" id="cmpGenericBatch">—</div>
+        </div>
+        <div class="compare-cell">
+          <label>Escenario custom — costo unitario total</label>
+          <div class="static" id="cmpCustomUnit">—</div>
+        </div>
+        <div class="compare-cell">
+          <label>Escenario custom — lote al MOQ real (3.000u)</label>
+          <div class="static" id="cmpCustomMoq">—</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="field-grid" id="cogsFields"></div>
+    <div class="unit-result">
+      <div>
+        <div class="bars" id="cogsBars"></div>
+      </div>
+      <div class="total-card">
+        <span class="unit" style="text-transform:uppercase;letter-spacing:.05em;font-weight:700;">Costo unitario</span>
+        <span class="ars num" id="unitARS">—</span>
+        <span class="usd" id="unitUSD">—</span>
+        <span class="target" id="unitBadgeWrap">Objetivo: ≤ ARS 15.000</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head">
+      <h2>B · Primer lote</h2>
+      <p>Proveedores en China (Uzone, Apogee) piden mínimos de 3.000–6.000 unidades a USD 3–5 c/u: eso solo en envases son entre USD 9.000 y 30.000, más que todo el presupuesto. Para arrancar dentro de este presupuesto conviene un lote chico, fabricado o ensamblado localmente.</p>
+    </div>
+    <div class="qty-row">
+      <label for="qty" class="flabel">Unidades del primer lote</label>
+      <input type="number" id="qty" value="150" min="1" step="10">
+      <span class="qty-out">Producción total: <b id="prodARS">—</b> <span id="prodUSD"></span></span>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head">
+      <h2>C · Inversión inicial (lanzamiento)</h2>
+      <p>Gastos únicos, fuera del costo por unidad. Marcá la casilla en lo que ya se pagó <b>o</b> en lo que conviene posponer (no forma parte del lote piloto): en ambos casos sale de "pendiente por invertir hoy", pero sigue contando en la inversión total del proyecto.</p>
+    </div>
+    <div class="table-wrap">
+      <table class="items">
+        <thead>
+          <tr><th>Concepto</th><th>Monto</th><th>Pagado /<br>posponer</th></tr>
+        </thead>
+        <tbody id="itemsBody"></tbody>
+        <tbody>
+          <tr>
+            <td><span class="item-label">Producción del primer lote</span><div class="item-note">Automático — se toma de las secciones A y B.</div></td>
+            <td class="amount"><span id="rowProdARS">—</span><span class="conv" id="rowProdUSD"></span></td>
+            <td class="paid">—</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Total</h2>
+    <div class="totals-grid">
+      <div class="total-block">
+        <h3>Inversión total del proyecto</h3>
+        <div class="ars num" id="totalProjectARS">—</div>
+        <div class="usd" id="totalProjectUSD">—</div>
+        <span class="badge" id="totalProjectBadge">—</span>
+      </div>
+      <div class="total-block">
+        <h3>Pendiente de invertir desde hoy</h3>
+        <div class="ars num" id="totalPendingARS">—</div>
+        <div class="usd" id="totalPendingUSD">—</div>
+        <span class="badge" id="totalPendingBadge">—</span>
+      </div>
+    </div>
+    <div class="actions">
+      <button id="resetBtn" type="button">Restablecer valores por defecto</button>
+      <span class="save-note">Los cambios se guardan automáticamente en este navegador.</span>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Qué falta definir</h2>
+    <ol class="notes-list">
+      <li><b>El envase custom no cierra con el volumen del piloto.</b> Uzone pide MOQ 3.000/componente a USD 3–5/u — al lote de hoy (150u) eso son entre USD 9.000 y 30.000 solo en envases, más que todo el presupuesto. El cálculo por defecto ahora usa el <b>proxy genérico local</b> (sección A, arriba): un frasco de 30ml con válvula spray ya fabricado, sin la forma custom, a partir de precios reales de 3 proveedores argentinos (ARS 2.500–3.100/u según cantidad). Es la opción realista para validar el producto antes de invertir en molde propio.</li>
+      <li><b>Eso deja el diseño industrial parcialmente adelantado a destiempo.</b> El contrato con Facundo Cardozo (USD 1.600) fue pensado para llegar a un molde propio y documentación de fabricación a escala. Tiene sentido pagar la Fase 1 (revisión conceptual, USD 320) porque valida la dirección de diseño y es barata. Las Fases 2 y 3 (3D/prototipo + documentación técnica, USD 800 en total) están marcadas "posponer" por defecto: no sirven hasta que haya demanda validada y capital para pasar a producción con molde propio. Lo mismo con el ítem de molde/herramental.</li>
+      <li><b>Mosquetón / hardware:</b> se identificaron proveedores locales (Barth, Hernández Galvano) pero sin cotización — el valor de esta calculadora es un placeholder, reemplazalo apenas tengan precio real.</li>
+      <li><b>Fórmula de esencia:</b> el precio de esencia usa una lista minorista de referencia; el productor (Joaquín) trabaja por cromatografía a medida, así que el costo real probablemente sea distinto — pedí precio por volumen apenas haya una fórmula cerrada.</li>
+      <li><b>Cantidad del primer lote:</b> 150 unidades es un punto de partida razonable entre "algo para vender" y el capital disponible; con envase genérico no hay mínimo real, así que se puede bajar (ej. 50–80u) para reducir aún más el efectivo necesario del piloto.</li>
+    </ol>
+  </section>
+
+  <footer class="sources">
+    <h3>Fuentes y fecha de referencia</h3>
+    Repositorio del proyecto (PLAN.md, PRODUCT_SPEC.md, PACKAGING.md, BENCHMARK.md, ACUERDO_SOCIAS.md, CONTRATOS.md) · Tipo de cambio: La Nación, 19–20/09/2026 · Esencias: lista de precios Puraquímica, 19/09/2026 (minorista) · Alcohol de cereal: Tienda Nativa · Envase genérico local: Comprafrasquito, LP Envases y Puraquímica, 20/09/2026 · Tiendanube: planes publicados 2026 · Registro de marca: INPI vía UnaMarca · Dominio: NIC Argentina · Fotografía de producto: Luciano Biondi, piso de mercado BA 2026. Todos los valores sin fuente de contrato son estimaciones de mercado para ajustar.
+  </footer>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var cogsFields = [
+    {id:'ml', label:'Tamaño del frasco', unit:'ml', def:25, step:1, note:'20–30ml según PRODUCT_SPEC.md; a definir con el prototipo.'},
+    {id:'conc', label:'Concentración de esencia', unit:'%', def:20, step:1, note:'Porcentaje de esencia sobre el volumen total; el resto es alcohol.'},
+    {id:'essPrice', label:'Precio de la esencia concentrada', unit:'ARS / litro', def:230000, step:5000, note:'Precio minorista de referencia (simil perfumería fina). El costo real depende de la fórmula que arme Joaquín.'},
+    {id:'alcPrice', label:'Precio del alcohol de cereal', unit:'ARS / litro', def:6900, step:100, note:'Alcohol etílico de cereal tridestilado 96%.'},
+    {id:'hardwareARS', label:'Mosquetón / cadena (hardware)', unit:'ARS / unidad', def:900, step:50, note:'Placeholder — pendiente cotización de Barth / Hernández Galvano.'},
+    {id:'packARS', label:'Packaging secundario', unit:'ARS / unidad', def:700, step:50, note:'Caja kraft, sobre y tarjeta, por unidad.'},
+    {id:'labelARS', label:'Etiqueta / grabado', unit:'ARS / unidad', def:250, step:25, note:'Grabado en el metal o etiqueta impresa.'},
+    {id:'shipARS', label:'Insumos de envío', unit:'ARS / unidad', def:300, step:25, note:'Mailer, precinto, protección para el envío.'},
+    {id:'laborARS', label:'Mano de obra de armado', unit:'ARS / unidad', def:0, step:50, note:'Dejalo en 0 si el armado lo hacen las socias; sumá un valor si tercerizan.'}
+  ];
+
+  var oneTimeItems = [
+    {id:'advance', label:'Diseño industrial — anticipo (Facundo Cardozo)', currency:'usd', def:480, paidDef:true, tag:'confirmed', note:'30% ya abonado — contrato firmado.'},
+    {id:'phase1', label:'Diseño industrial — Fase 1 (revisión conceptual)', currency:'usd', def:320, paidDef:false, tag:'confirmed', note:'20% del contrato. Vale la pena avanzarla ahora: es barata y valida la dirección de diseño.'},
+    {id:'phase2', label:'Diseño industrial — Fase 2 (3D y prototipo)', currency:'usd', def:320, paidDef:true, tag:'confirmed', note:'20% del contrato. Marcada "posponer": solo tiene sentido si van a producir con molde propio. No la paguen hasta validar demanda con el lote piloto.'},
+    {id:'phase3', label:'Diseño industrial — Fase 3 (documentación técnica)', currency:'usd', def:480, paidDef:true, tag:'confirmed', note:'30% del contrato. Produce planos para fabricación a escala — inútil hasta tener financiado el pasaje a producción industrial. Posponer.'},
+    {id:'mold', label:'Molde / herramental para el envase', currency:'usd', def:900, paidDef:true, tag:'estimate', note:'Solo aplica al escenario de envase custom/industrial (ver sección A). Marcado "posponer" porque el lote piloto usa envase genérico, sin molde.'},
+    {id:'proto', label:'Prototipado 3D / muestras físicas', currency:'usd', def:150, paidDef:false, tag:'estimate', note:'Proveedores locales: Sólidos, Fábrica 3D, Printonic.'},
+    {id:'brandid', label:'Identidad de marca (tipografías, ajustes de logo)', currency:'usd', def:120, paidDef:false, tag:'estimate', note:'Licencias de fuente (ej. Cabinet Grotesk / Zodiak) y ajustes finales del logo.'},
+    {id:'trademark', label:'Registro de marca (INPI, 1 clase)', currency:'ars', def:119569, paidDef:false, tag:'estimate', note:'Arancel INPI + honorarios de gestión. Cada clase adicional duplica el costo.'},
+    {id:'domain', label:'Dominio .com.ar (1 año)', currency:'ars', def:8500, paidDef:false, tag:'estimate', note:'NIC Argentina.'},
+    {id:'store', label:'Tienda online (Tiendanube, 3 meses)', currency:'ars', def:80997, paidDef:false, tag:'estimate', note:'Plan Esencial $26.999/mes × 3 meses de preparación antes del lanzamiento.'},
+    {id:'photo', label:'Fotografía de producto', currency:'usd', def:600, paidDef:false, tag:'estimate', note:'Piso de mercado para emprendimientos en Buenos Aires.'},
+    {id:'packsetup', label:'Packaging — diseño y primer tiraje', currency:'usd', def:200, paidDef:false, tag:'estimate', note:'Caja, sobre y tarjeta: arte y set up de impresión (no incluye el costo por unidad, ver sección A).'},
+    {id:'marketing', label:'Marketing de lanzamiento', currency:'usd', def:400, paidDef:false, tag:'estimate', note:'Pauta inicial + seeding a tastemakers, según la estrategia de contenido de la marca.'}
+  ];
+
+  var DEFAULTS = {};
+  cogsFields.forEach(function(f){ DEFAULTS[f.id] = f.def; });
+  oneTimeItems.forEach(function(it){ DEFAULTS['amt_'+it.id] = it.def; DEFAULTS['paid_'+it.id] = it.paidDef; });
+  DEFAULTS.fx = 1550; DEFAULTS.qty = 150; DEFAULTS.capital = 1400; DEFAULTS.reserve = 500;
+  DEFAULTS.envaseCustomUSD = 3.5; DEFAULTS.envaseGenericARS = 2800; DEFAULTS.envaseMode = 'generic';
+
+  var STORE_KEY = 'pulso_budget_v1';
+  function loadStore(){
+    try{
+      var raw = localStorage.getItem(STORE_KEY);
+      if(!raw) return {};
+      var parsed = JSON.parse(raw);
+      return (parsed && typeof parsed === 'object') ? parsed : {};
+    }catch(e){ return {}; }
+  }
+  function saveStore(state){
+    try{ localStorage.setItem(STORE_KEY, JSON.stringify(state)); }catch(e){}
+  }
+
+  var state = Object.assign({}, DEFAULTS, loadStore());
+
+  function fmtARS(n){
+    if(!isFinite(n)) n = 0;
+    return '$' + Math.round(n).toLocaleString('es-AR');
+  }
+  function fmtUSD(n){
+    if(!isFinite(n)) n = 0;
+    return 'US$' + n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+  }
+
+  var cogsFieldsEl = document.getElementById('cogsFields');
+  cogsFields.forEach(function(f){
+    var row = document.createElement('div');
+    row.className = 'field-row';
+    row.innerHTML =
+      '<div>' +
+        '<div class="flabel">'+f.label+'</div>' +
+        '<div class="fnote">'+f.note+'</div>' +
+      '</div>' +
+      '<div class="input-wrap">' +
+        '<input type="number" id="'+f.id+'" step="'+f.step+'">' +
+        '<span class="unit">'+f.unit+'</span>' +
+      '</div>';
+    cogsFieldsEl.appendChild(row);
+  });
+
+  var itemsBody = document.getElementById('itemsBody');
+  oneTimeItems.forEach(function(it){
+    var tr = document.createElement('tr');
+    var currencyLabel = it.currency === 'usd' ? 'US$' : '$';
+    tr.innerHTML =
+      '<td>' +
+        '<span class="item-label">'+it.label+'</span> ' +
+        '<span class="tag '+it.tag+'">'+(it.tag==='confirmed' ? 'contrato' : 'estimado')+'</span>' +
+        '<div class="item-note">'+it.note+'</div>' +
+      '</td>' +
+      '<td class="amount">' +
+        '<div class="input-wrap"><span>'+currencyLabel+'</span><input type="number" id="amt_'+it.id+'" step="'+(it.currency==='usd'?1:100)+'"></div>' +
+        '<span class="conv" id="conv_'+it.id+'"></span>' +
+      '</td>' +
+      '<td class="paid"><input type="checkbox" id="paid_'+it.id+'"></td>';
+    itemsBody.appendChild(tr);
+  });
+
+  function bindNumber(id){
+    var el = document.getElementById(id);
+    if(!el) return;
+    el.value = state[id];
+    el.addEventListener('input', function(){
+      var v = parseFloat(el.value);
+      state[id] = isFinite(v) ? v : 0;
+      saveStore(state);
+      render();
+    });
+  }
+  function bindCheckbox(id){
+    var el = document.getElementById(id);
+    if(!el) return;
+    el.checked = !!state[id];
+    el.addEventListener('change', function(){
+      state[id] = el.checked;
+      saveStore(state);
+      render();
+    });
+  }
+
+  bindNumber('fx'); bindNumber('qty'); bindNumber('capital'); bindNumber('reserve');
+  bindNumber('envaseCustomUSD'); bindNumber('envaseGenericARS');
+  cogsFields.forEach(function(f){ bindNumber(f.id); });
+  oneTimeItems.forEach(function(it){ bindNumber('amt_'+it.id); bindCheckbox('paid_'+it.id); });
+
+  var modeGeneric = document.getElementById('envaseModeGeneric');
+  var modeCustom = document.getElementById('envaseModeCustom');
+  modeGeneric.checked = state.envaseMode !== 'custom';
+  modeCustom.checked = state.envaseMode === 'custom';
+  [modeGeneric, modeCustom].forEach(function(r){
+    r.addEventListener('change', function(){
+      state.envaseMode = modeCustom.checked ? 'custom' : 'generic';
+      saveStore(state);
+      render();
+    });
+  });
+
+  function badge(el, cls, text){
+    el.className = 'badge ' + cls;
+    el.textContent = text;
+  }
+
+  function render(){
+    var fx = state.fx > 0 ? state.fx : 1;
+
+    var ml = state.ml, conc = state.conc, essPrice = state.essPrice, alcPrice = state.alcPrice;
+    var essenceARS = (conc/100) * (ml/1000) * essPrice;
+    var alcoholARS = ((100-conc)/100) * (ml/1000) * alcPrice;
+
+    var envaseGenericARSVal = state.envaseGenericARS;
+    var envaseCustomARSVal = state.envaseCustomUSD * fx;
+    var envaseARS = state.envaseMode === 'custom' ? envaseCustomARSVal : envaseGenericARSVal;
+    var envaseLabel = state.envaseMode === 'custom' ? 'Envase (custom industrial)' : 'Envase (genérico local)';
+
+    var restOfUnitARS = state.hardwareARS + state.packARS + state.shipARS + state.labelARS + alcoholARS + state.laborARS + essenceARS;
+
+    var components = [
+      {label: envaseLabel, value: envaseARS},
+      {label:'Esencia concentrada', value: essenceARS},
+      {label:'Mosquetón / hardware', value: state.hardwareARS},
+      {label:'Packaging secundario', value: state.packARS},
+      {label:'Insumos de envío', value: state.shipARS},
+      {label:'Etiqueta / grabado', value: state.labelARS},
+      {label:'Alcohol de cereal', value: alcoholARS},
+      {label:'Mano de obra', value: state.laborARS}
+    ];
+    var unitARS = components.reduce(function(s,c){ return s + c.value; }, 0);
+    var unitUSD = unitARS / fx;
+
+    var genericUnitARS = restOfUnitARS + envaseGenericARSVal;
+    var customUnitARS = restOfUnitARS + envaseCustomARSVal;
+    document.getElementById('cmpGenericUnit').textContent = fmtARS(genericUnitARS) + ' (' + fmtUSD(genericUnitARS/fx) + ')';
+    document.getElementById('cmpGenericBatch').textContent = fmtARS(genericUnitARS * (state.qty||0)) + ' (' + fmtUSD(genericUnitARS * (state.qty||0) / fx) + ')';
+    document.getElementById('cmpCustomUnit').textContent = fmtARS(customUnitARS) + ' (' + fmtUSD(customUnitARS/fx) + ')';
+    document.getElementById('cmpCustomMoq').textContent = fmtARS(customUnitARS * 3000) + ' (' + fmtUSD(customUnitARS * 3000 / fx) + ')';
+
+    document.getElementById('unitARS').textContent = fmtARS(unitARS) + ' / u';
+    document.getElementById('unitUSD').textContent = fmtUSD(unitUSD) + ' / u';
+
+    var unitCard = document.querySelector('.total-card');
+    var oldBadge = unitCard.querySelector('.badge');
+    if(oldBadge) oldBadge.remove();
+    var ub = document.createElement('span');
+    if(unitARS <= 13500) badge(ub,'good','Dentro del objetivo (≤ ARS 15.000)');
+    else if(unitARS <= 15000) badge(ub,'warn','Al límite del objetivo');
+    else badge(ub,'critical','Supera el objetivo de ARS 15.000');
+    ub.style.marginTop = '4px';
+    unitCard.insertBefore(ub, document.getElementById('unitBadgeWrap'));
+
+    var sorted = components.slice().sort(function(a,b){ return b.value - a.value; });
+    var max = sorted.length ? sorted[0].value : 1;
+    if(max <= 0) max = 1;
+    var barsEl = document.getElementById('cogsBars');
+    barsEl.innerHTML = '';
+    sorted.forEach(function(c){
+      var row = document.createElement('div');
+      row.className = 'bar-row';
+      var pct = Math.max((c.value / max) * 100, 1);
+      row.innerHTML =
+        '<span class="bar-label">'+c.label+'</span>' +
+        '<span class="bar-track"><span class="bar-fill" style="width:'+pct+'%"></span></span>' +
+        '<span class="bar-val">'+fmtARS(c.value)+'</span>';
+      barsEl.appendChild(row);
+    });
+
+    var qty = state.qty > 0 ? state.qty : 0;
+    var prodARS = qty * unitARS;
+    var prodUSD = prodARS / fx;
+    document.getElementById('prodARS').textContent = fmtARS(prodARS);
+    document.getElementById('prodUSD').textContent = '(' + fmtUSD(prodUSD) + ')';
+    document.getElementById('rowProdARS').textContent = fmtARS(prodARS);
+    document.getElementById('rowProdUSD').textContent = fmtUSD(prodUSD);
+
+    var totalProjectUSD = prodUSD;
+    var totalPendingUSD = prodUSD;
+    oneTimeItems.forEach(function(it){
+      var raw = state['amt_'+it.id] || 0;
+      var usdVal = it.currency === 'usd' ? raw : raw / fx;
+      var arsVal = it.currency === 'usd' ? raw * fx : raw;
+      var convEl = document.getElementById('conv_'+it.id);
+      if(convEl){
+        convEl.textContent = it.currency === 'usd' ? ('≈ ' + fmtARS(arsVal)) : ('≈ ' + fmtUSD(usdVal));
+      }
+      totalProjectUSD += usdVal;
+      if(!state['paid_'+it.id]) totalPendingUSD += usdVal;
+    });
+
+    var totalProjectARS = totalProjectUSD * fx;
+    var totalPendingARS = totalPendingUSD * fx;
+
+    document.getElementById('totalProjectARS').textContent = fmtARS(totalProjectARS);
+    document.getElementById('totalProjectUSD').textContent = fmtUSD(totalProjectUSD);
+    document.getElementById('totalPendingARS').textContent = fmtARS(totalPendingARS);
+    document.getElementById('totalPendingUSD').textContent = fmtUSD(totalPendingUSD);
+    document.getElementById('out_pendingMini').textContent = fmtUSD(totalPendingUSD);
+
+    var pb = document.getElementById('totalProjectBadge');
+    if(totalProjectUSD <= 9000) badge(pb,'good','Dentro del objetivo (≤ USD 10.000)');
+    else if(totalProjectUSD <= 10000) badge(pb,'warn','Al límite del objetivo');
+    else badge(pb,'critical','Supera el objetivo de USD 10.000');
+
+    var pdb = document.getElementById('totalPendingBadge');
+    badge(pdb,'warn','Sin contar lo ya pagado');
+
+    var capital = state.capital || 0, reserve = state.reserve || 0;
+    var available = capital - reserve;
+    document.getElementById('out_available').textContent = fmtUSD(available);
+
+    var gap = totalPendingUSD - available;
+    var gapEl = document.getElementById('gapLine');
+    if(gap <= 0){
+      gapEl.style.background = 'var(--good-bg)'; gapEl.style.color = 'var(--good)';
+      gapEl.innerHTML = '<b>Alcanza con el capital comprometido.</b> Quedaría un excedente de ' + fmtUSD(-gap) + ' sobre lo pendiente de invertir, respetando la reserva mínima.';
+    } else {
+      gapEl.style.background = 'var(--warn-bg)'; gapEl.style.color = 'var(--warn)';
+      gapEl.innerHTML = '<b>Falta cubrir ' + fmtUSD(gap) + '.</b> Es la diferencia entre lo pendiente de invertir (' + fmtUSD(totalPendingUSD) + ') y lo disponible hoy respetando la reserva (' + fmtUSD(available) + '). Se puede cerrar con aportes adicionales, preventa, o fasando gastos como marketing y el packaging secundario hasta después del primer lote.';
+    }
+  }
+
+  document.getElementById('resetBtn').addEventListener('click', function(){
+    state = Object.assign({}, DEFAULTS);
+    saveStore(state);
+    document.getElementById('fx').value = state.fx;
+    document.getElementById('qty').value = state.qty;
+    document.getElementById('capital').value = state.capital;
+    document.getElementById('reserve').value = state.reserve;
+    document.getElementById('envaseCustomUSD').value = state.envaseCustomUSD;
+    document.getElementById('envaseGenericARS').value = state.envaseGenericARS;
+    document.getElementById('envaseModeGeneric').checked = state.envaseMode !== 'custom';
+    document.getElementById('envaseModeCustom').checked = state.envaseMode === 'custom';
+    cogsFields.forEach(function(f){ document.getElementById(f.id).value = state[f.id]; });
+    oneTimeItems.forEach(function(it){
+      document.getElementById('amt_'+it.id).value = state['amt_'+it.id];
+      document.getElementById('paid_'+it.id).checked = state['paid_'+it.id];
+    });
+    render();
+  });
+
+  render();
+})();
+</script>
+
+</body>
+</html>
