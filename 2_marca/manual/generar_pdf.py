@@ -1,5 +1,5 @@
-"""Genera marca/Pulso_Manual_de_marca.pdf desde marca/manual/manual.html.
-Uso: python3 marca/manual/generar_pdf.py  (necesita: pip install playwright && playwright install chromium)"""
+"""Genera 2_marca/Pulso_Manual_de_marca.pdf desde marca/manual/manual.html.
+Uso: python3 2_marca/manual/generar_pdf.py  (necesita: pip install playwright && playwright install chromium)"""
 import pathlib
 from playwright.sync_api import sync_playwright
 aqui = pathlib.Path(__file__).resolve().parent

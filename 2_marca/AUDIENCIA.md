@@ -8,7 +8,7 @@
 
 - **Edad:** 15 a 40 años (definido en el manual de marca).
 - **Geografía:** Argentina primero. Arrancamos por las ciudades más grandes, con foco inicial en **Buenos Aires — Capital y zona norte del GBA**. Expansión a otras ciudades grandes del país en etapas siguientes *(cuáles, a definir)*.
-- **Nivel socioeconómico:** medio-alto. Dispuesta a pagar entre **USD 15 y 75** por un producto de fragancia/beauty, según la marca y el formato — este es el rango que validamos mirando a la competencia directa (Mixologie, Cyklar, Gisou) en [BENCHMARK.md](../referencia/BENCHMARK.md).
+- **Nivel socioeconómico:** medio-alto. Dispuesta a pagar entre **USD 15 y 75** por un producto de fragancia/beauty, según la marca y el formato — este es el rango que validamos mirando a la competencia directa (Mixologie, Cyklar, Gisou) en [BENCHMARK.md](../5_referencia/BENCHMARK.md).
 
 ## Estilo de vida
 
@@ -36,7 +36,7 @@
 
 ## Qué implica esto para Pulso
 
-- **Precio:** el rango USD 15–75 valida el pricing sugerido en BENCHMARK.md (USD 20–30 para el keychain) — no estamos ni regalados ni fuera de mercado para esta audiencia.
+- **Precio:** el benchmark sugería USD 20–30 para el llavero, pensado para un frasco de 20–30 ml. Con el producto actual (15 ml + funda de cuero) el precio está **pendiente**; el rango que paga esta audiencia (USD 15–75) es el marco de referencia.
 - **Contenido:** la estrategia de TikTok/Instagram tiene que hablar en el idioma de las tendencias que vienen de EEUU, no inventar una estética paralela — hay que estar al tanto de qué se viene afuera y traducirlo a Buenos Aires.
 - **Influencers:** buscar perfiles de moda/beauty que lideren tendencia, no cuentas grandes por alcance ni perfiles de descuentos/cupones — coincide con la lógica de micro-influencers auténticos que ya identificamos en Gisou y Phlur (ver BENCHMARK.md).
 - **Producto:** al ser gente que ya invierte en su rutina de belleza, Pulso no compite por "primera compra en la categoría" sino por sumarse a una rutina ya instalada — el argumento de venta es diferenciación (accesorio, no frasco de tocador), no educación de categoría.

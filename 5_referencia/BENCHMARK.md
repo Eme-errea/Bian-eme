@@ -1,3 +1,5 @@
+> 📌 **Cómo leer este archivo:** el análisis de la competencia (concepto, comunicación, precios, errores a evitar) sigue vigente. Lo que dice sobre **nuestro** producto (20–30 ml, 70 ml home, cierre a rosca, recarga) es de una etapa anterior: el producto de hoy está en [PRODUCT_SPEC.md](../1_producto/PRODUCT_SPEC.md).
+
 # Benchmark Competitivo — Perfume como Accesorio
 
 > Investigación para una marca de perfume-accesorio en formato llavero (20–30ml). Buenos Aires, Argentina, 2026.
@@ -447,7 +449,7 @@ Fueguia 1833 tiene la identidad local pero a $320 el frasco. El mercado accesibl
 
 ### Insights accionables
 
-> **Nota (13/09/2026):** este benchmark se hizo cuando el plan todavía incluía dos formatos (30ml llavero + 70ml home). El producto se definió después como **formato único** de 20–30ml, y la recarga quedó para **post-MVP** — ver [PRODUCT_SPEC.md](../PRODUCT_SPEC.md). Los puntos de abajo que mencionan el 70ml o la recarga como parte del lanzamiento quedaron desactualizados; el resto del análisis competitivo sigue siendo válido.
+> **Nota (13/09/2026):** este benchmark se hizo cuando el plan todavía incluía dos formatos (30ml llavero + 70ml home). El producto se definió después como **formato único** de 20–30ml, y la recarga quedó para **post-MVP** — ver [PRODUCT_SPEC.md](../1_producto/PRODUCT_SPEC.md). Los puntos de abajo que mencionan el 70ml o la recarga como parte del lanzamiento quedaron desactualizados; el resto del análisis competitivo sigue siendo válido.
 
 **Formato:** El llavero de 20–30ml es el diferencial de producto y el foco único de lanzamiento (ya no hay versión 70ml/home en el plan actual).
 

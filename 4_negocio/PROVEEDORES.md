@@ -1,6 +1,6 @@
 # Proveedores — vigentes
 
-> Solo los proveedores del producto actual. La búsqueda anterior de molde propio (Uzone, Apogee, Cosmopak, silicona, etc.) está en [archivo/PACKAGING.md](../archivo/PACKAGING.md).
+> Solo los proveedores del producto actual. La búsqueda anterior de molde propio (Uzone, Apogee, Cosmopak, silicona, etc.) está en [9_archivo/PACKAGING.md](../9_archivo/PACKAGING.md).
 >
 > Actualizado: 08/12/2026
 
@@ -24,7 +24,7 @@
 
 ## Funda de cuero
 
-- Colores: bordo, cherry, negro y camel (ver [PRODUCT_SPEC.md](../PRODUCT_SPEC.md#modelos-funda--etiqueta)).
+- Colores: bordo, cherry, negro y camel (ver [PRODUCT_SPEC.md](../1_producto/PRODUCT_SPEC.md#modelos-funda--etiqueta)).
 - **Iniciales:** preguntar técnica (grabado en caliente o láser), ubicación, costo y tiempo extra por unidad.
 - Pedir muestras físicas de cada cuero (acabado satinado, costura al tono) antes de confirmar producción.
 
