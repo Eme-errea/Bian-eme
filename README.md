@@ -8,6 +8,23 @@ Bianca & Eme · 2026 · [@pulsobsas](https://instagram.com/pulsobsas)
 
 ---
 
+## 🗺️ Mapa del repo
+
+```
+📄 README.md          ← estás acá: qué es Pulso + este mapa
+📄 PLAN.md            ← qué falta hacer, en orden
+📄 PRODUCT_SPEC.md    ← cómo es el producto (frasco, funda, etiqueta)
+📁 marca/             ← manual de marca (PDF) + audiencia
+📁 negocio/           ← proveedores, contrato con Facu, acuerdo de socias
+📁 referencia/        ← benchmark de competencia
+📁 archivo/           ← 🗄️ lo viejo, ya no aplica
+📁 assets/            ← imágenes
+```
+
+Todo lo que está **fuera de `archivo/`** es como es Pulso hoy.
+
+---
+
 ## El concepto
 
 **El perfume fue diseñado para el movimiento.**
