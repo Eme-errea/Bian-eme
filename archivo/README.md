@@ -1,13 +1,13 @@
-# Archivo
+# 🗄️ Archivo — lo viejo
 
-Material exploratorio que ya no aplica al producto actual. No se borra: queda como historia de decisiones.
+Nada de esta carpeta es como es Pulso hoy. Queda guardado como historia de cómo llegamos acá.
 
-| Archivo | Qué era |
-|---|---|
-| [PRODUCT_SPEC_v1.3.md](PRODUCT_SPEC_v1.3.md) | Spec del frasco de molde propio ("organic pebble") |
-| [PACKAGING.md](PACKAGING.md) | Búsqueda de proveedores para molde propio: Uzone, Apogee, Cosmopak, silicona, zamac, etc. |
-| [LOGO_EXPLORACION.md](LOGO_EXPLORACION.md) | Exploración tipográfica previa al manual |
-| [PRESUPUESTO.html](PRESUPUESTO.html) | Calculadora de inversión con costos de molde propio |
-| [TONO.md](TONO.md) | Guía de tono — reemplazada por el manual (págs. 6–8) |
-| [Pulso_Manual_de_marca_v3.pdf](Pulso_Manual_de_marca_v3.pdf) | Manual de marca v3 (oct 2026) — reemplazado por la v4 |
-| [assets/](assets/) | Renders y spec sheet del frasco anterior |
+| Archivo viejo | Qué era | Lo vigente está en |
+|---|---|---|
+| [Pulso_Manual_de_marca_v3.pdf](Pulso_Manual_de_marca_v3.pdf) | Manual de marca v3 (oct 2026, armado en ChatGPT) | [marca/Pulso_Manual_de_marca.pdf](../marca/Pulso_Manual_de_marca.pdf) |
+| [PRODUCT_SPEC_v1.3.md](PRODUCT_SPEC_v1.3.md) | Spec del frasco de molde propio ("organic pebble") | [PRODUCT_SPEC.md](../PRODUCT_SPEC.md) |
+| [PACKAGING.md](PACKAGING.md) | Búsqueda de proveedores para molde propio: Uzone, Apogee, Cosmopak, silicona, zamac, etc. | [negocio/PROVEEDORES.md](../negocio/PROVEEDORES.md) |
+| [LOGO_EXPLORACION.md](LOGO_EXPLORACION.md) | Exploración de tipografías para el logo | Manual de marca, pág. 10 |
+| [TONO.md](TONO.md) | Guía de tono suelta | Manual de marca, págs. 6–8 |
+| [PRESUPUESTO.html](PRESUPUESTO.html) | Calculadora de inversión con costos de molde propio | — (se rehace con los precios nuevos) |
+| [assets/](assets/) | Renders y spec sheet del frasco anterior | [assets/](../assets/) |
