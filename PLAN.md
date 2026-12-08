@@ -12,6 +12,7 @@
 - [ ] **Probar la muestra:** engrimpado, fuga colgado y boca abajo, y que la tapa no se suelte (el proveedor ya mandó videos).
 - [ ] **Proveedor China:** confirmar MOQ, precio por unidad, envío y tiempos.
 - [ ] **Funda de cuero:** Facu cotiza con proveedores de cuero (con el frasco en mano). Pedir muestras físicas de los 4 colores.
+- [ ] **Iniciales en la funda:** preguntarle al proveedor de cuero técnica, ubicación, costo y tiempo por unidad.
 - [ ] **Etiqueta sticker:** Facu manda calcos y colores. Elegir imprenta y material (que aguante perfume y roce).
 - [ ] **Etiqueta camel:** letras camel sobre crema no pasan el contraste del manual — decidir si van letras bordo o un camel más oscuro.
 - [ ] **Colores de lanzamiento:** cuáles de los 4 modelos salen en la primera tirada (bordo, cherry, negro, camel).
@@ -30,7 +31,7 @@ Detalle: [PRODUCT_SPEC.md](PRODUCT_SPEC.md) · [negocio/PROVEEDORES.md](negocio/
 
 - [ ] **Instagram** (`@pulsobsas`, ya creada) — bio + primeros 9 posts listos para publicar.
 - [ ] **TikTok** (`@pulsobsas`, ya creada) — guía de primeros 5 videos con script, concepto y assets.
-- [ ] **Web en Tiendanube** (integra MercadoPago y envíos) — Home / Producto / Historia / Contacto.
+- [ ] **Web en Tiendanube** (integra MercadoPago y envíos) — Home / Producto / Historia / Contacto. Con opción de iniciales en la funda al comprar.
 - [ ] **Fotos propias** del producto con las fundas (reglas de fotografía: pendiente del manual).
 
 ## 4 · Marca — pendientes del manual

@@ -25,6 +25,7 @@
 ## Funda de cuero
 
 - Colores: bordo, cherry, negro y camel (ver [PRODUCT_SPEC.md](../PRODUCT_SPEC.md#modelos-funda--etiqueta)).
+- **Iniciales:** preguntar técnica (grabado en caliente o láser), ubicación, costo y tiempo extra por unidad.
 - Pedir muestras físicas de cada cuero (acabado satinado, costura al tono) antes de confirmar producción.
 
 ## Líquido — Joaquín

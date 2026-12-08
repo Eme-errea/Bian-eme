@@ -85,7 +85,17 @@ La funda abraza el frasco por los costados y la base, y deja una **ventana front
 | Costura   | Pespunte visible en el contorno |
 | Ventana   | Frontal, deja ver etiqueta y líquido |
 | Colores   | Ver tabla de modelos abajo (Sección 6) |
+| Personalización | **Iniciales** de la clienta en la funda — técnica, ubicación y costo a definir con el proveedor de cuero |
 | Medidas   | **Dependen del frasco** — Facu las saca de la muestra |
+
+### Iniciales en la funda
+
+Vamos a ofrecer personalizar la funda con las iniciales de la clienta. A definir con el proveedor de cuero:
+- **Técnica:** grabado en caliente (hot stamping, en seco o con lámina) o láser
+- **Ubicación:** dónde van en la funda sin tapar la ventana de la etiqueta
+- **Tipografía:** según el manual de marca (Bricolage Grotesque o Space Mono)
+- **Costo extra y tiempo** por unidad, y si se hace al momento del pedido o en tanda
+- Cómo se pide en la web (campo de texto en Tiendanube)
 
 > **Bloqueante:** Facu no puede cotizar con proveedores de cuero hasta tener el frasco en mano (11/12).
 

@@ -20,7 +20,7 @@ Para acompañarte, no para esperarte.
 ### El producto hoy (dic 2026)
 
 - **Frasco:** vidrio de China que ya trae tapa + hook — **15 ml, confirmado**
-- **Funda:** cuero cosido con ventana frontal — bordo, cherry, negro y camel
+- **Funda:** cuero cosido con ventana frontal — bordo, cherry, negro y camel. Personalizable con iniciales
 - **Etiqueta:** sticker vertical con `pulso`
 - **Spray:** bomba engrimpada (la engrimpadora la tenemos nosotras)
 - **Líquido:** formulación propia de Joaquín, alcohol de cereal destilado
