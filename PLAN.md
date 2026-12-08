@@ -39,7 +39,6 @@ Detalle: [PRODUCT_SPEC.md](PRODUCT_SPEC.md) · [negocio/PROVEEDORES.md](negocio/
 - [ ] Exportar el logo en SVG y PNG.
 - [ ] Área de protección y tamaño mínimo del logo (impreso y en la etiqueta).
 - [ ] CMYK y Pantone de toda la paleta (con la imprenta), incluidos negro y camel.
-- [ ] Sumar al manual (v4) los colores nuevos y actualizar la página "El objeto" — ver [marca/MANUAL_DE_MARCA.md](marca/MANUAL_DE_MARCA.md).
 
 ## 5 · Operaciones
 
@@ -70,7 +69,7 @@ Detalle: [PRODUCT_SPEC.md](PRODUCT_SPEC.md) · [negocio/PROVEEDORES.md](negocio/
 ## Hecho ✅
 
 - **Nombre:** Pulso. Instagram y TikTok `@pulsobsas` creados.
-- **Manual de marca v3** (oct 2026): logo en Bricolage Grotesque, paleta bordo + sky, tono, arquetipos. Ver [marca/](marca/).
+- **Manual de marca v4** (dic 2026): concepto, arquetipos, valores, tono, logo, color (incluye fundas negro y camel), el objeto nuevo. Ver [marca/](marca/).
 - **Audiencia y tono** definidos.
 - **Producto:** frasco de China con hook + funda de cuero + sticker, 15 ml, spray engrimpado, no recargable en el lanzamiento (dic 2026).
 - **Muestras + engrimpadora** compradas.

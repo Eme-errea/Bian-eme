@@ -85,7 +85,7 @@ Frases cortas. Muy cortas. Le hablamos de vos. Momentos, no características. No
 
 **La regla de oro:** si el texto se podría usar para vender cualquier otra cosa, no es Pulso.
 
-Todo el sistema de marca (logo, color, tipografía, tono): [manual de marca](marca/Pulso_Manual_de_marca_v3.pdf)
+Todo el sistema de marca (logo, color, tipografía, tono): [manual de marca](marca/Pulso_Manual_de_marca.pdf)
 
 ---
 
@@ -101,26 +101,27 @@ Diciembre 2026: llegan las muestras del frasco (11/12). Después: fundas, etique
 
 ---
 
-## Dónde está cada cosa
+## Qué está vigente y qué es viejo
 
-**Regla:** cada tema vive en **un solo archivo** (su fuente). Este README es solo un resumen: si algo cambia, se cambia primero en la fuente y después acá.
+### ✅ Vigente — esto es Pulso hoy
 
-| Tema | Fuente |
+| Tema | Archivo |
 |---|---|
-| Concepto, valores, arquetipos, fragancias, tono, logo, color, tipografía | [Manual de marca (PDF)](marca/Pulso_Manual_de_marca_v3.pdf) + cambios posteriores en [marca/MANUAL_DE_MARCA.md](marca/MANUAL_DE_MARCA.md) |
-| Audiencia en detalle y qué implica (precio, contenido, influencers) | [marca/AUDIENCIA.md](marca/AUDIENCIA.md) |
-| El producto: frasco, funda, etiqueta, colores por modelo | [PRODUCT_SPEC.md](PRODUCT_SPEC.md) |
-| Qué falta hacer | [PLAN.md](PLAN.md) |
-| Proveedores | [negocio/PROVEEDORES.md](negocio/PROVEEDORES.md) |
+| Concepto, arquetipos, valores, tono, fragancias, logo, color, tipografía | [Manual de marca v4 (PDF)](marca/Pulso_Manual_de_marca.pdf) |
+| El producto: frasco, funda, etiqueta, modelos de color | [PRODUCT_SPEC.md](PRODUCT_SPEC.md) |
+| Qué falta hacer y en qué orden | [PLAN.md](PLAN.md) |
+| Audiencia en detalle (precio, contenido, influencers) | [marca/AUDIENCIA.md](marca/AUDIENCIA.md) |
+| Proveedores actuales | [negocio/PROVEEDORES.md](negocio/PROVEEDORES.md) |
+| Contrato con Facu · acuerdo de socias | [negocio/](negocio/) |
+| Competencia (sigue sirviendo como referencia) | [referencia/BENCHMARK.md](referencia/BENCHMARK.md) |
 
-### Carpetas
+**Regla:** cada tema vive en un solo archivo. Si algo cambia, se cambia ahí (y en este resumen si hace falta). El manual se edita desde [marca/manual/](marca/manual/) — ver [marca/README.md](marca/README.md).
 
+### 🗄️ Viejo — ya no aplica
 
-| Archivo | Qué tiene |
-|---|---|
-| [PLAN.md](PLAN.md) | Qué falta y en qué orden |
-| [PRODUCT_SPEC.md](PRODUCT_SPEC.md) | El producto en detalle: frasco, funda, etiqueta, colores, QC |
-| [marca/](marca/) | Manual de marca (PDF), cambios posteriores, audiencia |
-| [negocio/](negocio/) | Proveedores actuales, contrato con Facu, acuerdo de socias |
-| [referencia/BENCHMARK.md](referencia/BENCHMARK.md) | Competencia: Gisou, Cyklar, Phlur, Mixologie, Fueguia |
-| [archivo/](archivo/) | Lo exploratorio que ya no aplica |
+Todo lo que está en [archivo/](archivo/). Es la historia de cómo llegamos acá, no cómo es el producto:
+
+- El frasco de **molde propio** ("organic pebble", cerámica, cierre a rosca, hardware dorado, 20–30 ml) y toda la búsqueda de proveedores para fabricarlo (Uzone, Apogee, Cosmopak, silicona, etc.).
+- El **manual v3**, la exploración del logo, la guía de tono suelta y el presupuesto armado con costos de molde.
+
+Si un archivo viejo contradice a uno vigente, **manda el vigente**.

@@ -1,6 +1,6 @@
 # Audiencia — Perfil de usuario y compradores
 
-> A quién le vendemos Pulso, bajado a tierra. Complementa los cuatro arquetipos de marca (Outlaw, Creadora, Beauty setter, Práctica) del [manual de marca](Pulso_Manual_de_marca_v3.pdf).
+> A quién le vendemos Pulso, bajado a tierra. Complementa los cuatro arquetipos de marca (Outlaw, Creadora, Beauty setter, Práctica) del [manual de marca](Pulso_Manual_de_marca.pdf).
 
 ---
 

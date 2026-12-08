@@ -112,7 +112,7 @@ Sticker vertical pegado en el frente del vidrio, visible a través de la ventana
 
 ## Modelos: funda + etiqueta
 
-Formato: fondo de etiqueta / letras. Los colores de manual salen de [Pulso_Manual_de_marca_v3.pdf](marca/Pulso_Manual_de_marca_v3.pdf); **negro y camel son nuevos (dic 2026) y todavía no están en el manual**.
+Formato: fondo de etiqueta / letras. Los colores salen del [manual de marca](marca/Pulso_Manual_de_marca.pdf) (negro y camel: solo fundas).
 
 | Modelo | Funda | Etiqueta: fondo | Etiqueta: letras | Contraste |
 | ------ | ----- | --------------- | ---------------- | --------- |
