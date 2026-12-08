@@ -103,11 +103,24 @@ Diciembre 2026: llegan las muestras del frasco (11/12). Después: fundas, etique
 
 ## Dónde está cada cosa
 
+**Regla:** cada tema vive en **un solo archivo** (su fuente). Este README es solo un resumen: si algo cambia, se cambia primero en la fuente y después acá.
+
+| Tema | Fuente |
+|---|---|
+| Concepto, valores, arquetipos, fragancias, tono, logo, color, tipografía | [Manual de marca (PDF)](marca/Pulso_Manual_de_marca_v3.pdf) + cambios posteriores en [marca/MANUAL_DE_MARCA.md](marca/MANUAL_DE_MARCA.md) |
+| Audiencia en detalle y qué implica (precio, contenido, influencers) | [marca/AUDIENCIA.md](marca/AUDIENCIA.md) |
+| El producto: frasco, funda, etiqueta, colores por modelo | [PRODUCT_SPEC.md](PRODUCT_SPEC.md) |
+| Qué falta hacer | [PLAN.md](PLAN.md) |
+| Proveedores | [negocio/PROVEEDORES.md](negocio/PROVEEDORES.md) |
+
+### Carpetas
+
+
 | Archivo | Qué tiene |
 |---|---|
 | [PLAN.md](PLAN.md) | Qué falta y en qué orden |
 | [PRODUCT_SPEC.md](PRODUCT_SPEC.md) | El producto en detalle: frasco, funda, etiqueta, colores, QC |
-| [marca/](marca/) | Manual de marca (PDF), cambios posteriores, tono, audiencia |
+| [marca/](marca/) | Manual de marca (PDF), cambios posteriores, audiencia |
 | [negocio/](negocio/) | Proveedores actuales, contrato con Facu, acuerdo de socias |
 | [referencia/BENCHMARK.md](referencia/BENCHMARK.md) | Competencia: Gisou, Cyklar, Phlur, Mixologie, Fueguia |
 | [archivo/](archivo/) | Lo exploratorio que ya no aplica |

@@ -1,3 +1,5 @@
+> 🗄️ **ARCHIVO — ya no aplica.** El tono quedó entero en el manual de marca (págs. 6–8): [marca/](../marca/).
+
 # Guía de tono de voz — Pulso
 
 ---

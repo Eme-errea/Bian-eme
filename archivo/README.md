@@ -8,4 +8,5 @@ Material exploratorio que ya no aplica al producto actual. No se borra: queda co
 | [PACKAGING.md](PACKAGING.md) | Búsqueda de proveedores para molde propio: Uzone, Apogee, Cosmopak, silicona, zamac, etc. |
 | [LOGO_EXPLORACION.md](LOGO_EXPLORACION.md) | Exploración tipográfica previa al manual |
 | [PRESUPUESTO.html](PRESUPUESTO.html) | Calculadora de inversión con costos de molde propio |
+| [TONO.md](TONO.md) | Guía de tono — reemplazada por el manual (págs. 6–8) |
 | [assets/](assets/) | Renders y spec sheet del frasco anterior |
