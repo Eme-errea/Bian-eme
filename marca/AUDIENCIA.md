@@ -6,7 +6,7 @@
 
 ## Quién es
 
-- **Edad:** núcleo entre 18 y 35 años, con el centro de gravedad en Gen Z tardía y millennials jóvenes (dentro de ese rango, hasta 40 en el extremo superior).
+- **Edad:** 15 a 40 años (definido en el manual de marca).
 - **Geografía:** Argentina primero. Arrancamos por las ciudades más grandes, con foco inicial en **Buenos Aires — Capital y zona norte del GBA**. Expansión a otras ciudades grandes del país en etapas siguientes *(cuáles, a definir)*.
 - **Nivel socioeconómico:** medio-alto. Dispuesta a pagar entre **USD 15 y 75** por un producto de fragancia/beauty, según la marca y el formato — este es el rango que validamos mirando a la competencia directa (Mixologie, Cyklar, Gisou) en [BENCHMARK.md](../referencia/BENCHMARK.md).
 

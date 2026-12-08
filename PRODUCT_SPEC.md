@@ -4,7 +4,7 @@
 
 > Documento maestro de referencia para Facundo Cardozo (diseño), proveedores de cuero e imprenta.
 >
-> **Cambio de rumbo (dic 2026):** dejamos de lado el frasco de molde propio (forma "organic pebble", cerámica/vidrio custom, MOQs de 3.000–15.000). El producto ahora se arma con **un frasco estándar de China que ya trae el hook**, una **funda de cuero** y una **etiqueta sticker**. La v1.3 queda en el historial de git como referencia.
+> El producto se arma con **un frasco de vidrio de China que ya trae el hook**, una **funda de cuero** y una **etiqueta sticker**. La versión anterior (frasco de molde propio) está en [archivo/](archivo/).
 
 ![Render Pulso — fundas de cuero](assets/pulso-render-fundas-cuero.png)
 
@@ -59,7 +59,7 @@
 | Cierre   | Bomba de spray engrimpada al cuello + tapa cobertora |
 | Medidas  | **A relevar con la muestra el 11/12** (alto, ancho, profundidad, peso lleno) |
 
-> **Hardware:** el hook pasa a ser plateado (antes la propuesta era Antique Brass). Viene de fábrica, así que no hace falta proveedor de mosquetón aparte.
+> **Hardware:** el hook es plateado y viene de fábrica con la tapa.
 
 ---
 
@@ -152,7 +152,7 @@ Facu manda los archivos de calcos y colores. Tipografía, colores y reglas de us
 | Test | Criterio |
 | ---- | -------- |
 | Leak Test | 0 goteo en 24h / 48h, colgado y boca abajo |
-| Tapa colgando | La tapa no se suelta con el frasco colgado y en movimiento (antes pedíamos rosca — el proveedor mandó videos de que no se suelta; confirmar en mano con las muestras) |
+| Tapa colgando | La tapa no se suelta con el frasco colgado y en movimiento (el proveedor mandó videos; confirmar en mano con las muestras) |
 | Spray Test | Atomización uniforme después de engrimpar |
 | Hook Load Test | Aguanta el frasco lleno + funda sin abrirse |
 | Etiqueta | No se despega ni se borra con perfume / roce |

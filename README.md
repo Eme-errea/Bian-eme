@@ -1,51 +1,113 @@
-# Pulso
+# pulso
 
 **Perfume para llevarlo puesto.**
 
-Buenos Aires, Argentina — 2026 · Founders: Bianca & Eme  
-Instagram / TikTok: [@pulsobsas](https://instagram.com/pulsobsas)
-
----
-
-## Qué es
-
-El primer perfume diseñado como accesorio de moda.  
-Nació para vivir en tu cartera, no en tu cómoda.  
-Para acompañarte, no para esperarte.
-
-**Llevalo puesto.**
+Bianca & Eme · 2026 · [@pulsobsas](https://instagram.com/pulsobsas)
 
 ![Pulso](assets/pulso-render-fundas-cuero.png)
 
-### El producto hoy (dic 2026)
+---
 
-- **Frasco:** vidrio de China que ya trae tapa + hook — **15 ml, confirmado**
-- **Funda:** cuero cosido con ventana frontal — bordo, cherry, negro y camel. Personalizable con iniciales
-- **Etiqueta:** sticker vertical con `pulso`
-- **Spray:** bomba engrimpada (la engrimpadora la tenemos nosotras)
-- **Líquido:** formulación propia de Joaquín, alcohol de cereal destilado
+## El concepto
+
+**El perfume fue diseñado para el movimiento.**
+
+Para la vida que pasa en el camino — de reunión en reunión, en la oficina, en el taxi, en el bar a la 1am, frente al espejo entre canciones.
+
+El frasco de perfume quedó en casa. Vos no.  
+Tu día no pasa en un solo lugar. Tu perfume tampoco debería quedarse en uno.
+
+Pulso es **el primer perfume diseñado como accesorio de moda**. Nació para vivir en tu cartera, no en tu cómoda. Para acompañarte, no para esperarte. Se cuelga, se ve, se muestra.
+
+### Por qué ahora
+
+No hay nada en el mercado argentino que se sienta genuinamente cool. Ella ya curó su playlist, su depto, su outfit. **El aroma es la última capa sin curar — y la más íntima.**
+
+---
+
+## Para quién
+
+Mujeres de **15 a 40 años**, nivel medio-alto, con la vida afuera: trabajo, salidas, bares, eventos. Saben de moda y tendencias, ya tienen su rutina de belleza y priorizan lo novedoso por sobre el precio. Lanzamos primero en **Buenos Aires** (Capital y zona norte del GBA).
+
+Cuatro maneras de llevarlo puesto:
+
+| Arquetipo | Quién es |
+|---|---|
+| **Outlaw** | Rompe las reglas. Se mueve mucho por la ciudad. No sigue las reglas de la perfumería — las rompe. |
+| **Creadora** | La mueve la curiosidad. Se anima a lo que no existía. Fragancia como accesorio. |
+| **Beauty setter** | Sabe qué se viene antes de que llegue y quiere ser de las primeras en tenerlo. |
+| **Práctica** | Pasa el día afuera y quiere llegar a cada lugar oliendo como cuando salió de casa. No se resigna: retoca. |
+
+Más detalle: [marca/AUDIENCIA.md](marca/AUDIENCIA.md)
+
+---
+
+## Tres fragancias. Tres momentos.
+
+**7pm** *(nombre de ejemplo)*  
+Son las 7pm. La ciudad cambia de ropa. Vos también. Ese momento entre el trabajo y la noche, cuando todo todavía puede pasar.
+
+**una vuelta más** *(nombre de ejemplo)*  
+Decidiste quedarte una vuelta más. La música subió. Alguien te miró. Hay una versión tuya que solo aparece después de medianoche — esta fragancia es para ella.
+
+**Momento 3 — de día** *(a definir)*  
+Nombre y descripción pendientes.
+
+Las hace Joaquín: formulación propia con alcohol de cereal destilado.
+
+---
+
+## Lo que creemos
+
+- **Effortlessness** — belleza que no lo intenta demasiado, pero llega fuerte.
+- **Movilidad** — hecho para la vida real: calles, bares, azoteas, taxis.
+- **Identidad** — fragancia como autoexpresión, no como performance de seducción.
+- **Diseño** — el objeto importa tanto como el aroma. *(propuesta)*
+- **Coolness sin explicación** — la marca nunca se sobreexplica.
+
+---
+
+## El objeto
+
+- **Frasco** de vidrio transparente, **15 ml**, con tapa plateada y **hook** para colgar de la cartera
+- **Spray**
+- **Funda de cuero** cosida, con ventana adelante — bordo, cherry, negro y camel. **Personalizable con iniciales**
+- **Etiqueta** sticker vertical con `pulso`
 - No recargable en el lanzamiento
 
-Detalle completo: [PRODUCT_SPEC.md](PRODUCT_SPEC.md)
+Detalle técnico: [PRODUCT_SPEC.md](PRODUCT_SPEC.md)
+
+---
+
+## Cómo habla Pulso
+
+Frases cortas. Muy cortas. Le hablamos de vos. Momentos, no características. No explica el chiste.
+
+**La regla de oro:** si el texto se podría usar para vender cualquier otra cosa, no es Pulso.
+
+Todo el sistema de marca (logo, color, tipografía, tono): [manual de marca](marca/Pulso_Manual_de_marca_v3.pdf)
+
+---
+
+## En qué estamos
+
+Diciembre 2026: llegan las muestras del frasco (11/12). Después: fundas, etiqueta, fragancias, redes y web. Paso a paso en [PLAN.md](PLAN.md).
+
+| Quién | Qué hace |
+|---|---|
+| **Bianca & Eme** | Fundadoras. Todas las decisiones |
+| **Facundo Cardozo** | Diseño: etiqueta, funda y proveedores de cuero |
+| **Joaquín** | Las fragancias |
 
 ---
 
 ## Dónde está cada cosa
 
-| | Archivo | Qué tiene |
-|---|---|---|
-| 🗺️ | [PLAN.md](PLAN.md) | **Hoja de ruta: qué falta y en qué orden** |
-| 🧴 | [PRODUCT_SPEC.md](PRODUCT_SPEC.md) | El producto: frasco, funda, etiqueta, modelos de color, QC |
-| 🎨 | [marca/Pulso_Manual_de_marca_v3.pdf](marca/Pulso_Manual_de_marca_v3.pdf) | Manual de marca: logo, color, tipografía, tono, arquetipos, fragancias |
-| 🎨 | [marca/MANUAL_DE_MARCA.md](marca/MANUAL_DE_MARCA.md) | Cambios posteriores al PDF + links a tableros |
-| 🗣️ | [marca/TONO.md](marca/TONO.md) | Cómo habla Pulso |
-| 👩 | [marca/AUDIENCIA.md](marca/AUDIENCIA.md) | A quién le vendemos |
-| 📦 | [negocio/PROVEEDORES.md](negocio/PROVEEDORES.md) | Proveedores actuales: frasco, cuero, etiqueta, líquido |
-| ✍️ | [negocio/CONTRATOS.md](negocio/CONTRATOS.md) | Contrato con Facu |
-| 🤝 | [negocio/ACUERDO_SOCIAS.md](negocio/ACUERDO_SOCIAS.md) | Acuerdo entre Bianca y Eme |
-| 🔍 | [referencia/BENCHMARK.md](referencia/BENCHMARK.md) | Competencia: Gisou, Cyklar, Phlur, Mixologie, Fueguia |
-| 🗄️ | [archivo/](archivo/) | Lo exploratorio que ya no aplica (molde propio, logo, presupuesto viejo) |
-
----
-
-*Este repositorio es el documento vivo del proyecto.*
+| Archivo | Qué tiene |
+|---|---|
+| [PLAN.md](PLAN.md) | Qué falta y en qué orden |
+| [PRODUCT_SPEC.md](PRODUCT_SPEC.md) | El producto en detalle: frasco, funda, etiqueta, colores, QC |
+| [marca/](marca/) | Manual de marca (PDF), cambios posteriores, tono, audiencia |
+| [negocio/](negocio/) | Proveedores actuales, contrato con Facu, acuerdo de socias |
+| [referencia/BENCHMARK.md](referencia/BENCHMARK.md) | Competencia: Gisou, Cyklar, Phlur, Mixologie, Fueguia |
+| [archivo/](archivo/) | Lo exploratorio que ya no aplica |
