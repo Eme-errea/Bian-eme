@@ -16,7 +16,9 @@ Cambiamos de estrategia: en vez de un frasco con molde propio (MOQs de 3.000–1
 | Funda de cuero | Local, a definir | Facu habla con proveedores cuando tengamos el frasco |
 | Etiqueta sticker | Imprenta, a definir | Facu manda calcos y colores |
 
-**Pendiente con el proveedor China:** confirmar capacidad (la muestra es 15 ml; la publicación lista 20/30/50 ml), MOQ, precio por unidad y costo de envío.
+**Capacidad: 15 ml, confirmado.** El proveedor mandó videos de que la tapa no se suelta; lo confirmamos con las muestras.
+
+**Pendiente con el proveedor China:** MOQ, precio por unidad y costo de envío.
 
 > Todo lo que sigue abajo es el **historial de la búsqueda de molde propio** — queda en pausa.
 

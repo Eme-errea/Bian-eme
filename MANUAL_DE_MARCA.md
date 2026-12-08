@@ -22,8 +22,8 @@ Combinaciones de etiqueta y contraste: ver [PRODUCT_SPEC.md](PRODUCT_SPEC.md#mod
 Con el cambio a frasco de China + funda de cuero + sticker (ver [PRODUCT_SPEC.md](PRODUCT_SPEC.md) v2.0):
 
 - **Color del frasco:** ya no es cuerpo y tapa en bordo — el frasco es de vidrio transparente y el color lo pone la funda.
-- **Cierre a rosca:** reemplazado por spray engrimpado + tapa cobertora (verificar con la muestra que no se suelte colgando).
-- **Capacidad:** 15 ml (muestra), no 20–30 ml.
+- **Cierre a rosca:** reemplazado por spray engrimpado + tapa cobertora (el proveedor mandó videos de que no se suelta; se confirma con las muestras).
+- **Capacidad:** **15 ml, confirmado**, no 20–30 ml.
 - **Hardware:** plateado, viene con el frasco (no antique brass).
 - **Técnica del logo:** etiqueta sticker (no debossed ni plaquita).
 - **Material:** vidrio (resuelto).

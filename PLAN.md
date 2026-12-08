@@ -47,12 +47,12 @@
 ### Definiciones de producto
 
 - [x] **Cambio de rumbo (dic 2026): frasco estándar de China con hook + funda de cuero + etiqueta sticker.** Se abandona el molde propio. Ver [PRODUCT_SPEC.md](PRODUCT_SPEC.md) v2.0.
-- [ ] **Muestras + engrimpadora** — llegan el **11/12**. Medir, probar engrimpado, fuga y que la tapa no se suelte colgando.
+- [ ] **Muestras + engrimpadora** — llegan el **11/12**. Medir, probar engrimpado y fuga, y confirmar en mano que la tapa no se suelta (el proveedor ya mandó videos).
 - [ ] **Funda de cuero** — Facu habla con proveedores de cuero; necesita el frasco físico para medir.
 - [ ] **Etiqueta sticker** — Facu manda calcos y colores.
-- [x] **Formato llavero: innegociable.** Único formato — 15 ml (muestra). No hay versión aparte para casa/70ml: el mosquetón/llavero es desmontable, pero que el frasco cuelgue de la cartera no se negocia.
+- [x] **Formato llavero: innegociable.** Único formato — **15 ml, confirmado**. No hay versión aparte para casa/70ml: el mosquetón/llavero es desmontable, pero que el frasco cuelgue de la cartera no se negocia.
 - [x] **Recarga: post-MVP** — el frasco de lanzamiento no es recargable. La válvula giratoria para recarga queda para una etapa posterior.
-- [x] **Spray: innegociable.** Bomba engrimpada (crimp) + tapa cobertora con hook. *(Antes pedíamos tapa a rosca — con el frasco nuevo hay que verificar en la muestra que la tapa no se suelte colgando.)*
+- [x] **Spray: innegociable.** Bomba engrimpada (crimp) + tapa cobertora con hook. *(Antes pedíamos tapa a rosca — el proveedor mandó videos de que la tapa no se suelta; se confirma con las muestras.)*
 
 ### Diseño industrial — Facundo Cardozo
 

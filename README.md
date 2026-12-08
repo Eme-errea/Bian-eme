@@ -32,7 +32,7 @@ Para acompañarte, no para esperarte.
 **Llevalo puesto.**
 
 ### Specs técnicas (dic 2026)
-- Frasco: **vidrio de China que ya trae el hook** en la tapa — 15 ml (muestra). Llegan muestras el **11/12**
+- Frasco: **vidrio de China que ya trae el hook** en la tapa — **15 ml, confirmado**. Llegan muestras el **11/12**
 - Funda: **cuero cosido** con ventana frontal (bordo, negro, suela, rojo en el render) — proveedor local, Facu cotiza con el frasco en mano
 - Etiqueta: **sticker** vertical con `pulso` — Facu manda calcos y colores
 - Mecanismo: **spray, innegociable** — bomba engrimpada; compramos la engrimpadora (llega con las muestras)

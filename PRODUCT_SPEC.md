@@ -16,7 +16,7 @@
 | ------------ | -------------- |
 | Product Name | PULSO Clip & Go |
 | Concepto     | Perfume como accesorio: frasco colgable (bag charm) con funda de cuero |
-| Capacidad    | **15 ml** (muestra pedida) |
+| Capacidad    | **15 ml — confirmado** |
 | Formato      | **Llavero — innegociable.** El hook viene integrado en la tapa del frasco |
 | Mecanismo    | **Spray — innegociable.** Bomba engrimpada (crimp) |
 | Recarga      | No recargable en el MVP |
@@ -44,7 +44,7 @@
 
 ![Muestra del frasco — 15 ml](assets/muestra-frasco-china-15ml.jpg)
 
-> La publicación de Alibaba lista 20/30/50 ml; la muestra que tenemos en foto es de 15 ml. Confirmar con el proveedor capacidad final, MOQ y precio una vez que validemos la muestra.
+> Capacidad confirmada: 15 ml (la publicación de Alibaba lista otros tamaños, pero vamos con 15). Falta confirmar con el proveedor MOQ, precio y envío.
 
 ---
 
@@ -142,7 +142,7 @@ Facu manda los archivos de calcos y colores. Tipografía, colores y reglas de us
 | Test | Criterio |
 | ---- | -------- |
 | Leak Test | 0 goteo en 24h / 48h, colgado y boca abajo |
-| Tapa colgando | La tapa no se suelta con el frasco colgado y en movimiento (antes pedíamos rosca — verificar con la muestra si la tapa cobertora traba firme) |
+| Tapa colgando | La tapa no se suelta con el frasco colgado y en movimiento (antes pedíamos rosca — el proveedor mandó videos de que no se suelta; confirmar en mano con las muestras) |
 | Spray Test | Atomización uniforme después de engrimpar |
 | Hook Load Test | Aguanta el frasco lleno + funda sin abrirse |
 | Etiqueta | No se despega ni se borra con perfume / roce |
@@ -154,10 +154,10 @@ Facu manda los archivos de calcos y colores. Tipografía, colores y reglas de us
 
 - [ ] **11/12** — Recibir muestras + engrimpadora
 - [ ] Medir frasco y pasarle medidas a Facu
-- [ ] Probar engrimpado, fuga y que la tapa no se suelte colgando
+- [ ] Probar engrimpado y fuga; confirmar en mano que la tapa no se suelta (ya hay videos del proveedor)
 - [ ] Facu: archivos de calcos y colores para la etiqueta
 - [ ] Facu: cotizar fundas con proveedores de cuero (con el frasco en mano)
-- [ ] Confirmar con proveedor China: capacidad final, MOQ, precio, envío
+- [ ] Confirmar con proveedor China: MOQ, precio, envío
 - [ ] Definir colores de lanzamiento (funda + etiqueta)
 - [ ] Caja / packaging de presentación (MOSH® Micelio sigue como opción)
 
