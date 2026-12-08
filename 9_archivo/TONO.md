@@ -1,4 +1,4 @@
-> 🗄️ **ARCHIVO — ya no aplica.** El tono quedó entero en el manual de marca (págs. 6–8): [marca/](../marca/).
+> 🗄️ **ARCHIVO — ya no aplica.** El tono quedó entero en el manual de marca (págs. 6–8): [2_marca/](../2_marca/).
 
 # Guía de tono de voz — Pulso
 

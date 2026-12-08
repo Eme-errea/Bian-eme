@@ -8,7 +8,7 @@
 
 ---
 
-> **Estado (dic 2026):** pagados anticipo, Etapa 1 y Etapa 2 (USD 1.120). Falta la Etapa 3 (USD 480). Con el cambio de producto (frasco de China + funda de cuero + sticker, ver [PRODUCT_SPEC.md](../PRODUCT_SPEC.md)), el trabajo de Facu ahora es la etiqueta, la funda y los proveedores de cuero. Los entregables de abajo son los del presupuesto original.
+> **Estado (dic 2026):** pagados anticipo, Etapa 1 y Etapa 2 (USD 1.120). Falta la Etapa 3 (USD 480). Con el cambio de producto (frasco de China + funda de cuero + sticker, ver [PRODUCT_SPEC.md](../1_producto/PRODUCT_SPEC.md)), el trabajo de Facu ahora es la etiqueta, la funda y los proveedores de cuero. Los entregables de abajo son los del presupuesto original.
 
 ### Alcance del trabajo
 

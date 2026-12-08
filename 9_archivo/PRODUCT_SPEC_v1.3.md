@@ -1,4 +1,4 @@
-> 🗄️ **ARCHIVO — ya no aplica.** spec del frasco de molde propio ("organic pebble", sep 2026). Spec vigente: [PRODUCT_SPEC.md](../PRODUCT_SPEC.md).
+> 🗄️ **ARCHIVO — ya no aplica.** spec del frasco de molde propio ("organic pebble", sep 2026). Spec vigente: [PRODUCT_SPEC.md](../1_producto/PRODUCT_SPEC.md).
 
 # PULSO — MASTER PRODUCT SPECIFICATION
 
@@ -337,7 +337,7 @@ Secuencia de ensamblado:
 
 # 15. DISEÑO INDUSTRIAL — FACU
 
-Este documento es la base de trabajo para Facundo Cardozo (diseño industrial). Ver [CONTRATOS.md](../negocio/CONTRATOS.md) para el acuerdo completo.
+Este documento es la base de trabajo para Facundo Cardozo (diseño industrial). Ver [CONTRATOS.md](../4_negocio/CONTRATOS.md) para el acuerdo completo.
 
 **Objetivo final:** archivos listos para enviar a fabricante. Todavía **no tenemos ningún proveedor confirmado** — contactamos varios en China (Uzone, Apogee y otros, ver [PACKAGING.md](PACKAGING.md)) pero todos piden MOQs muy altos para una primera tirada. Estamos evaluando también fabricar en Argentina.
 

@@ -4,24 +4,24 @@
 
 Bianca & Eme · 2026 · [@pulsobsas](https://instagram.com/pulsobsas)
 
-![Pulso](assets/pulso-render-fundas-cuero.png)
+![Pulso](1_producto/imagenes/pulso-render-fundas-cuero.png)
 
 ---
 
 ## 🗺️ Mapa del repo
 
-```
-📄 README.md          ← estás acá: qué es Pulso + este mapa
-📄 PLAN.md            ← qué falta hacer, en orden
-📄 PRODUCT_SPEC.md    ← cómo es el producto (frasco, funda, etiqueta)
-📁 marca/             ← manual de marca (PDF) + audiencia
-📁 negocio/           ← proveedores, contrato con Facu, acuerdo de socias
-📁 referencia/        ← benchmark de competencia
-📁 archivo/           ← 🗄️ lo viejo, ya no aplica
-📁 assets/            ← imágenes
-```
+Las carpetas están numeradas en el orden en que conviene leerlas.
 
-Todo lo que está **fuera de `archivo/`** es como es Pulso hoy.
+| Carpeta | Qué hay |
+|---|---|
+| 📁 [1_producto](1_producto/) | **Cómo es el producto:** frasco, funda, etiqueta, modelos de color ([PRODUCT_SPEC](1_producto/PRODUCT_SPEC.md)) + imágenes |
+| 📁 [2_marca](2_marca/) | **Manual de marca** ([PDF](2_marca/Pulso_Manual_de_marca.pdf)): concepto, arquetipos, valores, tono, fragancias, logo, color + audiencia |
+| 📁 [3_plan](3_plan/) | **Qué falta hacer, en orden** ([PLAN](3_plan/PLAN.md)) |
+| 📁 [4_negocio](4_negocio/) | Proveedores actuales, contrato con Facu, acuerdo de socias |
+| 📁 [5_referencia](5_referencia/) | Benchmark de competencia |
+| 🗄️ [9_archivo](9_archivo/) | **Lo viejo — ya no aplica.** Historia de cómo llegamos acá |
+
+Todo lo que está **fuera de `9_archivo`** es como es Pulso hoy. Si algo viejo contradice algo vigente, manda lo vigente.
 
 ---
 
@@ -55,7 +55,7 @@ Cuatro maneras de llevarlo puesto:
 | **Beauty setter** | Sabe qué se viene antes de que llegue y quiere ser de las primeras en tenerlo. |
 | **Práctica** | Pasa el día afuera y quiere llegar a cada lugar oliendo como cuando salió de casa. No se resigna: retoca. |
 
-Más detalle: [marca/AUDIENCIA.md](marca/AUDIENCIA.md)
+Más detalle: [2_marca/AUDIENCIA.md](2_marca/AUDIENCIA.md)
 
 ---
 
@@ -92,7 +92,7 @@ Las hace Joaquín: formulación propia con alcohol de cereal destilado.
 - **Etiqueta** sticker vertical con `pulso`
 - No recargable en el lanzamiento
 
-Detalle técnico: [PRODUCT_SPEC.md](PRODUCT_SPEC.md)
+Detalle técnico: [PRODUCT_SPEC.md](1_producto/PRODUCT_SPEC.md)
 
 ---
 
@@ -102,13 +102,13 @@ Frases cortas. Muy cortas. Le hablamos de vos. Momentos, no características. No
 
 **La regla de oro:** si el texto se podría usar para vender cualquier otra cosa, no es Pulso.
 
-Todo el sistema de marca (logo, color, tipografía, tono): [manual de marca](marca/Pulso_Manual_de_marca.pdf)
+Todo el sistema de marca (logo, color, tipografía, tono): [manual de marca](2_marca/Pulso_Manual_de_marca.pdf)
 
 ---
 
 ## En qué estamos
 
-Diciembre 2026: llegan las muestras del frasco (11/12). Después: fundas, etiqueta, fragancias, redes y web. Paso a paso en [PLAN.md](PLAN.md).
+Diciembre 2026: llegan las muestras del frasco (11/12). Después: fundas, etiqueta, fragancias, redes y web. Paso a paso en [PLAN.md](3_plan/PLAN.md).
 
 | Quién | Qué hace |
 |---|---|
@@ -118,27 +118,8 @@ Diciembre 2026: llegan las muestras del frasco (11/12). Después: fundas, etique
 
 ---
 
-## Qué está vigente y qué es viejo
+## Cómo mantenerlo ordenado
 
-### ✅ Vigente — esto es Pulso hoy
-
-| Tema | Archivo |
-|---|---|
-| Concepto, arquetipos, valores, tono, fragancias, logo, color, tipografía | [Manual de marca v4 (PDF)](marca/Pulso_Manual_de_marca.pdf) |
-| El producto: frasco, funda, etiqueta, modelos de color | [PRODUCT_SPEC.md](PRODUCT_SPEC.md) |
-| Qué falta hacer y en qué orden | [PLAN.md](PLAN.md) |
-| Audiencia en detalle (precio, contenido, influencers) | [marca/AUDIENCIA.md](marca/AUDIENCIA.md) |
-| Proveedores actuales | [negocio/PROVEEDORES.md](negocio/PROVEEDORES.md) |
-| Contrato con Facu · acuerdo de socias | [negocio/](negocio/) |
-| Competencia (sigue sirviendo como referencia) | [referencia/BENCHMARK.md](referencia/BENCHMARK.md) |
-
-**Regla:** cada tema vive en un solo archivo. Si algo cambia, se cambia ahí (y en este resumen si hace falta). El manual se edita desde [marca/manual/](marca/manual/) — ver [marca/README.md](marca/README.md).
-
-### 🗄️ Viejo — ya no aplica
-
-Todo lo que está en [archivo/](archivo/). Es la historia de cómo llegamos acá, no cómo es el producto:
-
-- El frasco de **molde propio** ("organic pebble", cerámica, cierre a rosca, hardware dorado, 20–30 ml) y toda la búsqueda de proveedores para fabricarlo (Uzone, Apogee, Cosmopak, silicona, etc.).
-- El **manual v3**, la exploración del logo, la guía de tono suelta y el presupuesto armado con costos de molde.
-
-Si un archivo viejo contradice a uno vigente, **manda el vigente**.
+- **Cada tema vive en un solo archivo.** Si algo cambia, se cambia ahí (y en este README si hace falta).
+- **El manual de marca** se edita desde [2_marca/manual](2_marca/manual/) y se regenera el PDF — ver [2_marca/README.md](2_marca/README.md).
+- **Cuando algo deja de aplicar**, se mueve a [9_archivo](9_archivo/) con un aviso arriba y se anota en [su README](9_archivo/README.md) dónde está lo vigente.

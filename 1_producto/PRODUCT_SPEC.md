@@ -4,9 +4,9 @@
 
 > Documento maestro de referencia para Facundo Cardozo (diseño), proveedores de cuero e imprenta.
 >
-> El producto se arma con **un frasco de vidrio de China que ya trae el hook**, una **funda de cuero** y una **etiqueta sticker**. La versión anterior (frasco de molde propio) está en [archivo/](archivo/).
+> El producto se arma con **un frasco de vidrio de China que ya trae el hook**, una **funda de cuero** y una **etiqueta sticker**. La versión anterior (frasco de molde propio) está en [9_archivo/](../9_archivo/).
 
-![Render Pulso — fundas de cuero](assets/pulso-render-fundas-cuero.png)
+![Render Pulso — fundas de cuero](imagenes/pulso-render-fundas-cuero.png)
 
 ---
 
@@ -42,7 +42,7 @@
 | Funda de cuero | Argentina — Facu habla con proveedores | Necesita el frasco físico para medir |
 | Etiqueta sticker | Facu manda archivos (calcos + colores) | En curso |
 
-![Muestra del frasco — 15 ml](assets/muestra-frasco-china-15ml.jpg)
+![Muestra del frasco — 15 ml](imagenes/muestra-frasco-china-15ml.jpg)
 
 > Capacidad confirmada: 15 ml (la publicación de Alibaba lista otros tamaños, pero vamos con 15). Falta confirmar con el proveedor MOQ, precio y envío.
 
@@ -112,7 +112,7 @@ Sticker vertical pegado en el frente del vidrio, visible a través de la ventana
 
 ## Modelos: funda + etiqueta
 
-Formato: fondo de etiqueta / letras. Los colores salen del [manual de marca](marca/Pulso_Manual_de_marca.pdf) (negro y camel: solo fundas).
+Formato: fondo de etiqueta / letras. Los colores salen del [manual de marca](../2_marca/Pulso_Manual_de_marca.pdf) (negro y camel: solo fundas).
 
 | Modelo | Funda | Etiqueta: fondo | Etiqueta: letras | Contraste |
 | ------ | ----- | --------------- | ---------------- | --------- |
@@ -162,14 +162,7 @@ Facu manda los archivos de calcos y colores. Tipografía, colores y reglas de us
 
 # 9. PRÓXIMOS PASOS
 
-- [ ] **11/12** — Recibir muestras + engrimpadora
-- [ ] Medir frasco y pasarle medidas a Facu
-- [ ] Probar engrimpado y fuga; confirmar en mano que la tapa no se suelta (ya hay videos del proveedor)
-- [ ] Facu: archivos de calcos y colores para la etiqueta
-- [ ] Facu: cotizar fundas con proveedores de cuero (con el frasco en mano)
-- [ ] Confirmar con proveedor China: MOQ, precio, envío
-- [ ] Definir colores de lanzamiento (funda + etiqueta)
-- [ ] Caja / packaging de presentación (MOSH® Micelio sigue como opción)
+Están en el [PLAN](../3_plan/PLAN.md), sección 1 · Producto.
 
 ---
 

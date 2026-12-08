@@ -17,9 +17,9 @@
 - [ ] **Etiqueta camel:** letras camel sobre crema no pasan el contraste del manual — decidir si van letras bordo o un camel más oscuro.
 - [ ] **Colores de lanzamiento:** cuáles de los 4 modelos salen en la primera tirada (bordo, cherry, negro, camel).
 - [ ] **Caja de presentación:** decidir si MOSH® Micelio u otra.
-- [ ] **Facu — Etapa 3 (última):** cerrar entregables. Ver [negocio/CONTRATOS.md](negocio/CONTRATOS.md).
+- [ ] **Facu — Etapa 3 (última):** cerrar entregables. Ver [4_negocio/CONTRATOS.md](../4_negocio/CONTRATOS.md).
 
-Detalle: [PRODUCT_SPEC.md](PRODUCT_SPEC.md) · [negocio/PROVEEDORES.md](negocio/PROVEEDORES.md)
+Detalle: [PRODUCT_SPEC.md](../1_producto/PRODUCT_SPEC.md) · [4_negocio/PROVEEDORES.md](../4_negocio/PROVEEDORES.md)
 
 ## 2 · Fragancias
 
@@ -69,7 +69,7 @@ Detalle: [PRODUCT_SPEC.md](PRODUCT_SPEC.md) · [negocio/PROVEEDORES.md](negocio/
 ## Hecho ✅
 
 - **Nombre:** Pulso. Instagram y TikTok `@pulsobsas` creados.
-- **Manual de marca v4** (dic 2026): concepto, arquetipos, valores, tono, logo, color (incluye fundas negro y camel), el objeto nuevo. Ver [marca/](marca/).
+- **Manual de marca v4** (dic 2026): concepto, arquetipos, valores, tono, logo, color (incluye fundas negro y camel), el objeto nuevo. Ver [2_marca/](../2_marca/).
 - **Audiencia y tono** definidos.
 - **Producto:** frasco de China con hook + funda de cuero + sticker, 15 ml, spray engrimpado, no recargable en el lanzamiento (dic 2026).
 - **Muestras + engrimpadora** compradas.

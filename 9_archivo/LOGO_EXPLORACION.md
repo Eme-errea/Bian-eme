@@ -1,4 +1,4 @@
-> 🗄️ **ARCHIVO — ya no aplica.** exploración tipográfica previa. El logo quedó definido en el manual de marca (Bricolage Grotesque ExtraBold): [marca/](../marca/).
+> 🗄️ **ARCHIVO — ya no aplica.** exploración tipográfica previa. El logo quedó definido en el manual de marca (Bricolage Grotesque ExtraBold): [2_marca/](../2_marca/).
 
 # LOGO — Exploración tipográfica
 
