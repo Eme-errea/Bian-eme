@@ -84,7 +84,7 @@ La funda abraza el frasco por los costados y la base, y deja una **ventana front
 | Material  | Cuero |
 | Costura   | Pespunte visible en el contorno |
 | Ventana   | Frontal, deja ver etiqueta y líquido |
-| Colores (render) | Bordo · Negro · Suela/camel · Rojo |
+| Colores   | Ver tabla de modelos abajo (Sección 6) |
 | Medidas   | **Dependen del frasco** — Facu las saca de la muestra |
 
 > **Bloqueante:** Facu no puede cotizar con proveedores de cuero hasta tener el frasco en mano (11/12).
@@ -99,7 +99,21 @@ Sticker vertical pegado en el frente del vidrio, visible a través de la ventana
 | -------- | --------- |
 | Logo     | `pulso` vertical, minúsculas |
 | Texto    | EAU DE PARFUM — 15 ml |
-| Combinaciones del render | Celeste + texto bordo (funda bordo) · Negro + texto crema (funda negra) · Crema + texto bordo (funda suela) · Rosa + texto bordo (funda roja) |
+
+## Modelos: funda + etiqueta
+
+Formato: fondo de etiqueta / letras. Los colores de manual salen de [Pulso_Manual_de_marca_v3.pdf](Pulso_Manual_de_marca_v3.pdf); **negro y camel son nuevos (dic 2026) y todavía no están en el manual**.
+
+| Modelo | Funda | Etiqueta: fondo | Etiqueta: letras | Contraste |
+| ------ | ----- | --------------- | ---------------- | --------- |
+| Bordo  | Bordo 700 `#6E1730` | Sky 400 `#A9C7E8` | Bordo 700 `#6E1730` | 6.6 : 1 ✅ |
+| Cherry | Cherry 600 `#C9182B` | Pink 100 `#FDEAF1` | Cherry 600 `#C9182B` | 5.0 : 1 ✅ |
+| **Negro** *(nuevo)* | Negro `#171717` (RGB 23·23·23) | Negro `#171717` | Plateado (metalizado) | — |
+| **Camel** *(nuevo)* | Camel `#C58C5C` (RGB 197·140·92) | Crema `#FAF7F1` | Camel `#C58C5C` | **2.7 : 1 ⚠️** |
+
+> ⚠️ **Camel sobre crema no pasa la regla del manual** (mínimo 4.5 : 1, pág. 12). Opciones: letras bordo sobre crema (10.7 : 1, ya aprobada y es lo que muestra el render) o un camel más oscuro para las letras. A decidir.
+>
+> Los HEX son referencia digital, no colores de cuero aprobados. Pedir muestras físicas de cada cuero (acabado satinado, costura al tono) antes de confirmar producción — el color real cambia con la textura y la terminación.
 
 Facu manda los archivos de calcos y colores. Tipografía, colores y reglas de uso: ver manual de marca.
 

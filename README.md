@@ -96,4 +96,6 @@ Joaquín es el productor del líquido. Trabaja con cromatógrafo para descompone
 
 ---
 
+Manual de marca: [MANUAL_DE_MARCA.md](MANUAL_DE_MARCA.md) · [PDF v3](Pulso_Manual_de_marca_v3.pdf)
+
 *Este repositorio es el documento vivo del proyecto.*
