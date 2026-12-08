@@ -1,7 +1,24 @@
 # Packaging — Proveedores de frascos
 
 > Seguimiento de contactos para el packaging de Pulso: frasco único, formato llavero (20–30ml).
-> Actualizado: 13/09/2026
+> Actualizado: 08/12/2026
+
+---
+
+## ✅ Decisión (dic 2026): frasco estándar de China con hook
+
+Cambiamos de estrategia: en vez de un frasco con molde propio (MOQs de 3.000–15.000), usamos un **frasco de vidrio estándar que ya viene con tapa metálica + hook**, y le sumamos **funda de cuero** y **etiqueta sticker**.
+
+| Pieza | Proveedor | Estado |
+|---|---|---|
+| Frasco + tapa + hook + bomba spray | China — [Alibaba](https://www.alibaba.com/product-detail/20ml-30ml-50ml-Clear-Square-Female_1601817614142.html) | Muestras llegan **11/12** |
+| Engrimpadora (crimper) | China | Llega 11/12 con las muestras |
+| Funda de cuero | Local, a definir | Facu habla con proveedores cuando tengamos el frasco |
+| Etiqueta sticker | Imprenta, a definir | Facu manda calcos y colores |
+
+**Pendiente con el proveedor China:** confirmar capacidad (la muestra es 15 ml; la publicación lista 20/30/50 ml), MOQ, precio por unidad y costo de envío.
+
+> Todo lo que sigue abajo es el **historial de la búsqueda de molde propio** — queda en pausa.
 
 ---
 

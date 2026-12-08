@@ -46,9 +46,13 @@
 
 ### Definiciones de producto
 
-- [x] **Formato llavero: innegociable.** Único formato — 20–30ml (capacidad exacta a definir). No hay versión aparte para casa/70ml: el mosquetón/llavero es desmontable, pero que el frasco cuelgue de la cartera no se negocia.
+- [x] **Cambio de rumbo (dic 2026): frasco estándar de China con hook + funda de cuero + etiqueta sticker.** Se abandona el molde propio. Ver [PRODUCT_SPEC.md](PRODUCT_SPEC.md) v2.0.
+- [ ] **Muestras + engrimpadora** — llegan el **11/12**. Medir, probar engrimpado, fuga y que la tapa no se suelte colgando.
+- [ ] **Funda de cuero** — Facu habla con proveedores de cuero; necesita el frasco físico para medir.
+- [ ] **Etiqueta sticker** — Facu manda calcos y colores.
+- [x] **Formato llavero: innegociable.** Único formato — 15 ml (muestra). No hay versión aparte para casa/70ml: el mosquetón/llavero es desmontable, pero que el frasco cuelgue de la cartera no se negocia.
 - [x] **Recarga: post-MVP** — el frasco de lanzamiento no es recargable. La válvula giratoria para recarga queda para una etapa posterior.
-- [x] **Spray: innegociable.** Cierre: pedimos que sea a rosca, por cómo cuelga de la cartera — hay que plantearlo formalmente a Facu porque puede tensionar con el spray según el material/fabricante.
+- [x] **Spray: innegociable.** Bomba engrimpada (crimp) + tapa cobertora con hook. *(Antes pedíamos tapa a rosca — con el frasco nuevo hay que verificar en la muestra que la tapa no se suelte colgando.)*
 
 ### Diseño industrial — Facundo Cardozo
 
@@ -65,19 +69,14 @@
 
 ### Proveedores de fabricación
 
-**Estado real: ningún proveedor confirmado.** Nos contactamos con varios en China (Apogee, Uzone y el resto de la lista en [PACKAGING.md](PACKAGING.md)), pero todos piden MOQs demasiado altos para una primera tirada chica. Por eso ahora también estamos evaluando fabricar en Argentina.
+**Frasco: proveedor China vía Alibaba** ([publicación](https://www.alibaba.com/product-detail/20ml-30ml-50ml-Clear-Square-Female_1601817614142.html)) — frasco de vidrio estándar que ya trae tapa + hook. Muestras y engrimpadora llegan el 11/12. Falta confirmar MOQ, precio y envío.
 
-| Proveedor | Estado | Material | MOQ | Precio/u | Molde |
-|---|---|---|---|---|---|
-| **Apogee** | Contactado — sin confirmar | Vidrio (o cerámica) | 6.000–15.000 u (mercado) | A confirmar | A confirmar |
-| **Jiangyin Uzone** | Contactado — sin confirmar | Cerámica (su propuesta — en evaluación) | 3.000 u / color / componente | USD 3–5 EXW | ~USD 1.400 |
+**Funda de cuero:** proveedor local a definir (Facu).
+**Etiqueta:** imprenta a definir, archivos de Facu.
 
-**Oferta Uzone:** 1.000 u ahora + 2.000 almacenadas en su depósito hasta 1 año sin costo. 30% de depósito para asegurar. Lead time 40–50 días post aprobación de molde. Sigue sin confirmarse — el MOQ real (3.000 u/componente/color) sigue siendo alto para una primera tirada.
-**Preguntas abiertas:** ¿puede la tapa roscar Y alojar el spray internamente? ¿Es cerámica el material correcto o resulta demasiado pesado para un frasco colgante?
+> Los proveedores de molde propio (Uzone, Apogee, Cosmopak, etc.) quedan en pausa — ver historial en [PACKAGING.md](PACKAGING.md).
 
-> **Material — WIP:** Facu evalúa materiales y tecnologías de producción en su Etapa 1. El proveedor y el material final se definen después de esa evaluación. Cerámica, vidrio y otras opciones siguen sobre la mesa — incluyendo fabricación local en Argentina.
-
-- [ ] **Colores — sin definir.** Burgundy `#6D2E32` (Pantone 490C), Brown y Lime son los que más nos gustan, pero ninguno está confirmado. Si la primera tirada sale en un solo color o en varios depende del proveedor, el MOQ y el presupuesto que cerremos.
+- [ ] **Colores — sin definir.** El render muestra fundas bordo, negro, suela y rojo con etiquetas celeste, negra, crema y rosa. Cuántos salen en la primera tirada depende de MOQ y presupuesto.
 
 ### Packaging de presentación / caja de envío
 
@@ -121,8 +120,9 @@ Con los bloques anteriores resueltos, armar el plan de negocio completo:
 ```
 ✅ Hecho →       Nombre + look & feel + tono de voz
 ✅ Hecho →       Brief de diseño + contrato con Facu
-🔄 En curso →    Facu: revisión conceptual → 3D → prototipo
-🔄 En curso →    Proveedor: ninguno confirmado, MOQs de China muy altos → evaluando fabricar en Argentina
+✅ Hecho →       Cambio de rumbo: frasco China con hook + funda de cuero + sticker
+🔄 11/12 →       Llegan muestras + engrimpadora
+🔄 En curso →    Facu: calcos/colores de etiqueta + proveedores de cuero (necesita el frasco)
 ⬜ Pendiente →   Fragancias con Joaquín
 ⬜ Pendiente →   Modelo financiero (después de cotización cerrada)
 ⬜ Pendiente →   Presencia digital (Instagram, TikTok, web)
@@ -135,7 +135,7 @@ Con los bloques anteriores resueltos, armar el plan de negocio completo:
 
 | Quién | Hace |
 |---|---|
-| **Facundo Cardozo** | Diseño industrial, modelado 3D, documentación técnica, prototipo físico |
+| **Facundo Cardozo** | Diseño: etiqueta (calcos + colores), funda de cuero y proveedores de cuero |
 | **Joaquín** | Líquido (fragancias), producción del perfume |
 | **Claude** | Brief, textos, copy, imágenes, investigación, modelos financieros, documentos |
 | **Eme & Bianca** | Todas las decisiones: aprobaciones, elecciones, proveedores, precio |
