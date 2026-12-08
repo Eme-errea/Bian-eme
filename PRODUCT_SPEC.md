@@ -1,356 +1,176 @@
 # PULSO — MASTER PRODUCT SPECIFICATION
 
-**Version 1.3** · Septiembre 2026 · Eme & Bianca
+**Version 2.0** · Diciembre 2026 · Eme & Bianca
 
-> Documento maestro de referencia para Facundo Cardozo (diseño industrial), proveedores y fabricantes.
-> A partir de este archivo, el producto no cambia de forma entre una imagen y otra.
+> Documento maestro de referencia para Facundo Cardozo (diseño), proveedores de cuero e imprenta.
+>
+> El producto se arma con **un frasco de vidrio de China que ya trae el hook**, una **funda de cuero** y una **etiqueta sticker**. La versión anterior (frasco de molde propio) está en [archivo/](archivo/).
+
+![Render Pulso — fundas de cuero](assets/pulso-render-fundas-cuero.png)
 
 ---
 
 # 1. PRODUCT OVERVIEW
 
-| Atributo       | Especificación                                                       |
-| -------------- | -------------------------------------------------------------------- |
-| Product Name   | PULSO Clip & Go                                                      |
-| Category       | Fragrance bottle — **no recargable en el MVP** (recarga: post-MVP)   |
-| Capacity       | 20–30 ml (a definir)                                                 |
-| Formato        | **Llavero — INNEGOCIABLE.** El frasco tiene que poder colgarse (bag charm); único formato, sin versión "home" aparte. El mosquetón/llavero es desmontable, así que también funciona suelto |
-| Concept        | Frasco de perfume diseñado como bag charm de lujo cotidiano |
+| Atributo     | Especificación |
+| ------------ | -------------- |
+| Product Name | PULSO Clip & Go |
+| Concepto     | Perfume como accesorio: frasco colgable (bag charm) con funda de cuero |
+| Capacidad    | **15 ml — confirmado** |
+| Formato      | **Llavero — innegociable.** El hook viene integrado en la tapa del frasco |
+| Mecanismo    | **Spray — innegociable.** Bomba engrimpada (crimp) |
+| Recarga      | No recargable en el MVP |
 
 ---
 
-# 2. PRODUCT EXPLODED VIEW
-
-Vista explotada con las siguientes partes numeradas:
+# 2. COMPONENTES
 
 ```
-1. Mosquetón (Carabiner)
-   ↓
-2. Argolla / Aro conector (Ring)
-   ↓
-3. Tapa (Cap)
-   ↓
-4. Cuello roscado + Rosca (Bottle neck + Thread) — unión tapa–cuerpo
-   ↓
-5. Envase (Bottle) — material a definir
-      ↓ [interior]
-6. Spray actuator
-      ↓
-7. Válvula + bomba (Valve + Pump)
-      ↓
-8. Tubo dip (Dip tube)
+1. Hook / mosquetón plateado  ─┐  vienen juntos
+2. Tapa metálica plateada     ─┘  (proveedor China)
+3. Bomba spray engrimpada (crimp) + tubo dip
+4. Frasco de vidrio transparente, sección rectangular (proveedor China)
+5. Funda de cuero cosida (proveedor local, a definir)
+6. Etiqueta sticker vertical (imprenta, a definir)
 ```
 
-> **Pendiente:** renderizar vista explotada técnica con Facu (Keyshot / Blender / SolidWorks).
+| Parte | Origen | Estado |
+| ----- | ------ | ------ |
+| Frasco + tapa + hook | China — [publicación Alibaba](https://www.alibaba.com/product-detail/20ml-30ml-50ml-Clear-Square-Female_1601817614142.html) | Muestras llegan **11/12** |
+| Bomba spray | Con el frasco | Llega con las muestras |
+| Engrimpadora (crimper) | China | Llega **11/12** con las muestras |
+| Funda de cuero | Argentina — Facu habla con proveedores | Necesita el frasco físico para medir |
+| Etiqueta sticker | Facu manda archivos (calcos + colores) | En curso |
+
+![Muestra del frasco — 15 ml](assets/muestra-frasco-china-15ml.jpg)
+
+> Capacidad confirmada: 15 ml (la publicación de Alibaba lista otros tamaños, pero vamos con 15). Falta confirmar con el proveedor MOQ, precio y envío.
 
 ---
 
-# 3. EXTERIOR DESIGN
+# 3. FRASCO (proveedor China)
 
-## Dimensiones generales
+| Atributo | Especificación |
+| -------- | -------------- |
+| Material | Vidrio transparente |
+| Forma    | Rectangular / "square" alargado, esquinas redondeadas |
+| Tapa     | Metálica, acabado plateado brillante |
+| Hook     | Mosquetón plateado en forma de medialuna, con apertura de resorte, fijado sobre la tapa |
+| Cierre   | Bomba de spray engrimpada al cuello + tapa cobertora |
+| Medidas  | **A relevar con la muestra el 11/12** (alto, ancho, profundidad, peso lleno) |
 
-| Feature        | Specification |
-| -------------- | ------------- |
-| Total Height   | 88 mm (a confirmar con Facu) |
-| Body Height    | 68 mm         |
-| Cap Height     | 20 mm         |
-| Max Width      | 42 mm (a confirmar con Facu) |
-| Max Depth      | 32 mm         |
-| Body/Cap Ratio | 77% / 23%     |
-| Weight (aprox.)| 108 g         |
-
-## Vistas técnicas requeridas
-
-- **Vista frontal** — con todas las cotas
-- **Vista lateral**
-- **Vista superior**
-- **Vista inferior**
-- **Corte (Section View)** — para entender espesores y mecanismo interno
-
-> **Pendiente:** Facu genera los planos técnicos 2D en Etapa 3.
+> **Hardware:** el hook es plateado y viene de fábrica con la tapa.
 
 ---
 
-# 4. BOTTLE DESIGN
+# 4. SPRAY
 
-## Forma general
+Spray innegociable. Bomba **crimp** (engrimpada): se coloca la bomba sobre el cuello y se cierra con la engrimpadora. Por eso compramos la engrimpadora con las muestras — el engrimpado lo hacemos nosotras.
 
-**A definir con Facu — todavía no está decidida.** La dirección que veníamos explorando era "Organic Pebble" (sin caras planas, sin líneas rectas, sin cilindro geométrico, curvatura continua y suave, que se vea hecho a mano aunque no lo sea), pero es una referencia de partida, no una forma cerrada. La forma final sale de la Etapa 1 de Facu.
-
-## Superficie
-
-Soft continuous curvature. Sin texturas, sin orange peel, sin grano. Micro satin perfectamente liso.
-
-## Indentaciones — a definir con el diseño
-
-> Nota: la forma general del cuerpo (arriba) todavía no está cerrada, así que estas indentaciones tampoco lo están. Es una idea de identidad/grip que queremos plantear en el diseño con Facu, pero depende de qué forma termine saliendo de la Etapa 1 — puede que no aplique tal cual a la forma final.
-
-### Izquierda
-
-| Atributo   | Valor                            |
-| ---------- | -------------------------------- |
-| Posición   | 35% desde la base                |
-| Profundidad | — *(a relevar con Facu)*        |
-| Radio      | — *(a relevar con Facu)*         |
-| Forma      | Depresión elíptica amplia, bordes suaves |
-
-### Derecha
-
-| Atributo   | Valor                                  |
-| ---------- | -------------------------------------- |
-| Posición   | 18% desde la base                      |
-| Profundidad | — *(a relevar con Facu)*              |
-| Radio      | — *(a relevar con Facu)*               |
-| Forma      | Depresión orgánica vertical, más pequeña y alargada |
-
-> La idea de las dos indentaciones es sumar identidad y grip al objeto — no serían decorativas — pero es una propuesta a validar con Facu, no un requisito cerrado.
-
-## Base
-
-Superficie plana de estabilidad. Perímetro redondeado. Radio ≈ 6 mm.
-
-## Material
-
-**A definir con Facu en Etapa 1.** Opciones en evaluación: vidrio esmerilado, cerámica, u otro material que Facu proponga tras su análisis de factibilidad productiva.
-
-> **Nota de peso:** la cerámica fue explorada con Uzone (USD 3–5/u, MOQ 3.000) pero genera preocupación de peso para un frasco pensado para colgar. El material final depende de la evaluación de Facu sobre forma orgánica + mecanismo + viabilidad de fabricación.
-
-## Acabado
-
-Semi-opaco · 15–20 GU Satin (bajo brillo)
+| Componente     | Detalle |
+| -------------- | ------- |
+| Bomba          | Fine mist, crimp — viene con el frasco |
+| Tubo dip       | Cortar a la altura del frasco de 15 ml si hace falta |
+| Engrimpadora   | Llega 11/12 |
 
 ---
 
-# 5. CAP
+# 5. FUNDA DE CUERO
 
-## Forma
+La funda abraza el frasco por los costados y la base, y deja una **ventana frontal** donde se ve el vidrio y la etiqueta. Bordes con costura visible.
 
-**Superellipse (Squircle)** con bordes muy suavizados. No es esfera ni cilindro.
+| Atributo  | Especificación (según render, a validar con proveedor) |
+| --------- | ------------------------------------------------------ |
+| Material  | Cuero |
+| Costura   | Pespunte visible en el contorno |
+| Ventana   | Frontal, deja ver etiqueta y líquido |
+| Colores   | Ver tabla de modelos abajo (Sección 6) |
+| Personalización | **Iniciales** de la clienta en la funda — técnica, ubicación y costo a definir con el proveedor de cuero |
+| Medidas   | **Dependen del frasco** — Facu las saca de la muestra |
 
-## Dimensiones
+### Iniciales en la funda
 
-| Atributo       | Valor                     |
-| -------------- | ------------------------- |
-| Ancho          | ≈95% del ancho del cuerpo |
-| Altura         | ≈28% del ancho            |
-| Radio de borde | ≈12 mm                    |
+Vamos a ofrecer personalizar la funda con las iniciales de la clienta. A definir con el proveedor de cuero:
+- **Técnica:** grabado en caliente (hot stamping, en seco o con lámina) o láser
+- **Ubicación:** dónde van en la funda sin tapar la ventana de la etiqueta
+- **Tipografía:** según el manual de marca (Bricolage Grotesque o Space Mono)
+- **Costo extra y tiempo** por unidad, y si se hace al momento del pedido o en tanda
+- Cómo se pide en la web (campo de texto en Tiendanube)
 
-## Cierre
-
-**Pedido firme para Facu (Etapa 1): tiene que ser a rosca.** Es nuestra postura, no solo "dirección probable" — el frasco vive colgado de una cartera y necesitamos esa seguridad/hermeticidad ante caídas y movimiento. El carabiner va en la tapa — la argolla debe aguantar el peso del frasco lleno.
-
-> **Punto a resolver con Facu:** el mecanismo de spray (Sección 6) es innegociable, y también queremos cierre a rosca. Uzone ya avisó que combinar spray + tapa a rosca es difícil en un frasco chico de cerámica — por eso es justamente algo para plantearle a Facu en la Etapa 1 (puede depender del material y del fabricante final).
-
-## Rosca interna (referencia)
-
-| Atributo            | Valor              |
-| ------------------- | ------------------ |
-| Tipo                | Standard fine thread |
-| Diámetro de cuello  | 15.8 mm            |
-| Altura de cuello    | 11.2 mm            |
-| Paso                | — *(a definir con Facu)* |
-| Cantidad de vueltas | — *(a definir con Facu)* |
-
-## Material
-
-Mismo material que el cuerpo del frasco. A definir con Facu.
+> **Bloqueante:** Facu no puede cotizar con proveedores de cuero hasta tener el frasco en mano (11/12).
 
 ---
 
-# 6. SPRAY MECHANISM — INNEGOCIABLE
+# 6. ETIQUETA STICKER
 
-El frasco tiene que poder usarse con spray. No es un roll-on ni un tapón simple.
+Sticker vertical pegado en el frente del vidrio, visible a través de la ventana de la funda.
 
-## Flujo de componentes
+| Elemento | Contenido |
+| -------- | --------- |
+| Logo     | `pulso` vertical, minúsculas |
+| Texto    | EAU DE PARFUM — 15 ml |
 
-```
-Spray actuator
-     ↓
-   Válvula (Valve)
-     ↓
-    Bomba (Pump)
-     ↓
-  Tubo dip (Dip tube)
-     ↓
-    Frasco (Bottle)
-```
+## Modelos: funda + etiqueta
 
-El actuator queda oculto dentro de la tapa cuando está cerrada.
+Formato: fondo de etiqueta / letras. Los colores salen del [manual de marca](marca/Pulso_Manual_de_marca.pdf) (negro y camel: solo fundas).
 
-## Especificaciones
+| Modelo | Funda | Etiqueta: fondo | Etiqueta: letras | Contraste |
+| ------ | ----- | --------------- | ---------------- | --------- |
+| Bordo  | Bordo 700 `#6E1730` | Sky 400 `#A9C7E8` | Bordo 700 `#6E1730` | 6.6 : 1 ✅ |
+| Cherry | Cherry 600 `#C9182B` | Pink 100 `#FDEAF1` | Cherry 600 `#C9182B` | 5.0 : 1 ✅ |
+| **Negro** *(nuevo)* | Negro `#171717` (RGB 23·23·23) | Negro `#171717` | Plateado (metalizado) | — |
+| **Camel** *(nuevo)* | Camel `#C58C5C` (RGB 197·140·92) | Crema `#FAF7F1` | Camel `#C58C5C` | **2.7 : 1 ⚠️** |
 
-| Componente     | Material  | Detalle                        | Proveedor       |
-| -------------- | --------- | ------------------------------ | --------------- |
-| Spray actuator | Aluminio  | Fine mist · 0.09–0.11 ml/press | — *(a definir)* |
-| Válvula        | —         | —                              | — *(a definir)* |
-| Bomba (Pump)   | PP        | High quality pump              | — *(a definir)* |
-| Tubo dip       | PE        | Clear                          | — *(a definir)* |
+> ⚠️ **Camel sobre crema no pasa la regla del manual** (mínimo 4.5 : 1, pág. 12). Opciones: letras bordo sobre crema (10.7 : 1, ya aprobada y es lo que muestra el render) o un camel más oscuro para las letras. A decidir.
+>
+> Los HEX son referencia digital, no colores de cuero aprobados. Pedir muestras físicas de cada cuero (acabado satinado, costura al tono) antes de confirmar producción — el color real cambia con la textura y la terminación.
 
-> **Punto a resolver con Facu (no solo con Uzone):** todavía no hay proveedor de frasco confirmado, así que esto no depende únicamente de Uzone. La pregunta de fondo sigue abierta para cualquier fabricante: ¿puede la tapa roscar Y alojar el spray interno (como cierre CK The One)? Ver también la nota de la Sección 5 sobre cierre a rosca.
+Facu manda los archivos de calcos y colores. Tipografía, colores y reglas de uso: ver manual de marca.
+
+> Pendiente: material del sticker (que aguante alcohol/perfume y roce), medidas exactas según la cara del frasco, y textos legales de ANMAT si van en la etiqueta o en la caja.
 
 ---
 
-# 7. THREAD
-
-## Especificaciones técnicas
-
-| Atributo           | Valor           |
-| ------------------ | --------------- |
-| Tipo de rosca      | — *(a definir con Facu)* |
-| Número de entradas | — *(a definir)* |
-| Sentido            | — *(a definir)* |
-| Paso               | — *(a definir)* |
-
-> La rosca es crítica para la hermeticidad. El frasco vive colgado — no puede soltar líquido.
-
----
-
-# 8. HARDWARE
-
-**Que el frasco sea colgable (formato llavero/bag charm) es innegociable** — es la esencia del producto, no un detalle de diseño. Que haya un mosquetón/hardware visible como elemento de identidad de marca también es un pedido firme. Los detalles concretos del hardware (forma, acabado, medidas) sí son una **propuesta a validar en el diseño con Facu**, no specs cerradas todavía.
-
-## Mosquetón (Carabiner) — propuesta, a definir en el diseño
-
-| Atributo  | Especificación (propuesta, no cerrada)            |
-| --------- | ------------------------------------------------- |
-| Forma     | Candidata: inspirada en la letra "P" — a definir con Facu |
-| Material  | Acero inoxidable 304                              |
-| Acabado   | Brushed Antique Brass                             |
-| Espesor   | ≈5 mm                                             |
-| Esquinas  | Radio grande                                      |
-| Resorte   | Spring gate con bisagra visible                   |
-| Feel      | Premium jewelry                                   |
-
-## Argolla (Ring)
-
-| Atributo | Especificación                             |
-| -------- | ------------------------------------------ |
-| Material | Acero inoxidable 304                       |
-| Acabado  | Brushed Antique Brass                      |
-| Diámetro | ≈8 mm                                      |
-| Posición | **Centrada en el lado derecho de la tapa** (no en el cuerpo) |
-
-## Logo Plate
-
-| Atributo | Especificación                   |
-| -------- | --------------------------------- |
-| Material | Acero inoxidable 304             |
-| Acabado  | Brushed Antique Brass            |
-| Texto    | `pulso` (vertical)               |
-| Técnica  | Laser engraved                   |
-
----
-
-# 9. BRANDING EN EL FRASCO — WIP
-
-**El nombre `pulso` tiene que estar en el frasco. Eso no se negocia.** Lo que sí está WIP es la técnica — todavía no decidimos cómo va a estar aplicado. Opciones en evaluación:
-
-- Debossed (grabado en el material)
-- Logo plate / plaquita de metal aplicada
-- Otra técnica que Facu proponga según el material elegido
-
-> Descartada la opción de "sin branding en el frasco" (logo solo en packaging/digital) — el nombre tiene que verse en el objeto físico. La técnica exacta depende de la definición de material y forma con Facu en Etapa 1.
-
-## Tipografía del logo
-
-**WIP — en exploración.** Ver [LOGO_EXPLORACION.md](LOGO_EXPLORACION.md). Wordmark `pulso` en minúsculas. Tipografía a definir.
-
----
-
-# 10. COLOR SPECIFICATION — WIP, no definido
-
-**Los colores todavía no están decididos.** Burgundy, Brown y Lime son los que más nos gustan como candidatos, pero la elección final (incluso si el lanzamiento es en un solo color o en varios) depende del presupuesto y la cantidad de la primera tirada — a mayor cantidad de colores, mayor MOQ y costo de molde por componente/color. Burgundy es el más avanzado como referencia porque ya tiene Pantone asignado, pero no está confirmado como color de lanzamiento.
-
-Todos los colores con acabado satinado semi-opaco (15–20 GU). Los valores Pantone son de referencia — validar con colorímetro en producción (ΔE ≤ 2).
-
-| Nombre   | HEX       | RGB           | Pantone        | Estado |
-| -------- | --------- | ------------- | -------------- | ------ |
-| Burgundy | `#6D2E32` | 109, 46, 50 | Pantone 490 C | Candidato — el más concreto de los tres |
-| Brown    | `#8A5A37` | 138, 90, 55   | Pantone 7572 C | Candidato |
-| Lime     | `#D7DAA0` | 215, 218, 160 | Pantone 5803 C | Candidato |
-| Hardware | Antique Brass | —           | — *(a definir con Facu)* | — |
-
-> **Primera tirada — sin definir:** todavía no sabemos si va a ser de un solo color o de varios. Se define cuando cerremos proveedor, MOQ y presupuesto.
-
----
-
-# 11. MATERIALS
-
-| Parte      | Material                | Finish         |
-| ---------- | ----------------------- | -------------- |
-| Bottle     | **A definir con Facu** (vidrio / cerámica / otro) | Satin 15–20 GU |
-| Cap        | **A definir con Facu** (mismo que bottle) | Satin 15–20 GU |
-| Spray      | Aluminium               | Brushed        |
-| Pump       | PP (Polypropylene)      | Natural        |
-| Dip Tube   | PE (Polyethylene)       | Clear          |
-| Carabiner  | Stainless Steel 304     | Brushed Antique Brass |
-| Ring       | Stainless Steel 304     | Brushed Antique Brass |
-| Logo Plate | Stainless Steel 304     | Brushed Antique Brass |
-
----
-
-# 12. ASSEMBLY
-
-Secuencia de ensamblado:
+# 7. ASSEMBLY
 
 ```
 1. Llenar frasco con perfume
-       ↓
-2. Insertar bomba + tubo dip
-       ↓
-3. Colocar spray actuator
-       ↓
-4. Roscar tapa (sentido horario, con refuerzo interno)
-       ↓
-5. Enganchar mosquetón en argolla
+      ↓
+2. Insertar bomba + tubo dip y engrimpar
+      ↓
+3. Colocar tapa con hook
+      ↓
+4. Pegar etiqueta sticker
+      ↓
+5. Calzar el frasco en la funda de cuero
 ```
 
 ---
 
-# 13. QUALITY CONTROL
+# 8. QUALITY CONTROL
 
-| Test                   | Criterio de aprobación    |
-| ---------------------- | ------------------------- |
-| Leak Test              | 0 goteo en 24h / 48h      |
-| Drop Test              | — *(a definir con Facu)*  |
-| Thread Torque          | — *(a definir Nm)*        |
-| Spray Test             | Atomización uniforme      |
-| Finish Inspection      | Sin imperfecciones visibles al ojo |
-| Color Match            | Dentro de ΔE ≤ 2 (colorímetro) |
-| Carabiner Load Test    | — *(a definir carga kg)*  |
-
----
-
-# 14. PACKAGING DE PRESENTACIÓN
-
-| Elemento    | Especificación          |
-| ----------- | ------------------------ |
-| Producto    | Frasco ensamblado       |
-| Caja        | Evaluar MOSH® Micelio (packaging sustentable de hongos) — pendiente decisión con Bianca |
-| Inserto     | — *(a definir)*         |
-| Protección  | — *(a definir)*         |
-| Código SKU  | — *(a definir)*         |
+| Test | Criterio |
+| ---- | -------- |
+| Leak Test | 0 goteo en 24h / 48h, colgado y boca abajo |
+| Tapa colgando | La tapa no se suelta con el frasco colgado y en movimiento (el proveedor mandó videos; confirmar en mano con las muestras) |
+| Spray Test | Atomización uniforme después de engrimpar |
+| Hook Load Test | Aguanta el frasco lleno + funda sin abrirse |
+| Etiqueta | No se despega ni se borra con perfume / roce |
+| Funda | Calce justo, el frasco no se sale |
 
 ---
 
-# 15. DISEÑO INDUSTRIAL — FACU
+# 9. PRÓXIMOS PASOS
 
-Este documento es la base de trabajo para Facundo Cardozo (diseño industrial). Ver [CONTRATOS.md](CONTRATOS.md) para el acuerdo completo.
-
-**Objetivo final:** archivos listos para enviar a fabricante. Todavía **no tenemos ningún proveedor confirmado** — contactamos varios en China (Uzone, Apogee y otros, ver [PACKAGING.md](PACKAGING.md)) pero todos piden MOQs muy altos para una primera tirada. Estamos evaluando también fabricar en Argentina.
-
-**Pendientes críticos para Facu:**
-- [ ] Definir forma general del cuerpo (todavía abierta, ver Sección 4)
-- [ ] Definir si van indentaciones y con qué medidas — propuesta a validar, no cerrada (ver Sección 4)
-- [ ] Validar y cerrar dimensiones exactas (alto, ancho)
-- [ ] Definir mecanismo de cierre — **pedido: a rosca**, compatibilizándolo con el spray (innegociable, ver Secciones 5 y 6) y con el formato llavero (innegociable, ver Sección 8)
-- [ ] Definir técnica de branding en el frasco (el nombre `pulso` tiene que estar sí o sí, la técnica es lo abierto)
-- [ ] Generar planos técnicos 2D con cotas completas
-- [ ] Renderizar vista explotada oficial
-- [ ] Validar paleta de color con colorímetro (colores todavía sin definir, ver Sección 10)
-- [ ] Especificar tipo y paso de rosca
-- [ ] Prototipo físico 3D en plástico escala real
+- [ ] **11/12** — Recibir muestras + engrimpadora
+- [ ] Medir frasco y pasarle medidas a Facu
+- [ ] Probar engrimpado y fuga; confirmar en mano que la tapa no se suelta (ya hay videos del proveedor)
+- [ ] Facu: archivos de calcos y colores para la etiqueta
+- [ ] Facu: cotizar fundas con proveedores de cuero (con el frasco en mano)
+- [ ] Confirmar con proveedor China: MOQ, precio, envío
+- [ ] Definir colores de lanzamiento (funda + etiqueta)
+- [ ] Caja / packaging de presentación (MOSH® Micelio sigue como opción)
 
 ---
 
-*v1.3 — Septiembre 2026 · Eme & Bianca · Con Facundo Cardozo como diseñador industrial*
+*v2.0 — Diciembre 2026 · Eme & Bianca · Con Facundo Cardozo*

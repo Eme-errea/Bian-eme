@@ -8,6 +8,8 @@
 
 ---
 
+> **Estado (dic 2026):** pagados anticipo, Etapa 1 y Etapa 2 (USD 1.120). Falta la Etapa 3 (USD 480). Con el cambio de producto (frasco de China + funda de cuero + sticker, ver [PRODUCT_SPEC.md](../PRODUCT_SPEC.md)), el trabajo de Facu ahora es la etiqueta, la funda y los proveedores de cuero. Los entregables de abajo son los del presupuesto original.
+
 ### Alcance del trabajo
 
 Desarrollo completo del producto Pulso desde propuesta conceptual hasta documentación lista para enviar a fabricante (China / Italia).
@@ -17,9 +19,9 @@ Desarrollo completo del producto Pulso desde propuesta conceptual hasta document
 | Etapa | Descripción | % | Monto (USD) | Estado |
 |---|---|---|---|---|
 | **Anticipo** | A la confirmación del proyecto | 30% | USD 480 | ✅ Pagado |
-| **Etapa 1** | Revisión conceptual — análisis, puntos fuertes/débiles, factibilidad productiva, materiales y tecnologías | 20% | USD 320 | ⬜ Pendiente |
-| **Etapa 2** | Desarrollo y definición — modelado 3D + impresiones para validar forma + prototipo. Incluye 2 rondas de revisión. | 20% | USD 320 | ⬜ Pendiente |
-| **Etapa 3** | Documentación técnica — modelo 3D en STEP para fábrica, planos técnicos 2D, CMF (Color/Material/Acabado), renders | 30% | USD 480 | ⬜ Pendiente |
+| **Etapa 1** | Revisión conceptual — análisis, puntos fuertes/débiles, factibilidad productiva, materiales y tecnologías | 20% | USD 320 | ✅ Pagado |
+| **Etapa 2** | Desarrollo y definición — modelado 3D + impresiones para validar forma + prototipo. Incluye 2 rondas de revisión. | 20% | USD 320 | ✅ Pagado |
+| **Etapa 3** | Documentación técnica — modelo 3D en STEP para fábrica, planos técnicos 2D, CMF (Color/Material/Acabado), renders | 30% | USD 480 | 🔄 En curso — última etapa |
 | **TOTAL** | | **100%** | **USD 1.600** | |
 
 **Forma de pago:** cada etapa se abona contra entrega. Si se paga en pesos, se toma la cotización del día del pago.

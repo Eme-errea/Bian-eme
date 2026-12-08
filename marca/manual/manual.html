@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<!--
+  MANUAL DE MARCA PULSO — FUENTE EDITABLE
+  Este archivo ES el manual. Para cambiar algo, se edita el texto acá
+  y se regenera el PDF con:  python3 marca/manual/generar_pdf.py
+  Cada página es un <section class="page">.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Pulso — Manual de marca v4</title>
+<style>
+@font-face{font-family:"Bricolage";font-weight:400;src:url(fonts/bricolage-grotesque-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Bricolage";font-weight:700;src:url(fonts/bricolage-grotesque-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Bricolage";font-weight:800;src:url(fonts/bricolage-grotesque-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Space Mono";font-weight:400;src:url(fonts/space-mono-latin-400-normal.woff2) format("woff2")}
+
+:root{
+  --bordo:#6E1730; --bordo9:#48091E; --sky:#A9C7E8; --sky2:#DCE8F6;
+  --crema:#FAF7F1; --pink:#FDEAF1; --cherry:#C9182B; --chart:#D6E27F;
+  --negro:#171717; --camel:#C58C5C;
+}
+@page{size:1170px 827px;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#ccc}
+body{font-family:"Bricolage",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:1170px;height:827px;position:relative;overflow:hidden;padding:0 79px;
+  page-break-after:always;break-after:page;margin:0 auto 20px;color:var(--bordo);background:var(--crema)}
+@media print{html,body{background:none}.page{margin:0}}
+.page.b{background:var(--bordo);color:var(--sky)}
+.page.s{background:var(--sky)}
+.page.s2{background:var(--sky2)}
+.mono{font-family:"Space Mono",monospace}
+.hdr,.ftr{position:absolute;left:79px;right:79px;display:flex;justify-content:space-between;
+  font-family:"Space Mono",monospace;font-size:10.5px;letter-spacing:.04em;opacity:.8}
+.hdr{top:36px;text-transform:uppercase}
+.ftr{bottom:34px}
+.kick{position:absolute;top:71px;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+h1{position:absolute;top:92px;left:79px;right:79px;font-weight:800;font-size:60px;line-height:1.08;letter-spacing:-.035em}
+h1.xl{font-size:68px;line-height:1}
+.lbl{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+.tag{display:inline-block;font-family:"Space Mono",monospace;font-size:9px;letter-spacing:.06em;text-transform:uppercase;
+  border:1px solid currentColor;border-radius:4px;padding:2px 7px;vertical-align:middle;font-weight:400}
+.dash{list-style:none}
+.dash li{padding-left:16px;position:relative;margin-bottom:8px;font-size:14px;line-height:1.4}
+.dash li:before{content:"—";position:absolute;left:0}
+.card{border-radius:10px;padding:20px}
+.row{position:absolute;left:79px;right:79px;display:flex;gap:16px}
+.word{font-weight:800;letter-spacing:-.045em;line-height:1}
+table{border-collapse:collapse;width:100%}
+td,th{text-align:left;vertical-align:top;padding:10px 0;border-bottom:1px solid rgba(110,23,48,.25);font-size:13.5px}
+th{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid rgba(110,23,48,.25)}
+</style>
+</head>
+<body>
+
+<!-- ============ 01 · PORTADA ============ -->
+<section class="page b">
+  <div class="hdr"><span>Manual de marca</span><span>V4 · Diciembre 2026</span></div>
+  <div class="word" style="position:absolute;left:72px;top:405px;font-size:290px">pulso</div>
+  <div style="position:absolute;left:79px;bottom:68px;font-weight:700;font-size:17px">Perfume para llevarlo puesto.</div>
+  <div class="mono" style="position:absolute;right:79px;bottom:66px;font-size:11.5px;text-align:right;line-height:1.5;opacity:.85">Para Bianca, Eme y Facu<br>Buenos Aires</div>
+</section>
+
+<!-- ============ 02 · ÍNDICE ============ -->
+<section class="page">
+  <div class="hdr"><span>Pulso — Manual de marca</span><span>Índice</span></div>
+  <div class="kick">Índice</div>
+  <h1>Qué hay acá</h1>
+  <div class="row" style="top:196px;gap:64px">
+    <table style="flex:1"><tbody style="font-size:19px">
+      <tr><td style="font-size:19px;font-weight:800;padding:14px 0">01 · Por qué existe</td><td class="mono" style="text-align:right;font-size:15px;padding:14px 0">03</td></tr>
+      <tr><td style="font-size:19px;font-weight:800;padding:14px 0">02 · Para quién</td><td class="mono" style="text-align:right;font-size:15px;padding:14px 0">04</td></tr>
+      <tr><td style="font-size:19px;font-weight:800;padding:14px 0">03 · Lo que creemos</td><td class="mono" style="text-align:right;font-size:15px;padding:14px 0">05</td></tr>
+      <tr><td style="font-size:19px;font-weight:800;padding:14px 0">04 · Cómo habla Pulso</td><td class="mono" style="text-align:right;font-size:15px;padding:14px 0">06</td></tr>
+      <tr><td style="font-size:19px;font-weight:800;padding:14px 0">05 · Las fragancias</td><td class="mono" style="text-align:right;font-size:15px;padding:14px 0">09</td></tr>
+      <tr><td style="font-size:19px;font-weight:800;padding:14px 0">06 · Logo</td><td class="mono" style="text-align:right;font-size:15px;padding:14px 0">10</td></tr>
+    </tbody></table>
+    <table style="flex:1;align-self:flex-start"><tbody>
+      <tr><td style="font-size:19px;font-weight:800;padding:14px 0">07 · Color</td><td class="mono" style="text-align:right;font-size:15px;padding:14px 0">11</td></tr>
+      <tr><td style="font-size:19px;font-weight:800;padding:14px 0">08 · Tipografía</td><td class="mono" style="text-align:right;font-size:15px;padding:14px 0">13</td></tr>
+      <tr><td style="font-size:19px;font-weight:800;padding:14px 0">09 · Dirección de arte</td><td class="mono" style="text-align:right;font-size:15px;padding:14px 0">14</td></tr>
+      <tr><td style="font-size:19px;font-weight:800;padding:14px 0">10 · El objeto</td><td class="mono" style="text-align:right;font-size:15px;padding:14px 0">15</td></tr>
+      <tr><td style="font-size:19px;font-weight:800;padding:14px 0">11 · Pendientes</td><td class="mono" style="text-align:right;font-size:15px;padding:14px 0">16</td></tr>
+    </tbody></table>
+  </div>
+  <div style="position:absolute;left:79px;bottom:66px;width:600px;font-size:12px;line-height:1.6">Documento vivo. Lo que todavía no está decidido figura como <span class="tag">Pendiente</span> y no se completa hasta que lo definamos.</div>
+  <div class="ftr"><span>pulso</span><span>02</span></div>
+</section>
+
+<!-- ============ 03 · POR QUÉ EXISTE ============ -->
+<section class="page s">
+  <div class="hdr"><span>Pulso — Manual de marca</span><span>01 · Por qué existe</span></div>
+  <div class="kick">01 · Por qué existe</div>
+  <h1 class="xl">El perfume fue diseñado<br>para el movimiento.</h1>
+  <div class="row" style="top:562px;gap:66px">
+    <div style="flex:1;font-size:17px;line-height:1.45">
+      <p>Para la vida que pasa en el camino — de reunión en reunión, en la oficina, en el taxi, en el bar a la 1am, frente al espejo entre canciones.<br>El frasco de perfume quedó en casa. Vos no.</p>
+      <p style="font-weight:700;margin-top:14px">Tu día no pasa en un solo lugar. Tu perfume tampoco debería quedarse en uno.</p>
+    </div>
+    <div style="flex:1;font-size:14px;line-height:1.5">
+      <p>No hay nada en el mercado argentino que se sienta genuinamente cool. Ella ya curó su playlist, su depto, su outfit.</p>
+      <p style="font-weight:700;margin-top:10px">El aroma es la última capa sin curar — y la más íntima.</p>
+      <p style="margin-top:12px">El primer perfume diseñado como accesorio de moda. Nació para vivir en tu cartera, no en tu cómoda. Para acompañarte, no para esperarte.</p>
+      <p style="font-weight:800;font-size:18px;margin-top:14px">Llevalo puesto.</p>
+    </div>
+  </div>
+  <div class="ftr"><span>Definiciones de Bianca y Eme</span><span>03</span></div>
+</section>
+
+<!-- ============ 04 · PARA QUIÉN ============ -->
+<section class="page">
+  <div class="hdr"><span>Pulso — Manual de marca</span><span>02 · Para quién</span></div>
+  <div class="kick">02 · Para quién</div>
+  <h1>Cuatro maneras de llevarlo puesto.</h1>
+  <div class="row" style="top:180px">
+    <div class="card" style="flex:1;height:184px;background:var(--bordo);color:var(--sky)"><div class="lbl">Arquetipo 01</div><div style="font-size:26px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px">Outlaw</div><p style="font-size:12px;line-height:1.45">Rompe las reglas. Se mueve mucho por la ciudad y necesita estar acompañada. No sigue las reglas de la perfumería — las rompe.</p></div>
+    <div class="card" style="flex:1;height:184px;background:var(--sky)"><div class="lbl">Arquetipo 02</div><div style="font-size:26px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px">Creadora</div><p style="font-size:12px;line-height:1.45">Innova, pero no desde romper reglas: la mueve la curiosidad. Prueba, descubre, se anima a lo que no existía. Fragancia como accesorio.</p></div>
+    <div class="card" style="flex:1;height:184px;background:var(--pink);color:var(--cherry)"><div class="lbl">Arquetipo 03</div><div style="font-size:26px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px">Beauty setter</div><p style="font-size:12px;line-height:1.45">Persigue la tendencia beauty. Sabe qué se viene antes de que llegue y quiere ser de las primeras en tenerlo.</p></div>
+    <div class="card" style="flex:1;height:184px;background:var(--chart)"><div class="lbl">Arquetipo 04</div><div style="font-size:26px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px">Práctica</div><p style="font-size:12px;line-height:1.45">Pasa el día afuera — oficina, subte, gimnasio, bar — y quiere llegar a cada lugar oliendo como cuando salió de casa. No se resigna: retoca.</p></div>
+  </div>
+  <div class="row" style="top:606px;gap:48px">
+    <div style="flex:1"><div class="lbl">Quién es</div><ul class="dash"><li>15 a 40 años.</li><li>Buenos Aires primero: Capital y zona norte del GBA.</li><li>Nivel medio-alto. Paga entre USD 15 y 75 por fragancia o beauty.</li></ul></div>
+    <div style="flex:1"><div class="lbl">Estilo de vida</div><ul class="dash"><li>Su vida pasa afuera: trabajo, salidas, bares, eventos.</li><li>Sabe de moda y tendencias, tiene criterio propio.</li><li>Rutina de belleza ya instalada: Pulso se suma, no educa la categoría.</li></ul></div>
+    <div style="flex:1"><div class="lbl">Qué consume</div><ul class="dash"><li>TikTok e Instagram. Tendencias que vienen mayormente de EE.UU.</li><li>Sigue referentes de moda y beauty, no cuentas de descuentos.</li><li>Prioriza lo novedoso por sobre el precio.</li></ul></div>
+  </div>
+  <div class="ftr"><span>Detalle: marca/AUDIENCIA.md</span><span>04</span></div>
+</section>
+
+<!-- ============ 05 · LO QUE CREEMOS ============ -->
+<section class="page b">
+  <div class="hdr"><span>Pulso — Manual de marca</span><span>03 · Lo que creemos</span></div>
+  <div class="kick">03 · Lo que creemos</div>
+  <h1 class="xl">Cinco valores.</h1>
+  <div class="row" style="top:656px;gap:40px">
+    <div style="flex:1"><div class="mono" style="font-size:11px;margin-bottom:14px">01</div><div style="font-size:19px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px">Effortlessness</div><p style="font-size:12px;line-height:1.45">Belleza que no lo intenta demasiado, pero llega fuerte.</p></div>
+    <div style="flex:1"><div class="mono" style="font-size:11px;margin-bottom:14px">02</div><div style="font-size:19px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px">Movilidad</div><p style="font-size:12px;line-height:1.45">Hecho para la vida real: calles, bares, azoteas, taxis.</p></div>
+    <div style="flex:1"><div class="mono" style="font-size:11px;margin-bottom:14px">03</div><div style="font-size:19px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px">Identidad</div><p style="font-size:12px;line-height:1.45">Fragancia como autoexpresión, no como performance de seducción.</p></div>
+    <div style="flex:1"><div class="mono" style="font-size:11px;margin-bottom:14px">04</div><div style="font-size:19px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px">Diseño <span class="tag">Propuesta</span></div><p style="font-size:12px;line-height:1.45">El objeto importa tanto como el aroma. Se cuelga, se ve, se muestra.</p></div>
+    <div style="flex:1"><div class="mono" style="font-size:11px;margin-bottom:14px">05</div><div style="font-size:19px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px;line-height:1.05">Coolness sin explicación</div><p style="font-size:12px;line-height:1.45">La marca nunca se sobreexplica.</p></div>
+  </div>
+  <div class="ftr"><span>Definiciones de Bianca y Eme</span><span>05</span></div>
+</section>
+
+<!-- ============ 06 · CÓMO HABLA ============ -->
+<section class="page">
+  <div class="hdr"><span>Pulso — Manual de marca</span><span>04 · Cómo habla Pulso</span></div>
+  <div class="kick">04 · Cómo habla Pulso</div>
+  <h1>Frases cortas. Muy cortas.</h1>
+  <div class="row" style="top:202px;gap:36px">
+    <div style="flex:1"><div class="mono" style="font-size:11px;margin-bottom:10px">01</div><div style="font-size:21px;font-weight:800;letter-spacing:-.02em;margin-bottom:6px">Frases cortas</div><p style="font-size:12px;line-height:1.45">Una idea por oración. El silencio es parte del copy.</p></div>
+    <div style="flex:1"><div class="mono" style="font-size:11px;margin-bottom:10px">02</div><div style="font-size:21px;font-weight:800;letter-spacing:-.02em;margin-bottom:6px">Vos</div><p style="font-size:12px;line-height:1.45">Le hablamos de vos, como le hablás a una amiga. Nunca "tú", nunca "usted".</p></div>
+    <div style="flex:1"><div class="mono" style="font-size:11px;margin-bottom:10px">03</div><div style="font-size:21px;font-weight:800;letter-spacing:-.02em;margin-bottom:6px;line-height:1.05">Momentos, no características</div><p style="font-size:12px;line-height:1.45">No dice qué tiene el perfume. Dice qué pasa cuando lo usás.</p></div>
+    <div style="flex:1"><div class="mono" style="font-size:11px;margin-bottom:10px">04</div><div style="font-size:21px;font-weight:800;letter-spacing:-.02em;margin-bottom:6px">No explica el chiste</div><p style="font-size:12px;line-height:1.45">Si hay que explicarlo, no es Pulso.</p></div>
+  </div>
+  <div class="card" style="position:absolute;left:79px;right:79px;top:648px;height:115px;background:var(--bordo);color:var(--sky);display:flex;align-items:center;gap:40px;padding:0 32px">
+    <div class="lbl" style="margin:0;width:130px">La regla de oro</div>
+    <div style="font-size:27px;font-weight:800;letter-spacing:-.02em;line-height:1.15;flex:1">Si el texto se podría usar para vender cualquier otra cosa, no es Pulso.</div>
+  </div>
+  <div class="ftr"><span>Definiciones de Bianca y Eme</span><span>06</span></div>
+</section>
+
+<!-- ============ 07 · REGLA DE ORO ============ -->
+<section class="page b">
+  <div class="hdr"><span>Pulso — Manual de marca</span><span>04 · Cómo habla Pulso</span></div>
+  <div class="kick">04 · La regla de oro</div>
+  <h1 style="font-size:52px;line-height:1.05">Si el texto se podría usar para vender<br>cualquier otra cosa, no es Pulso.</h1>
+  <div class="row" style="top:240px;gap:38px">
+    <div style="flex:1"><div class="lbl">Por qué</div><p style="font-size:12px;line-height:1.5">Pulso es un perfume que se cuelga de la cartera y te acompaña todo el día. Ningún otro producto hace eso. Si un texto no habla de eso — del objeto, del camino, del momento — se vuelve genérico y Pulso pasa a ser un perfume más.</p></div>
+    <div style="flex:1"><div class="lbl">La prueba</div><p style="font-size:12px;line-height:1.5">Antes de publicar, cambiá "Pulso" por cualquier otro producto: un shampoo, una crema, un auto. Si la frase sigue funcionando igual, reescribila.</p></div>
+    <div style="flex:1"><div class="lbl">Cómo pasarla</div><ul class="dash"><li><b>El objeto:</b> se cuelga, se lleva, va en la cartera.</li><li><b>El momento:</b> una hora, un lugar, una situación.</li><li><b>Vos:</b> lo que te pasa a vos, no lo que tiene el perfume.</li></ul></div>
+  </div>
+  <div class="row" style="top:582px;gap:20px">
+    <div class="card" style="flex:1;height:181px;background:var(--bordo9)"><div class="lbl">No pasa la prueba</div><div style="font-size:18px;font-weight:700;margin-top:6px">Fragancia premium de alta gama.</div><p style="font-size:11.5px;opacity:.85;margin:4px 0 14px">Sirve para cualquier perfume.</p><div style="font-size:18px;font-weight:700">Calidad que se nota.</div><p style="font-size:11.5px;opacity:.85;margin-top:4px">Sirve para cualquier cosa.</p></div>
+    <div class="card" style="flex:1;height:181px;background:var(--sky);color:var(--bordo)"><div class="lbl">Pasa la prueba</div><div style="font-size:18px;font-weight:700;margin-top:6px">El perfume que vive en tu cartera, no en tu cómoda.</div><p style="font-size:11.5px;margin:4px 0 14px">Habla del objeto. Solo puede ser Pulso.</p><div style="font-size:18px;font-weight:700">Son las 7pm. La ciudad cambia de ropa. Vos también.</div><p style="font-size:11.5px;margin-top:4px">Un momento, no una característica.</p></div>
+  </div>
+  <div class="ftr"><span>Definiciones de Bianca y Eme</span><span>07</span></div>
+</section>
+
+<!-- ============ 08 · ASÍ NO / ASÍ SÍ ============ -->
+<section class="page s2">
+  <div class="hdr"><span>Pulso — Manual de marca</span><span>04 · Cómo habla Pulso</span></div>
+  <div class="kick">04 · Cómo habla Pulso</div>
+  <h1>Así no. Así sí.</h1>
+  <div class="row" style="top:190px;gap:56px">
+    <table style="flex:1"><thead><tr><th style="width:43%">Nunca</th><th>Sí</th></tr></thead><tbody>
+      <tr><td>premium, luxury, exclusive</td><td><b>ciudad, movimiento, llegada</b></td></tr>
+      <tr><td>¡empoderáte!</td><td><b>lo colgás. lo usás.</b></td></tr>
+      <tr><td>fragancia de alta gama</td><td><b>el aroma de un martes cualquiera</b></td></tr>
+      <tr><td>revolucionario, innovador</td><td><b>— (no necesita adjetivos)</b></td></tr>
+      <tr><td>autoestima, bienestar</td><td><b>piel, cartera, asfalto, bar</b></td></tr>
+    </tbody></table>
+    <table style="flex:1"><thead><tr><th style="width:18%">Dónde</th><th>Cómo suena</th></tr></thead><tbody>
+      <tr><td style="font-size:9.5px;font-weight:700;letter-spacing:.08em">PRODUCTO</td><td><b>El perfume que vive en tu cartera, no en tu cómoda.</b></td></tr>
+      <tr><td style="font-size:9.5px;font-weight:700;letter-spacing:.08em">INSTAGRAM</td><td><b>Son las 7pm. La ciudad cambia de ropa. Vos también.</b></td></tr>
+      <tr><td style="font-size:9.5px;font-weight:700;letter-spacing:.08em">BIO</td><td><b>Perfume para llevarlo puesto. Buenos Aires.</b></td></tr>
+      <tr><td style="font-size:9.5px;font-weight:700;letter-spacing:.08em">CTA</td><td><b>Llevalo.</b></td></tr>
+    </tbody></table>
+  </div>
+  <div class="ftr"><span>Definiciones de Bianca y Eme</span><span>08</span></div>
+</section>
+
+<!-- ============ 09 · FRAGANCIAS ============ -->
+<section class="page b">
+  <div class="hdr"><span>Pulso — Manual de marca</span><span>05 · Las fragancias</span></div>
+  <div class="kick">05 · Las fragancias</div>
+  <h1 class="xl">Tres fragancias.<br>Tres momentos.</h1>
+  <div class="row" style="top:502px;gap:32px">
+    <div style="flex:1;border-top:1px solid var(--sky);padding-top:16px"><div class="lbl">Momento 1</div><div class="word" style="font-size:56px;margin:8px 0 18px">7pm</div><p style="font-size:12px;line-height:1.45">Son las 7pm. La ciudad cambia de ropa. Vos también. Ese momento entre el trabajo y la noche, cuando todo todavía puede pasar.</p></div>
+    <div style="flex:1;border-top:1px solid var(--sky);padding-top:16px"><div class="lbl">Momento 2</div><div class="word" style="font-size:56px;margin:8px 0 18px">una vuelta<br>más</div><p style="font-size:12px;line-height:1.45">Decidiste quedarte una vuelta más. La música subió. Alguien te miró. Hay una versión tuya que solo aparece después de medianoche — esta fragancia es para ella.</p></div>
+    <div style="flex:1;border-top:1px solid var(--sky);padding-top:16px"><div class="lbl">Momento 3 · de día</div><div style="margin:14px 0 22px"><span class="tag" style="font-size:10px">A definir</span></div><p style="font-size:12px;line-height:1.45">Un momento de día. Nombre y descripción pendientes.</p></div>
+  </div>
+  <div style="position:absolute;left:79px;bottom:64px;font-size:11.5px;opacity:.9">"7pm" y "una vuelta más" son nombres de ejemplo, no definitivos. Salen del propio copy de cada momento.</div>
+  <div class="ftr"><span>Definiciones de Bianca y Eme</span><span>09</span></div>
+</section>
+
+<!-- ============ 10 · LOGO ============ -->
+<section class="page">
+  <div class="hdr"><span>Pulso — Manual de marca</span><span>06 · Logo</span></div>
+  <div class="kick">06 · Logo</div>
+  <h1>Un wordmark. Nada más.</h1>
+  <div style="position:absolute;left:79px;top:180px;width:558px">
+    <div class="card" style="height:340px;background:var(--bordo);color:var(--sky);display:flex;align-items:center;justify-content:center"><span class="word" style="font-size:118px">pulso</span></div>
+    <div style="display:flex;gap:16px;margin-top:16px">
+      <div class="card" style="flex:1;height:227px;background:var(--sky);display:flex;align-items:center;justify-content:center"><span class="word" style="font-size:48px">pulso</span></div>
+      <div class="card" style="flex:1;height:227px;background:var(--crema);border:1px solid rgba(110,23,48,.25);display:flex;align-items:center;justify-content:center"><span class="word" style="font-size:48px">pulso</span></div>
+    </div>
+  </div>
+  <div style="position:absolute;left:677px;right:79px;top:180px">
+    <table><tbody>
+      <tr><td class="lbl" style="width:66px;font-size:9.5px">Tipo</td><td>Wordmark solo, sin símbolo ni ícono</td></tr>
+      <tr><td class="lbl" style="font-size:9.5px">Texto</td><td class="mono">pulso</td></tr>
+      <tr><td class="lbl" style="font-size:9.5px">Fuente</td><td>Bricolage Grotesque ExtraBold (800)</td></tr>
+      <tr><td class="lbl" style="font-size:9.5px">Caja</td><td>Siempre minúsculas</td></tr>
+      <tr><td class="lbl" style="font-size:9.5px">Tracking</td><td class="mono">−0.045em</td></tr>
+      <tr><td class="lbl" style="font-size:9.5px">Color</td><td>Sky sobre bordo (principal) · bordo sobre sky, sky 200 o crema</td></tr>
+    </tbody></table>
+    <div class="lbl" style="margin-top:26px">No se hace</div>
+    <ul class="dash"><li>Mayúsculas ni otra tipografía.</li><li>Abrir o cerrar el tracking: las letras quedan casi tocándose.</li><li>Estirar, comprimir o rotar.</li><li>Colores o fondos fuera de las combinaciones de la pág. 12.</li></ul>
+  </div>
+  <div style="position:absolute;left:677px;right:79px;bottom:64px;font-size:11.5px;line-height:1.5"><span class="tag">Pendiente</span> área de protección · tamaño mínimo (impreso y en la etiqueta) · archivos SVG y PNG</div>
+  <div class="ftr"><span>Definiciones de Bianca y Eme</span><span>10</span></div>
+</section>
+
+<!-- ============ 11 · COLOR ============ -->
+<section class="page">
+  <div class="hdr"><span>Pulso — Manual de marca</span><span>07 · Color</span></div>
+  <div class="kick">07 · Color</div>
+  <h1>Bordo y sky, siempre adelante.</h1>
+  <div class="row" style="top:178px;height:210px">
+    <div class="card" style="flex:1.6;background:var(--bordo);color:var(--sky);display:flex;flex-direction:column;justify-content:space-between"><div><div class="lbl">Principal · logo</div><div style="font-size:27px;font-weight:800;letter-spacing:-.02em">Bordo 700</div></div><div class="mono" style="font-size:10.5px;line-height:1.7">HEX #6E1730<br>RGB 110 · 23 · 48</div></div>
+    <div class="card" style="flex:1.6;background:var(--sky);display:flex;flex-direction:column;justify-content:space-between"><div><div class="lbl">Principal</div><div style="font-size:27px;font-weight:800;letter-spacing:-.02em">Sky 400</div></div><div class="mono" style="font-size:10.5px;line-height:1.7">HEX #A9C7E8<br>RGB 169 · 199 · 232</div></div>
+    <div class="card" style="flex:1;background:var(--sky2);display:flex;flex-direction:column;justify-content:space-between"><div><div class="lbl">Secciones suaves</div><div style="font-size:19px;font-weight:800">Sky 200</div></div><div class="mono" style="font-size:10.5px;line-height:1.7">HEX #DCE8F6<br>RGB 220 · 232 · 246</div></div>
+    <div class="card" style="flex:1;background:var(--bordo9);color:var(--pink);display:flex;flex-direction:column;justify-content:space-between"><div><div class="lbl">Hover y press</div><div style="font-size:19px;font-weight:800">Bordo 900</div></div><div class="mono" style="font-size:10.5px;line-height:1.7">HEX #48091E<br>RGB 72 · 9 · 30</div></div>
+  </div>
+  <div class="row" style="top:402px;height:132px">
+    <div class="card" style="flex:1;background:var(--crema);border:1px solid rgba(110,23,48,.3);display:flex;flex-direction:column;justify-content:space-between"><div><div class="lbl" style="margin-bottom:2px">Neutro</div><div style="font-size:17px;font-weight:800">Crema</div></div><div class="mono" style="font-size:10.5px;line-height:1.7">HEX #FAF7F1<br>RGB 250 · 247 · 241</div></div>
+    <div class="card" style="flex:1;background:var(--pink);color:var(--cherry);display:flex;flex-direction:column;justify-content:space-between"><div><div class="lbl" style="margin-bottom:2px">Par secundario</div><div style="font-size:17px;font-weight:800">Pink 100</div></div><div class="mono" style="font-size:10.5px;line-height:1.7">HEX #FDEAF1<br>RGB 253 · 234 · 241</div></div>
+    <div class="card" style="flex:1;background:var(--cherry);color:var(--pink);display:flex;flex-direction:column;justify-content:space-between"><div><div class="lbl" style="margin-bottom:2px">Par secundario</div><div style="font-size:17px;font-weight:800">Cherry 600</div></div><div class="mono" style="font-size:10.5px;line-height:1.7">HEX #C9182B<br>RGB 201 · 24 · 43</div></div>
+    <div class="card" style="flex:1;background:var(--chart);display:flex;flex-direction:column;justify-content:space-between"><div><div class="lbl" style="margin-bottom:2px">Par secundario</div><div style="font-size:17px;font-weight:800">Chartreuse 400</div></div><div class="mono" style="font-size:10.5px;line-height:1.7">HEX #D6E27F<br>RGB 214 · 226 · 127</div></div>
+  </div>
+  <div class="row" style="top:548px;height:132px">
+    <div class="card" style="flex:1;background:var(--negro);color:#d9d9d9;display:flex;flex-direction:column;justify-content:space-between"><div><div class="lbl" style="margin-bottom:2px">Solo fundas · nuevo</div><div style="font-size:17px;font-weight:800">Negro</div></div><div class="mono" style="font-size:10.5px;line-height:1.7">HEX #171717<br>RGB 23 · 23 · 23</div></div>
+    <div class="card" style="flex:1;background:var(--camel);color:var(--negro);display:flex;flex-direction:column;justify-content:space-between"><div><div class="lbl" style="margin-bottom:2px">Solo fundas · nuevo</div><div style="font-size:17px;font-weight:800">Camel</div></div><div class="mono" style="font-size:10.5px;line-height:1.7">HEX #C58C5C<br>RGB 197 · 140 · 92</div></div>
+    <div style="flex:2;font-size:12px;line-height:1.55;padding:8px 6px;align-self:center">Negro y camel son colores de <b>funda de cuero</b>, no de comunicación. Los HEX son referencia digital: el color real se aprueba con muestras físicas del cuero.</div>
+  </div>
+  <div style="position:absolute;left:79px;bottom:64px;font-size:11.5px"><span class="tag">Pendiente</span>&nbsp; CMYK y Pantone de cada color, a definir con la imprenta. Bordo 900 es solo para digital.</div>
+  <div class="ftr"><span>Definiciones de Bianca y Eme</span><span>11</span></div>
+</section>
+
+<!-- ============ 12 · COMBINACIONES ============ -->
+<section class="page">
+  <div class="hdr"><span>Pulso — Manual de marca</span><span>07 · Color</span></div>
+  <div class="kick">07 · Color — combinaciones aprobadas</div>
+  <h1>Solo estas.</h1>
+  <div style="position:absolute;left:79px;top:164px;font-size:12px">Todas superan 4.5 : 1 de contraste, así que sirven también para texto chico. Cualquier combinación que no esté acá, no va.</div>
+  <div class="row" style="top:205px;height:447px">
+    <div class="card" style="flex:1;background:var(--bordo);color:var(--sky);display:flex;flex-direction:column;justify-content:space-between"><div><div class="lbl">La principal</div><div class="word" style="font-size:66px;margin-top:10px">pulso</div></div><div><div class="lbl" style="margin-bottom:2px">Bordo / Sky</div><div class="mono" style="font-size:14px">6.6 : 1</div></div></div>
+    <div class="card" style="flex:1;background:var(--sky);display:flex;flex-direction:column;justify-content:space-between"><div><div class="lbl">La principal, invertida</div><div class="word" style="font-size:66px;margin-top:10px">pulso</div></div><div><div class="lbl" style="margin-bottom:2px">Sky / Bordo</div><div class="mono" style="font-size:14px">6.6 : 1</div></div></div>
+    <div style="flex:2;display:flex;flex-direction:column;gap:16px">
+      <div style="display:flex;gap:16px;flex:1">
+        <div class="card" style="flex:1;background:var(--sky2);display:flex;flex-direction:column;justify-content:space-between"><div class="word" style="font-size:42px">pulso</div><div><div class="lbl" style="margin-bottom:2px">Sky 200 / Bordo</div><div class="mono" style="font-size:14px">9.2 : 1</div></div></div>
+        <div class="card" style="flex:1;background:var(--crema);border:1px solid rgba(110,23,48,.3);display:flex;flex-direction:column;justify-content:space-between"><div class="word" style="font-size:42px">pulso</div><div><div class="lbl" style="margin-bottom:2px">Crema / Bordo</div><div class="mono" style="font-size:14px">10.7 : 1</div></div></div>
+      </div>
+      <div style="display:flex;gap:16px;flex:1">
+        <div class="card" style="flex:1;background:var(--pink);color:var(--cherry);display:flex;flex-direction:column;justify-content:space-between"><div class="word" style="font-size:42px">pulso</div><div><div class="lbl" style="margin-bottom:2px">Pink 100 / Cherry</div><div class="mono" style="font-size:14px">5.0 : 1</div></div></div>
+        <div class="card" style="flex:1;background:var(--cherry);color:var(--pink);display:flex;flex-direction:column;justify-content:space-between"><div class="word" style="font-size:42px">pulso</div><div><div class="lbl" style="margin-bottom:2px">Cherry / Pink 100</div><div class="mono" style="font-size:14px">5.0 : 1</div></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="card" style="position:absolute;left:79px;right:79px;top:676px;height:64px;background:var(--chart);display:flex;align-items:center;justify-content:space-between;padding:0 20px"><span class="word" style="font-size:34px">pulso</span><div style="width:330px"><div class="lbl" style="margin-bottom:2px">Chartreuse / Bordo · 8.2 : 1</div><div style="font-size:12px">Solo en este sentido: fondo chartreuse, tipografía bordo.</div></div></div>
+  <div class="ftr"><span>Formato: fondo / tipografía · contraste calculado sobre los HEX</span><span>12</span></div>
+</section>
+
+<!-- ============ 13 · TIPOGRAFÍA ============ -->
+<section class="page">
+  <div class="hdr"><span>Pulso — Manual de marca</span><span>08 · Tipografía</span></div>
+  <div class="kick">08 · Tipografía</div>
+  <h1>Dos familias. Ninguna más.</h1>
+  <div class="row" style="top:180px;height:216px;gap:30px">
+    <div class="card" style="flex:1.45;background:var(--bordo);color:var(--sky)"><div class="lbl">Marca, títulos y texto</div><div style="font-size:50px;font-weight:800;letter-spacing:-.03em;line-height:1.1">Bricolage Grotesque</div><div style="font-size:19px;line-height:1.45;margin-top:8px">Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm Nn Ññ Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz</div><div class="mono" style="font-size:10.5px;margin-top:12px;opacity:.85">Regular 400 · Bold 700 · ExtraBold 800</div></div>
+    <div class="card" style="flex:1;background:var(--sky)"><div class="lbl">Solo specs, precios y números</div><div class="mono" style="font-size:30px;margin-top:8px">Space Mono</div><div class="mono" style="font-size:18px;line-height:1.4;margin-top:8px">0123456789<br>15 ML · 7PM · 6.6 : 1</div><div class="mono" style="font-size:10.5px;margin-top:12px">Regular 400</div></div>
+  </div>
+  <div class="row" style="top:424px">
+    <table><thead><tr><th style="width:28%">Uso</th><th style="width:18%">Fuente</th><th style="width:13%">Peso</th><th style="width:13%">Tamaño</th><th>Caja y tracking</th></tr></thead><tbody>
+      <tr><td><b>Logo</b></td><td>Bricolage Grotesque</td><td>ExtraBold 800</td><td class="mono">según pieza</td><td>minúsculas · <span class="mono">−0.045em</span></td></tr>
+      <tr><td><b>Etiquetas</b> (ej. "SKY / BORDO")</td><td>Bricolage Grotesque</td><td>Bold 700</td><td class="mono">10px</td><td>MAYÚSCULAS · <span class="mono">+0.08em</span></td></tr>
+      <tr><td><b>Párrafo</b> (web, dorso de etiqueta)</td><td>Bricolage Grotesque</td><td>Regular 400</td><td class="mono">14–18px</td><td>normal</td></tr>
+      <tr><td><b>Datos</b> (ej. "15 ML · 22%")</td><td>Space Mono</td><td>Regular 400</td><td class="mono">12px</td><td>normal</td></tr>
+    </tbody></table>
+  </div>
+  <div style="position:absolute;left:79px;bottom:64px;font-size:11.5px">Las dos son de Google Fonts, con licencia libre. <span class="tag">Pendiente</span>&nbsp; peso de los títulos (en este manual se usó ExtraBold) y equivalencias en puntos para impresión.</div>
+  <div class="ftr"><span>Definiciones de Bianca y Eme</span><span>13</span></div>
+</section>
+
+<!-- ============ 14 · DIRECCIÓN DE ARTE ============ -->
+<section class="page b">
+  <div class="hdr"><span>Pulso — Manual de marca</span><span>09 · Dirección de arte</span></div>
+  <div class="kick">09 · Dirección de arte</div>
+  <h1 style="right:510px">Siempre en camino.</h1>
+  <div style="position:absolute;left:79px;width:580px;top:176px;font-size:17px;line-height:1.45">Pulso se ve en movimiento: de un lugar a otro, colgado de la cartera, nunca quieto en una cómoda. <span class="tag">Propuesta</span></div>
+  <img src="img/moodboard.jpg" style="position:absolute;right:79px;top:62px;width:397px;height:705px;object-fit:cover;border-radius:10px">
+  <div style="position:absolute;left:79px;width:592px;top:556px">
+    <div class="lbl">Marcas de referencia</div>
+    <div style="font-size:18px;font-weight:800;letter-spacing:-.01em;padding-bottom:16px;border-bottom:1px solid rgba(169,199,232,.4)">AKKR · STURM · REFY · ITRI · KKW Fragrance · Rhode · omm blat</div>
+    <div style="display:flex;gap:40px;margin-top:16px">
+      <div style="flex:1"><div class="lbl">Benchmark</div><p style="font-size:12px;line-height:1.5">Gisou, Cyklar, Phlur, Mixologie y Fueguia 1833: concepto, comunicación, producto y precios. Ver referencia/BENCHMARK.md</p></div>
+      <div style="flex:1"><div class="lbl">Tableros</div><ul class="dash" style="font-weight:700"><li style="font-size:13px;margin-bottom:4px"><a style="color:inherit" href="https://ar.pinterest.com/somospulsobsas/pulso/">Pinterest →</a></li><li style="font-size:13px;margin-bottom:4px"><a style="color:inherit" href="https://www.canva.com/d/xon6_cuNW4BLibN">Canva: Editorial Poster →</a></li><li style="font-size:13px;margin-bottom:4px"><a style="color:inherit" href="https://www.canva.com/d/rG8Mb6O6yXg_j6W">Canva: Juxtaposed Moodboard →</a></li></ul></div>
+    </div>
+  </div>
+  <div style="position:absolute;left:79px;bottom:64px;font-size:11.5px;opacity:.9">Moodboard armado desde el tablero de Pinterest. Es referencia, no material para publicar.</div>
+  <div class="ftr" style="right:auto;width:592px"><span>Pinterest · Canva</span><span></span></div>
+  <div class="mono" style="position:absolute;right:79px;bottom:34px;font-size:10.5px;opacity:.8">14</div>
+</section>
+
+<!-- ============ 15 · EL OBJETO ============ -->
+<section class="page">
+  <div class="hdr"><span>Pulso — Manual de marca</span><span>10 · El objeto</span></div>
+  <div class="kick">10 · El objeto</div>
+  <h1>El frasco también es la marca.</h1>
+  <img src="img/fundas.jpg" style="position:absolute;left:79px;top:180px;width:430px;height:287px;object-fit:cover;border-radius:10px">
+  <div style="position:absolute;left:79px;width:430px;top:482px">
+    <div class="lbl">Cómo es</div>
+    <ul class="dash">
+      <li>Frasco de vidrio transparente, <b>15 ml</b>, con tapa plateada y <b>hook</b> para colgar de la cartera.</li>
+      <li><b>Spray.</b> No roll-on ni tapón simple.</li>
+      <li><b>Funda de cuero</b> cosida, con ventana adelante. Personalizable con <b>iniciales</b>.</li>
+      <li><b>Etiqueta sticker</b> vertical con <b>pulso</b>, visible por la ventana.</li>
+      <li>No recargable en el lanzamiento.</li>
+    </ul>
+  </div>
+  <div style="position:absolute;left:549px;right:79px;top:180px">
+    <div class="lbl">Cuatro modelos · funda + etiqueta</div>
+    <table><thead><tr><th style="width:24%">Funda</th><th>Etiqueta: fondo / letras</th></tr></thead><tbody>
+      <tr><td><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--bordo);vertical-align:-1px;margin-right:8px"></span><b>Bordo</b></td><td>Sky 400 / Bordo 700 <span class="mono" style="font-size:11px;opacity:.75">· 6.6 : 1</span></td></tr>
+      <tr><td><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--cherry);vertical-align:-1px;margin-right:8px"></span><b>Cherry</b></td><td>Pink 100 / Cherry 600 <span class="mono" style="font-size:11px;opacity:.75">· 5.0 : 1</span></td></tr>
+      <tr><td><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--negro);vertical-align:-1px;margin-right:8px"></span><b>Negro</b></td><td>Negro / Plateado (metalizado)</td></tr>
+      <tr><td><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--camel);vertical-align:-1px;margin-right:8px"></span><b>Camel</b></td><td>Crema / Camel <span class="mono" style="font-size:11px;opacity:.75">· 2.7 : 1</span> <span class="tag">Pendiente</span></td></tr>
+    </tbody></table>
+    <p style="font-size:11.5px;line-height:1.5;margin-top:10px">Camel sobre crema no llega a 4.5 : 1. Opciones: letras bordo sobre crema (10.7 : 1, ya aprobada) o un camel más oscuro para las letras.</p>
+    <div style="display:flex;gap:28px;margin-top:22px">
+      <div style="flex:1"><div class="lbl">Innegociable</div><ul class="dash"><li>Colgable, formato llavero.</li><li>Spray.</li><li>El nombre <b>pulso</b> se ve en el objeto.</li></ul></div>
+      <div style="flex:1"><div class="lbl">Pendiente</div><ul class="dash"><li>Medidas del frasco (muestras: 11/12).</li><li>Proveedor de cuero y técnica de iniciales.</li><li>Material del sticker.</li></ul></div>
+    </div>
+  </div>
+  <div class="ftr"><span>Detalle técnico: PRODUCT_SPEC.md</span><span>15</span></div>
+</section>
+
+<!-- ============ 16 · PENDIENTES ============ -->
+<section class="page s2">
+  <div class="hdr"><span>Pulso — Manual de marca</span><span>11 · Pendientes</span></div>
+  <div class="kick">11 · Pendientes</div>
+  <h1>Lo que falta decidir.</h1>
+  <div class="row" style="top:192px;gap:48px">
+    <div style="flex:1"><div style="font-size:21px;font-weight:800;letter-spacing:-.02em;margin-bottom:14px">Marca</div><ul class="dash"><li>Momento 3 (de día): nombre y descripción.</li><li>Confirmar "7pm" y "una vuelta más".</li><li>Confirmar el valor "Diseño".</li><li>Reglas de fotografía y fotos propias.</li><li>Elementos gráficos propios, si los hay.</li></ul></div>
+    <div style="flex:1"><div style="font-size:21px;font-weight:800;letter-spacing:-.02em;margin-bottom:14px">Logo, color y tipo</div><ul class="dash"><li>Área de protección y tamaño mínimo.</li><li>Exportar el logo en SVG y PNG.</li><li>CMYK y Pantone de toda la paleta.</li><li>Peso de títulos y tamaños para impresión.</li><li>Letras de la etiqueta camel.</li></ul></div>
+    <div style="flex:1"><div style="font-size:21px;font-weight:800;letter-spacing:-.02em;margin-bottom:14px">Objeto y aplicaciones</div><ul class="dash"><li>Medidas del frasco, con las muestras.</li><li>Proveedor de cuero, muestras de color y técnica de iniciales.</li><li>Material y medidas del sticker.</li><li>Caja de presentación (MOSH® Micelio en evaluación).</li><li>Redes y tienda.</li></ul></div>
+  </div>
+  <div class="ftr"><span>pulso</span><span>16</span></div>
+</section>
+
+<!-- ============ 17 · CIERRE ============ -->
+<section class="page b">
+  <div class="word" style="position:absolute;left:0;right:0;text-align:center;top:310px;font-size:170px">pulso</div>
+  <div style="position:absolute;left:0;right:0;text-align:center;top:497px;font-weight:700;font-size:17px">Llevalo.</div>
+  <div class="ftr"><span>@pulsobsas</span><span>Buenos Aires · 2026</span></div>
+</section>
+
+</body>
+</html>

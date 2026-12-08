@@ -1,97 +1,144 @@
-# Pulso
+# pulso
 
-**Perfume como accesorio. Diseñado para el movimiento.**
+**Perfume para llevarlo puesto.**
 
-Buenos Aires, Argentina — 2026  
-Founders: Bianca & Eme  
-Instagram / TikTok: [@pulsobsas](https://instagram.com/pulsobsas)
+Bianca & Eme · 2026 · [@pulsobsas](https://instagram.com/pulsobsas)
 
----
-
-## Por qué existe
-
-El perfume fue diseñado para el movimiento.
-
-Para la vida que ocurre en el camino — en el taxi, en el bar a la 1am, frente al espejo entre canciones.  
-La botella quedó en casa. Vos no.
-
-*El perfume existe porque la vida ocurre en movimiento, y en ese movimiento hay llegadas.*
-
-No hay nada en el mercado argentino que se sienta genuinamente cool.  
-Ella ya curó su playlist, su depto, su outfit.  
-**El aroma es la última capa sin curar — y la más íntima.**
+![Pulso](assets/pulso-render-fundas-cuero.png)
 
 ---
 
-## El producto
+## 🗺️ Mapa del repo
 
-El primer perfume diseñado como accesorio de moda.  
-Nació para vivir en tu cartera, no en tu cómoda.  
-Para acompañarte, no para esperarte.
+```
+📄 README.md          ← estás acá: qué es Pulso + este mapa
+📄 PLAN.md            ← qué falta hacer, en orden
+📄 PRODUCT_SPEC.md    ← cómo es el producto (frasco, funda, etiqueta)
+📁 marca/             ← manual de marca (PDF) + audiencia
+📁 negocio/           ← proveedores, contrato con Facu, acuerdo de socias
+📁 referencia/        ← benchmark de competencia
+📁 archivo/           ← 🗄️ lo viejo, ya no aplica
+📁 assets/            ← imágenes
+```
 
-**Llevalo puesto.**
-
-### Specs técnicas (en desarrollo)
-- Formato: **modo llavero, innegociable** — 20–30ml (capacidad exacta a definir). El frasco tiene que poder colgarse de la cartera; el mosquetón/llavero es desmontable, así que también se puede usar suelto
-- Mecanismo: **spray, innegociable** — no es roll-on ni tapón simple
-- Cierre: creemos que tiene que ser **a rosca**, por cómo el frasco cuelga de una cartera (seguridad/hermeticidad). Falta pedirlo formalmente en el diseño con Facu
-- Frasco: **no recargable en el MVP** — la recarga (válvula giratoria) queda para una etapa posterior
-- Líquido: formulación propia con alcohol de cereal destilado
-- Fragancias: réplicas de alta fidelidad (proceso vía cromatógrafo)
-- Packaging: sin proveedor confirmado todavía. Contactamos varios en China (Apogee, Uzone y otros) pero piden MOQs muy altos para una primera tirada — evaluando también fabricar en Argentina
+Todo lo que está **fuera de `archivo/`** es como es Pulso hoy.
 
 ---
 
-## Para quién es
+## El concepto
 
-**OUTLAW** — Una mujer que se mueve mucho por la ciudad y necesita estar acompañada.  
-Busca salir de lo tradicional. No sigue las reglas de la perfumería — las rompe.
+**El perfume fue diseñado para el movimiento.**
 
-**CREADORA** — Crea lo que no existía. Fragancia como accesorio.  
-Un objeto que se lleva, no que se guarda.
+Para la vida que pasa en el camino — de reunión en reunión, en la oficina, en el taxi, en el bar a la 1am, frente al espejo entre canciones.
 
-*Estos son los arquetipos de marca. Para el perfil de audiencia bajado a tierra (edad, geografía, hábitos de consumo, influencers) ver [AUDIENCIA.md](AUDIENCIA.md).*
+El frasco de perfume quedó en casa. Vos no.  
+Tu día no pasa en un solo lugar. Tu perfume tampoco debería quedarse en uno.
 
----
+Pulso es **el primer perfume diseñado como accesorio de moda**. Nació para vivir en tu cartera, no en tu cómoda. Para acompañarte, no para esperarte. Se cuelga, se ve, se muestra.
 
-## Core Values
+### Por qué ahora
 
-- **Effortlessness** — Belleza que no lo intenta demasiado, pero llega fuerte.
-- **Movilidad** — Hecho para la vida real: calles, bares, azoteas, taxis.
-- **Identidad** — Fragancia como autoexpresión, no como performance de seducción.
-- **Craft** — Formulación propia, ingredientes reales, sin atajos.
-- **Coolness sin explicación** — La marca nunca se sobreexplica.
+No hay nada en el mercado argentino que se sienta genuinamente cool. Ella ya curó su playlist, su depto, su outfit. **El aroma es la última capa sin curar — y la más íntima.**
 
 ---
 
-## Las fragancias
+## Para quién
 
-Tres fragancias. Tres momentos. (nombres a definir)
+Mujeres de **15 a 40 años**, nivel medio-alto, con la vida afuera: trabajo, salidas, bares, eventos. Saben de moda y tendencias, ya tienen su rutina de belleza y priorizan lo novedoso por sobre el precio. Lanzamos primero en **Buenos Aires** (Capital y zona norte del GBA).
 
-**Momento 1**  
-Son las 7pm. La ciudad cambia de ropa. Vos también.  
-Ese momento entre el trabajo y la noche, cuando todo todavía puede pasar.
+Cuatro maneras de llevarlo puesto:
 
-**Momento 2**  
-Decidiste quedarte una vuelta más. La música subió. Alguien te miró.  
-Hay una versión tuya que solo aparece después de medianoche — esta fragancia es para ella.
+| Arquetipo | Quién es |
+|---|---|
+| **Outlaw** | Rompe las reglas. Se mueve mucho por la ciudad. No sigue las reglas de la perfumería — las rompe. |
+| **Creadora** | La mueve la curiosidad. Se anima a lo que no existía. Fragancia como accesorio. |
+| **Beauty setter** | Sabe qué se viene antes de que llegue y quiere ser de las primeras en tenerlo. |
+| **Práctica** | Pasa el día afuera y quiere llegar a cada lugar oliendo como cuando salió de casa. No se resigna: retoca. |
 
-**Momento 3**  
-No hay ocasión. No hay evento. Solo vos, en un martes cualquiera,  
-oliendo exactamente como querés oler. La más íntima. La que la gente nota sin saber por qué.
-
----
-
-## Producción — notas con Joaquín (1 mayo 2026)
-
-Joaquín es el productor del líquido. Trabaja con cromatógrafo para descomponer y replicar esencias.
-
-**Lo que acordamos:**
-- El alcohol de cereal destilado es el insumo preferido para la dilución
-- La fidelidad de la réplica depende de la calidad de las materias primas
-- El frasco tiene que tener válvula giratoria para recarga *(nota posterior: la recarga se movió a una etapa post-MVP, el frasco de lanzamiento no es recargable)*
-- Próximo paso: conseguir muestras de frascos tipo llavero (investigar proveedores chinos)
+Más detalle: [marca/AUDIENCIA.md](marca/AUDIENCIA.md)
 
 ---
 
-*Este repositorio es el documento vivo del proyecto.*
+## Tres fragancias. Tres momentos.
+
+**7pm** *(nombre de ejemplo)*  
+Son las 7pm. La ciudad cambia de ropa. Vos también. Ese momento entre el trabajo y la noche, cuando todo todavía puede pasar.
+
+**una vuelta más** *(nombre de ejemplo)*  
+Decidiste quedarte una vuelta más. La música subió. Alguien te miró. Hay una versión tuya que solo aparece después de medianoche — esta fragancia es para ella.
+
+**Momento 3 — de día** *(a definir)*  
+Nombre y descripción pendientes.
+
+Las hace Joaquín: formulación propia con alcohol de cereal destilado.
+
+---
+
+## Lo que creemos
+
+- **Effortlessness** — belleza que no lo intenta demasiado, pero llega fuerte.
+- **Movilidad** — hecho para la vida real: calles, bares, azoteas, taxis.
+- **Identidad** — fragancia como autoexpresión, no como performance de seducción.
+- **Diseño** — el objeto importa tanto como el aroma. *(propuesta)*
+- **Coolness sin explicación** — la marca nunca se sobreexplica.
+
+---
+
+## El objeto
+
+- **Frasco** de vidrio transparente, **15 ml**, con tapa plateada y **hook** para colgar de la cartera
+- **Spray**
+- **Funda de cuero** cosida, con ventana adelante — bordo, cherry, negro y camel. **Personalizable con iniciales**
+- **Etiqueta** sticker vertical con `pulso`
+- No recargable en el lanzamiento
+
+Detalle técnico: [PRODUCT_SPEC.md](PRODUCT_SPEC.md)
+
+---
+
+## Cómo habla Pulso
+
+Frases cortas. Muy cortas. Le hablamos de vos. Momentos, no características. No explica el chiste.
+
+**La regla de oro:** si el texto se podría usar para vender cualquier otra cosa, no es Pulso.
+
+Todo el sistema de marca (logo, color, tipografía, tono): [manual de marca](marca/Pulso_Manual_de_marca.pdf)
+
+---
+
+## En qué estamos
+
+Diciembre 2026: llegan las muestras del frasco (11/12). Después: fundas, etiqueta, fragancias, redes y web. Paso a paso en [PLAN.md](PLAN.md).
+
+| Quién | Qué hace |
+|---|---|
+| **Bianca & Eme** | Fundadoras. Todas las decisiones |
+| **Facundo Cardozo** | Diseño: etiqueta, funda y proveedores de cuero |
+| **Joaquín** | Las fragancias |
+
+---
+
+## Qué está vigente y qué es viejo
+
+### ✅ Vigente — esto es Pulso hoy
+
+| Tema | Archivo |
+|---|---|
+| Concepto, arquetipos, valores, tono, fragancias, logo, color, tipografía | [Manual de marca v4 (PDF)](marca/Pulso_Manual_de_marca.pdf) |
+| El producto: frasco, funda, etiqueta, modelos de color | [PRODUCT_SPEC.md](PRODUCT_SPEC.md) |
+| Qué falta hacer y en qué orden | [PLAN.md](PLAN.md) |
+| Audiencia en detalle (precio, contenido, influencers) | [marca/AUDIENCIA.md](marca/AUDIENCIA.md) |
+| Proveedores actuales | [negocio/PROVEEDORES.md](negocio/PROVEEDORES.md) |
+| Contrato con Facu · acuerdo de socias | [negocio/](negocio/) |
+| Competencia (sigue sirviendo como referencia) | [referencia/BENCHMARK.md](referencia/BENCHMARK.md) |
+
+**Regla:** cada tema vive en un solo archivo. Si algo cambia, se cambia ahí (y en este resumen si hace falta). El manual se edita desde [marca/manual/](marca/manual/) — ver [marca/README.md](marca/README.md).
+
+### 🗄️ Viejo — ya no aplica
+
+Todo lo que está en [archivo/](archivo/). Es la historia de cómo llegamos acá, no cómo es el producto:
+
+- El frasco de **molde propio** ("organic pebble", cerámica, cierre a rosca, hardware dorado, 20–30 ml) y toda la búsqueda de proveedores para fabricarlo (Uzone, Apogee, Cosmopak, silicona, etc.).
+- El **manual v3**, la exploración del logo, la guía de tono suelta y el presupuesto armado con costos de molde.
+
+Si un archivo viejo contradice a uno vigente, **manda el vigente**.

@@ -1,7 +1,28 @@
+> 🗄️ **ARCHIVO — ya no aplica.** búsqueda de proveedores para frasco de molde propio (jun–sep 2026). Proveedores vigentes: [negocio/PROVEEDORES.md](../negocio/PROVEEDORES.md).
+
 # Packaging — Proveedores de frascos
 
 > Seguimiento de contactos para el packaging de Pulso: frasco único, formato llavero (20–30ml).
-> Actualizado: 13/09/2026
+> Actualizado: 08/12/2026
+
+---
+
+## ✅ Decisión (dic 2026): frasco estándar de China con hook
+
+Cambiamos de estrategia: en vez de un frasco con molde propio (MOQs de 3.000–15.000), usamos un **frasco de vidrio estándar que ya viene con tapa metálica + hook**, y le sumamos **funda de cuero** y **etiqueta sticker**.
+
+| Pieza | Proveedor | Estado |
+|---|---|---|
+| Frasco + tapa + hook + bomba spray | China — [Alibaba](https://www.alibaba.com/product-detail/20ml-30ml-50ml-Clear-Square-Female_1601817614142.html) | Muestras llegan **11/12** |
+| Engrimpadora (crimper) | China | Llega 11/12 con las muestras |
+| Funda de cuero | Local, a definir | Facu habla con proveedores cuando tengamos el frasco |
+| Etiqueta sticker | Imprenta, a definir | Facu manda calcos y colores |
+
+**Capacidad: 15 ml, confirmado.** El proveedor mandó videos de que la tapa no se suelta; lo confirmamos con las muestras.
+
+**Pendiente con el proveedor China:** MOQ, precio por unidad y costo de envío.
+
+> Todo lo que sigue abajo es el **historial de la búsqueda de molde propio** — queda en pausa.
 
 ---
 
@@ -179,7 +200,7 @@ A todos se les mandó el mismo mail (réplica del enviado a Eurovetrocap) el 28/
 
 ## Próximos pasos
 
-> **Actualización 13/09:** el spray quedó definido como innegociable y el cierre lo queremos a rosca (ver [PRODUCT_SPEC.md](PRODUCT_SPEC.md)). Eso descarta la Opción A de Uzone (sin spray). Con Uzone queda pendiente ver si la Opción B (spray + tapa cobertora, sin traba firme) es aceptable dado que necesitamos que el frasco vaya seguro colgado de una cartera — si no, Uzone puede quedar descartado. En paralelo, como ningún proveedor de afuera bajó de MOQs muy altos, el foco pasa a explorar fabricación en Argentina.
+> **Actualización 13/09:** el spray quedó definido como innegociable y el cierre lo queremos a rosca (ver [PRODUCT_SPEC.md](../PRODUCT_SPEC.md)). Eso descarta la Opción A de Uzone (sin spray). Con Uzone queda pendiente ver si la Opción B (spray + tapa cobertora, sin traba firme) es aceptable dado que necesitamos que el frasco vaya seguro colgado de una cartera — si no, Uzone puede quedar descartado. En paralelo, como ningún proveedor de afuera bajó de MOQs muy altos, el foco pasa a explorar fabricación en Argentina.
 
 1. Definir con Facu si algún fabricante puede resolver spray + rosca juntos, y con qué material.
 2. Evaluar si la Opción B de Uzone (spray sin traba firme) es aceptable o si hay que descartar a Uzone.
