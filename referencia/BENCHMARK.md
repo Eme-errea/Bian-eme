@@ -447,7 +447,7 @@ Fueguia 1833 tiene la identidad local pero a $320 el frasco. El mercado accesibl
 
 ### Insights accionables
 
-> **Nota (13/09/2026):** este benchmark se hizo cuando el plan todavía incluía dos formatos (30ml llavero + 70ml home). El producto se definió después como **formato único** de 20–30ml, y la recarga quedó para **post-MVP** — ver [PRODUCT_SPEC.md](PRODUCT_SPEC.md). Los puntos de abajo que mencionan el 70ml o la recarga como parte del lanzamiento quedaron desactualizados; el resto del análisis competitivo sigue siendo válido.
+> **Nota (13/09/2026):** este benchmark se hizo cuando el plan todavía incluía dos formatos (30ml llavero + 70ml home). El producto se definió después como **formato único** de 20–30ml, y la recarga quedó para **post-MVP** — ver [PRODUCT_SPEC.md](../PRODUCT_SPEC.md). Los puntos de abajo que mencionan el 70ml o la recarga como parte del lanzamiento quedaron desactualizados; el resto del análisis competitivo sigue siendo válido.
 
 **Formato:** El llavero de 20–30ml es el diferencial de producto y el foco único de lanzamiento (ya no hay versión 70ml/home en el plan actual).
 

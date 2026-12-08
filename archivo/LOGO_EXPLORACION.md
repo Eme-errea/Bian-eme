@@ -1,3 +1,5 @@
+> 🗄️ **ARCHIVO — ya no aplica.** exploración tipográfica previa. El logo quedó definido en el manual de marca (Bricolage Grotesque ExtraBold): [marca/](../marca/).
+
 # LOGO — Exploración tipográfica
 
 > Archivo vivo. Se agregan opciones a medida que se exploran. El logo final se decide acá antes de pasarlo a Figma y al repo principal.

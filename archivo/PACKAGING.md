@@ -1,3 +1,5 @@
+> 🗄️ **ARCHIVO — ya no aplica.** búsqueda de proveedores para frasco de molde propio (jun–sep 2026). Proveedores vigentes: [negocio/PROVEEDORES.md](../negocio/PROVEEDORES.md).
+
 # Packaging — Proveedores de frascos
 
 > Seguimiento de contactos para el packaging de Pulso: frasco único, formato llavero (20–30ml).
@@ -198,7 +200,7 @@ A todos se les mandó el mismo mail (réplica del enviado a Eurovetrocap) el 28/
 
 ## Próximos pasos
 
-> **Actualización 13/09:** el spray quedó definido como innegociable y el cierre lo queremos a rosca (ver [PRODUCT_SPEC.md](PRODUCT_SPEC.md)). Eso descarta la Opción A de Uzone (sin spray). Con Uzone queda pendiente ver si la Opción B (spray + tapa cobertora, sin traba firme) es aceptable dado que necesitamos que el frasco vaya seguro colgado de una cartera — si no, Uzone puede quedar descartado. En paralelo, como ningún proveedor de afuera bajó de MOQs muy altos, el foco pasa a explorar fabricación en Argentina.
+> **Actualización 13/09:** el spray quedó definido como innegociable y el cierre lo queremos a rosca (ver [PRODUCT_SPEC.md](../PRODUCT_SPEC.md)). Eso descarta la Opción A de Uzone (sin spray). Con Uzone queda pendiente ver si la Opción B (spray + tapa cobertora, sin traba firme) es aceptable dado que necesitamos que el frasco vaya seguro colgado de una cartera — si no, Uzone puede quedar descartado. En paralelo, como ningún proveedor de afuera bajó de MOQs muy altos, el foco pasa a explorar fabricación en Argentina.
 
 1. Definir con Facu si algún fabricante puede resolver spray + rosca juntos, y con qué material.
 2. Evaluar si la Opción B de Uzone (spray sin traba firme) es aceptable o si hay que descartar a Uzone.
