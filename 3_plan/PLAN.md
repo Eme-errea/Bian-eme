@@ -6,47 +6,64 @@
 
 ---
 
-## 1 · Producto *(ahora)*
+## 1 · Fragancias *(ahora — es lo más largo)*
 
-- [ ] **11/12 — Llegan muestras + engrimpadora.** Medir el frasco (alto, ancho, profundidad, peso lleno) y pasarle las medidas a Facu.
-- [ ] **Probar la muestra:** engrimpado, fuga colgado y boca abajo, y que la tapa no se suelte (el proveedor ya mandó videos).
-- [ ] **Proveedor China:** confirmar MOQ, precio por unidad, envío y tiempos.
-- [ ] **Funda de cuero:** Facu cotiza con proveedores de cuero (con el frasco en mano). Pedir muestras físicas de los 4 colores.
-- [ ] **Iniciales en la funda:** preguntarle al proveedor de cuero técnica, ubicación, costo y tiempo por unidad.
-- [ ] **Etiqueta sticker:** Facu manda calcos y colores. Elegir imprenta y material (que aguante perfume y roce).
-- [ ] **Etiqueta camel:** letras camel sobre crema no pasan el contraste del manual — decidir si van letras bordo o un camel más oscuro.
-- [ ] **Colores de lanzamiento:** cuáles de los 4 modelos salen en la primera tirada (bordo, cherry, negro, camel).
-- [ ] **Caja de presentación:** decidir si MOSH® Micelio u otra.
-- [ ] **Facu — Etapa 3 (última):** cerrar entregables. Ver [4_negocio/CONTRATOS.md](../4_negocio/CONTRATOS.md).
-
-Detalle: [PRODUCT_SPEC.md](../1_producto/PRODUCT_SPEC.md) · [4_negocio/PROVEEDORES.md](../4_negocio/PROVEEDORES.md)
-
-## 2 · Fragancias
-
-- [ ] **Definir las 3 fragancias** con Joaquín — perfil olfativo de cada momento.
-- [ ] **Nombres:** confirmar "7pm" y "una vuelta más"; definir nombre y descripción del Momento 3 (de día).
+- [ ] **Qué perfumes vamos a igualar** — elegir la referencia de cada momento para que Joaquín la replique.
+- [ ] **Nombres** — confirmar "7pm" y "una vuelta más"; definir nombre y descripción del Momento 3 (de día).
 - [ ] **Acuerdo con Joaquín:** tiempo de producción, costo por ml, mínimo por lote.
 
-## 3 · Presencia digital
+## 2 · Muestras del frasco *(11/12)*
 
-- [ ] **Instagram** (`@pulsobsas`, ya creada) — bio + primeros 9 posts listos para publicar.
-- [ ] **TikTok** (`@pulsobsas`, ya creada) — guía de primeros 5 videos con script, concepto y assets.
-- [ ] **Web en Tiendanube** (integra MercadoPago y envíos) — Home / Producto / Historia / Contacto. Con opción de iniciales en la funda al comprar.
-- [ ] **Fotos propias** del producto con las fundas (reglas de fotografía: pendiente del manual).
+- [ ] **Llegan muestras + engrimpadora.** Medir el frasco (alto, ancho, profundidad, peso lleno) y pasarle las medidas a Facu.
+- [ ] **Probar:** engrimpado, fuga colgado y boca abajo, y que la tapa no se suelte (el proveedor ya mandó videos).
+- [ ] **Proveedor China:** confirmar MOQ, precio por unidad, envío y tiempos.
 
-## 4 · Marca — pendientes del manual
+## 3 · Proveedor de cuero
+
+- [ ] **Cerrar proveedor de fundas** — Facu cotiza con el frasco en mano. Muestras físicas de los colores.
+- [ ] **Etiqueta sticker** — Facu manda los calcos. Los colores de cada etiqueta se van ajustando a medida que imprimamos.
+- [ ] **Facu — Etapa 3 (última):** cerrar entregables. Ver [4_negocio/CONTRATOS.md](../4_negocio/CONTRATOS.md).
+
+## 4 · Primera muestra finalizada
+
+- [ ] **Armar el primer Pulso completo:** frasco + líquido + funda + etiqueta. Validar cómo queda y cómo se usa colgado.
+- [ ] **Caja de presentación:** decidir si MOSH® Micelio u otra.
+
+## 5 · Máquina de iniciales
+
+- [ ] **Comprar la máquina para grabar iniciales en el cuero**, que haga **plateado** (con lámina) y **sin color** (grabado en seco). Las iniciales las hacemos nosotras.
+
+## 6 · Web
+
+- [ ] **Web en Tiendanube** (integra MercadoPago y envíos) — Home / Producto / Historia / Contacto. Con opción de iniciales al comprar (plateado o sin color).
+
+## 7 · Imágenes
+
+- [ ] **Fotos propias** del producto con las fundas, en movimiento (dirección de arte: manual, pág. 14).
+
+## 8 · Marketing en TikTok e Instagram
+
+- [ ] **Estrategia** de contenido e influencers (base: [2_marca/AUDIENCIA.md](../2_marca/AUDIENCIA.md) y [5_referencia/BENCHMARK.md](../5_referencia/BENCHMARK.md)).
+- [ ] **Instagram** (`@pulsobsas`) — bio + primeros 9 posts.
+- [ ] **TikTok** (`@pulsobsas`) — primeros 5 videos con script y concepto.
+
+---
+
+## En paralelo
+
+### Marca — pendientes del manual
 
 - [ ] Exportar el logo en SVG y PNG.
 - [ ] Área de protección y tamaño mínimo del logo (impreso y en la etiqueta).
-- [ ] CMYK y Pantone de toda la paleta (con la imprenta), incluidos negro y camel.
+- [ ] CMYK y Pantone de la paleta (con la imprenta).
 
-## 5 · Operaciones
+### Operaciones
 
 - [ ] **ANMAT** — registro del producto.
 - [ ] **Logística** — primero Buenos Aires, después Argentina (Andreani / OCA).
 - [ ] **Pagos** — MercadoPago en Tiendanube.
 
-## 6 · Plan de negocio *(cuando tengamos precios de proveedores)*
+### Plan de negocio *(cuando tengamos precios de proveedores)*
 
 - [ ] Costo por unidad: frasco + envío + funda + etiqueta + líquido + caja.
 - [ ] Precio de venta (referencia de la audiencia: USD 15–75).
@@ -60,7 +77,7 @@ Detalle: [PRODUCT_SPEC.md](../1_producto/PRODUCT_SPEC.md) · [4_negocio/PROVEEDO
 | Quién | Hace |
 |---|---|
 | **Eme & Bianca** | Todas las decisiones: aprobaciones, proveedores, colores, precio |
-| **Facundo Cardozo** | Etiqueta (calcos + colores), funda de cuero y proveedores de cuero |
+| **Facundo Cardozo** | Etiqueta (calcos), funda de cuero y proveedores de cuero |
 | **Joaquín** | Líquido: fragancias y producción del perfume |
 | **Claude** | Textos, copy, investigación, modelos financieros, documentos |
 

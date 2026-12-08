@@ -85,16 +85,19 @@ La funda abraza el frasco por los costados y la base, y deja una **ventana front
 | Costura   | Pespunte visible en el contorno |
 | Ventana   | Frontal, deja ver etiqueta y líquido |
 | Colores   | Ver tabla de modelos abajo (Sección 6) |
-| Personalización | **Iniciales** de la clienta en la funda — técnica, ubicación y costo a definir con el proveedor de cuero |
+| Personalización | **Iniciales** de la clienta, en plateado o sin color — las grabamos nosotras |
 | Medidas   | **Dependen del frasco** — Facu las saca de la muestra |
 
 ### Iniciales en la funda
 
-Vamos a ofrecer personalizar la funda con las iniciales de la clienta. A definir con el proveedor de cuero:
-- **Técnica:** grabado en caliente (hot stamping, en seco o con lámina) o láser
+Vamos a ofrecer personalizar la funda con las iniciales de la clienta. **Las grabamos nosotras** con una máquina propia (a comprar), en dos versiones:
+- **Plateado** (grabado en caliente con lámina)
+- **Sin color** (grabado en seco)
+
+A definir:
 - **Ubicación:** dónde van en la funda sin tapar la ventana de la etiqueta
 - **Tipografía:** según el manual de marca (Bricolage Grotesque o Space Mono)
-- **Costo extra y tiempo** por unidad, y si se hace al momento del pedido o en tanda
+- **Qué máquina** comprar y costo por unidad (lámina, tiempo)
 - Cómo se pide en la web (campo de texto en Tiendanube)
 
 > **Bloqueante:** Facu no puede cotizar con proveedores de cuero hasta tener el frasco en mano (11/12).
@@ -119,9 +122,9 @@ Formato: fondo de etiqueta / letras. Los colores salen del [manual de marca](../
 | Bordo  | Bordo 700 `#6E1730` | Sky 400 `#A9C7E8` | Bordo 700 `#6E1730` | 6.6 : 1 ✅ |
 | Cherry | Cherry 600 `#C9182B` | Pink 100 `#FDEAF1` | Cherry 600 `#C9182B` | 5.0 : 1 ✅ |
 | **Negro** *(nuevo)* | Negro `#171717` (RGB 23·23·23) | Negro `#171717` | Plateado (metalizado) | — |
-| **Camel** *(nuevo)* | Camel `#C58C5C` (RGB 197·140·92) | Crema `#FAF7F1` | Camel `#C58C5C` | **2.7 : 1 ⚠️** |
+| **Camel** *(nuevo)* | Camel `#C58C5C` (RGB 197·140·92) | Crema `#FAF7F1` | Camel `#C58C5C` | 2.7 : 1 |
 
-> ⚠️ **Camel sobre crema no pasa la regla del manual** (mínimo 4.5 : 1, pág. 12). Opciones: letras bordo sobre crema (10.7 : 1, ya aprobada y es lo que muestra el render) o un camel más oscuro para las letras. A decidir.
+> Los colores de cada etiqueta se van ajustando a medida que imprimamos. Ojo con camel sobre crema: tiene poco contraste (2.7 : 1) — ver cómo se lee impreso.
 >
 > Los HEX son referencia digital, no colores de cuero aprobados. Pedir muestras físicas de cada cuero (acabado satinado, costura al tono) antes de confirmar producción — el color real cambia con la textura y la terminación.
 

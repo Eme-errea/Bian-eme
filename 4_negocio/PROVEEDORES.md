@@ -11,6 +11,7 @@
 | Funda de cuero | Local, a definir | Facu habla con proveedores | Necesita el frasco en mano para medir |
 | Etiqueta sticker | Imprenta, a definir | Facu manda calcos y colores | Elegir material resistente a alcohol y roce |
 | Líquido | Joaquín | Fragancias sin definir | Definir las 3 fragancias |
+| Máquina de iniciales | A definir | A comprar | Que haga plateado (lámina) y sin color (en seco) |
 | Caja de presentación | MOSH® Micelio ([@mosh.micelio](https://www.instagram.com/mosh.micelio/)) — opción | A evaluar | Decidir entre Bianca y Eme |
 
 ---
@@ -25,7 +26,7 @@
 ## Funda de cuero
 
 - Colores: bordo, cherry, negro y camel (ver [PRODUCT_SPEC.md](../1_producto/PRODUCT_SPEC.md#modelos-funda--etiqueta)).
-- **Iniciales:** preguntar técnica (grabado en caliente o láser), ubicación, costo y tiempo extra por unidad.
+- **Iniciales:** las grabamos nosotras (plateado o sin color) — falta comprar la máquina.
 - Pedir muestras físicas de cada cuero (acabado satinado, costura al tono) antes de confirmar producción.
 
 ## Líquido — Joaquín
