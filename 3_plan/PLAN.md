@@ -2,7 +2,9 @@
 
 > Buenos Aires · Eme & Bianca · Actualizado: 08/12/2026
 >
-> Lo que falta, en orden. Lo ya resuelto está al final, en "Hecho".
+> **Corto plazo:** los pasos 1 a 8, en el orden en que los vamos a hacer.
+> **También pendiente:** cosas que no se pierden pero no son el foco ahora.
+> Lo ya resuelto está al final, en "Hecho".
 
 ---
 
@@ -20,14 +22,17 @@
 
 ## 3 · Proveedor de cuero
 
-- [ ] **Cerrar proveedor de fundas** — Facu cotiza con el frasco en mano. Muestras físicas de los colores.
-- [ ] **Etiqueta sticker** — Facu manda los calcos. Los colores de cada etiqueta se van ajustando a medida que imprimamos.
+- [ ] **Cerrar proveedor de fundas** — Facu cotiza con el frasco en mano. Pedir muestras físicas de los 4 colores (bordo, cherry, negro, camel).
+- [ ] **Etiqueta sticker** — Facu manda los calcos. Elegir imprenta y material (que aguante perfume y roce). Los colores de cada etiqueta se van ajustando a medida que imprimamos.
 - [ ] **Facu — Etapa 3 (última):** cerrar entregables. Ver [4_negocio/CONTRATOS.md](../4_negocio/CONTRATOS.md).
 
 ## 4 · Primera muestra finalizada
 
 - [ ] **Armar el primer Pulso completo:** frasco + líquido + funda + etiqueta. Validar cómo queda y cómo se usa colgado.
+- [ ] **Colores de lanzamiento:** cuáles de los 4 modelos salen en la primera tirada.
 - [ ] **Caja de presentación:** decidir si MOSH® Micelio u otra.
+
+Detalle: [PRODUCT_SPEC.md](../1_producto/PRODUCT_SPEC.md) · [4_negocio/PROVEEDORES.md](../4_negocio/PROVEEDORES.md)
 
 ## 5 · Máquina de iniciales
 
@@ -40,6 +45,7 @@
 ## 7 · Imágenes
 
 - [ ] **Fotos propias** del producto con las fundas, en movimiento (dirección de arte: manual, pág. 14).
+- [ ] **Reglas de fotografía** — pendiente del manual; definirlas antes o durante la primera sesión.
 
 ## 8 · Marketing en TikTok e Instagram
 
@@ -49,7 +55,7 @@
 
 ---
 
-## En paralelo
+## También pendiente
 
 ### Marca — pendientes del manual
 
